@@ -52,6 +52,14 @@
       <main class="reader-stage" id="readerStage">
         <div class="art-card" id="artCard">
           <img id="sceneImage" class="scene-image" alt="" decoding="async" />
+          <div id="scenePromptCard" class="scene-prompt-card" hidden>
+            <div class="prompt-card-meta">
+              <span class="prompt-badge">🎨 Illustration Prompt</span>
+              <span id="promptMood" class="prompt-mood"></span>
+            </div>
+            <h3 id="promptSceneTitle" class="prompt-scene-title"></h3>
+            <p id="promptSceneText" class="prompt-scene-text"></p>
+          </div>
           <div id="playingIndicator" class="playing-pill" aria-hidden="true">
             <span class="bar"></span><span class="bar"></span><span class="bar"></span>
           </div>

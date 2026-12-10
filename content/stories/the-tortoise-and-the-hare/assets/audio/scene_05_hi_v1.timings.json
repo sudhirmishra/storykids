@@ -1,0 +1,163 @@
+[
+  {
+    "index": 0,
+    "display": "\"मेरे",
+    "spoken": "मेरे",
+    "start_ms": 100,
+    "end_ms": 592
+  },
+  {
+    "index": 1,
+    "display": "पास",
+    "spoken": "पास",
+    "start_ms": 605,
+    "end_ms": 977
+  },
+  {
+    "index": 2,
+    "display": "तो",
+    "spoken": "तो",
+    "start_ms": 991,
+    "end_ms": 1151
+  },
+  {
+    "index": 3,
+    "display": "बहुत",
+    "spoken": "बहुत",
+    "start_ms": 1164,
+    "end_ms": 1536
+  },
+  {
+    "index": 4,
+    "display": "समय",
+    "spoken": "समय",
+    "start_ms": 1549,
+    "end_ms": 1908
+  },
+  {
+    "index": 5,
+    "display": "है!\"",
+    "spoken": "है",
+    "start_ms": 1922,
+    "end_ms": 2254
+  },
+  {
+    "index": 6,
+    "display": "हैरी",
+    "spoken": "हैरी",
+    "start_ms": 2494,
+    "end_ms": 2893
+  },
+  {
+    "index": 7,
+    "display": "ने",
+    "spoken": "ने",
+    "start_ms": 2906,
+    "end_ms": 3092
+  },
+  {
+    "index": 8,
+    "display": "जम्हाई",
+    "spoken": "जम्हाई",
+    "start_ms": 3105,
+    "end_ms": 3624
+  },
+  {
+    "index": 9,
+    "display": "ली।",
+    "spoken": "ली",
+    "start_ms": 3637,
+    "end_ms": 4049
+  },
+  {
+    "index": 10,
+    "display": "वह",
+    "spoken": "वह",
+    "start_ms": 4970,
+    "end_ms": 5356
+  },
+  {
+    "index": 11,
+    "display": "एक",
+    "spoken": "एक",
+    "start_ms": 5369,
+    "end_ms": 5662
+  },
+  {
+    "index": 12,
+    "display": "छायादार",
+    "spoken": "छायादार",
+    "start_ms": 5675,
+    "end_ms": 6393
+  },
+  {
+    "index": 13,
+    "display": "सेब",
+    "spoken": "सेब",
+    "start_ms": 6406,
+    "end_ms": 6752
+  },
+  {
+    "index": 14,
+    "display": "के",
+    "spoken": "के",
+    "start_ms": 6765,
+    "end_ms": 6964
+  },
+  {
+    "index": 15,
+    "display": "पेड़",
+    "spoken": "पेड़",
+    "start_ms": 6978,
+    "end_ms": 7350
+  },
+  {
+    "index": 16,
+    "display": "के",
+    "spoken": "के",
+    "start_ms": 7364,
+    "end_ms": 7524
+  },
+  {
+    "index": 17,
+    "display": "नीचे",
+    "spoken": "नीचे",
+    "start_ms": 7537,
+    "end_ms": 8002
+  },
+  {
+    "index": 18,
+    "display": "गहरी",
+    "spoken": "गहरी",
+    "start_ms": 8015,
+    "end_ms": 8401
+  },
+  {
+    "index": 19,
+    "display": "नींद",
+    "spoken": "नींद",
+    "start_ms": 8414,
+    "end_ms": 8720
+  },
+  {
+    "index": 20,
+    "display": "में",
+    "spoken": "में",
+    "start_ms": 8734,
+    "end_ms": 8920
+  },
+  {
+    "index": 21,
+    "display": "सो",
+    "spoken": "सो",
+    "start_ms": 8933,
+    "end_ms": 9172
+  },
+  {
+    "index": 22,
+    "display": "गया।",
+    "spoken": "गया",
+    "start_ms": 9186,
+    "end_ms": 9598
+  }
+]

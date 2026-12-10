@@ -1,0 +1,149 @@
+[
+  {
+    "index": 0,
+    "display": "Halfway",
+    "spoken": "Halfway",
+    "start_ms": 103,
+    "end_ms": 675
+  },
+  {
+    "index": 1,
+    "display": "up",
+    "spoken": "up",
+    "start_ms": 688,
+    "end_ms": 887
+  },
+  {
+    "index": 2,
+    "display": "the",
+    "spoken": "the",
+    "start_ms": 901,
+    "end_ms": 1007
+  },
+  {
+    "index": 3,
+    "display": "sunny",
+    "spoken": "sunny",
+    "start_ms": 1021,
+    "end_ms": 1420
+  },
+  {
+    "index": 4,
+    "display": "hill,",
+    "spoken": "hill",
+    "start_ms": 1433,
+    "end_ms": 1805
+  },
+  {
+    "index": 5,
+    "display": "Harry",
+    "spoken": "Harry",
+    "start_ms": 2098,
+    "end_ms": 2444
+  },
+  {
+    "index": 6,
+    "display": "looked",
+    "spoken": "looked",
+    "start_ms": 2457,
+    "end_ms": 2803
+  },
+  {
+    "index": 7,
+    "display": "back",
+    "spoken": "back",
+    "start_ms": 2816,
+    "end_ms": 3162
+  },
+  {
+    "index": 8,
+    "display": "and",
+    "spoken": "and",
+    "start_ms": 3175,
+    "end_ms": 3321
+  },
+  {
+    "index": 9,
+    "display": "giggled.",
+    "spoken": "giggled",
+    "start_ms": 3335,
+    "end_ms": 3947
+  },
+  {
+    "index": 10,
+    "display": "Toby",
+    "spoken": "Toby",
+    "start_ms": 4867,
+    "end_ms": 5332
+  },
+  {
+    "index": 11,
+    "display": "was",
+    "spoken": "was",
+    "start_ms": 5346,
+    "end_ms": 5572
+  },
+  {
+    "index": 12,
+    "display": "still",
+    "spoken": "still",
+    "start_ms": 5585,
+    "end_ms": 5904
+  },
+  {
+    "index": 13,
+    "display": "a",
+    "spoken": "a",
+    "start_ms": 5918,
+    "end_ms": 5998
+  },
+  {
+    "index": 14,
+    "display": "tiny",
+    "spoken": "tiny",
+    "start_ms": 6011,
+    "end_ms": 6503
+  },
+  {
+    "index": 15,
+    "display": "dot",
+    "spoken": "dot",
+    "start_ms": 6516,
+    "end_ms": 6782
+  },
+  {
+    "index": 16,
+    "display": "far",
+    "spoken": "far",
+    "start_ms": 6795,
+    "end_ms": 7194
+  },
+  {
+    "index": 17,
+    "display": "down",
+    "spoken": "down",
+    "start_ms": 7207,
+    "end_ms": 7513
+  },
+  {
+    "index": 18,
+    "display": "the",
+    "spoken": "the",
+    "start_ms": 7527,
+    "end_ms": 7620
+  },
+  {
+    "index": 19,
+    "display": "winding",
+    "spoken": "winding",
+    "start_ms": 7633,
+    "end_ms": 8152
+  },
+  {
+    "index": 20,
+    "display": "path.",
+    "spoken": "path",
+    "start_ms": 8165,
+    "end_ms": 8644
+  }
+]

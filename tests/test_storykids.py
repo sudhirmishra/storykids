@@ -164,6 +164,23 @@ class TestStoryKidsCMS(unittest.TestCase):
                     self.assertGreaterEqual(w["start_ms"], 0)
                     self.assertGreater(w["end_ms"], w["start_ms"])
 
+        # Verify The Tortoise and the Hare (published with prompts and/or images + all 3 audio langs)
+        tth_slug = "the-tortoise-and-the-hare"
+        tth_json = json.loads((dist / "data" / "stories" / f"{tth_slug}.json").read_text(encoding="utf-8"))
+        self.assertEqual(tth_json["scene_count"], 8)
+        self.assertEqual(len(tth_json["scenes"]), 8)
+        self.assertTrue(tth_json.get("cover_image") or tth_json.get("cover_prompt"))
+        for sc in tth_json["scenes"]:
+            self.assertTrue(
+                sc.get("image") or (sc.get("image_prompt") and sc["image_prompt"].get("prompt_text")),
+                f"Scene {sc['scene_number']} missing both image and image_prompt",
+            )
+            for lang in ("en", "hi", "es"):
+                lc = sc["content"][lang]
+                aud_path = dist / lc["audio_url"]
+                self.assertTrue(aud_path.exists() and aud_path.stat().st_size > 5_000)
+                self.assertGreater(len(lc["words"]), 5)
+
         # Serve dist/ on an ephemeral local port and verify HTTP 200 responses
         handler = functools.partial(SimpleHTTPRequestHandler, directory=str(dist))
         server = ThreadingHTTPServer(("127.0.0.1", 0), handler)
@@ -178,10 +195,14 @@ class TestStoryKidsCMS(unittest.TestCase):
                 "/js/player.js",
                 "/data/catalog.json",
                 f"/data/stories/{slug}.json",
+                f"/data/stories/{tth_slug}.json",
                 f"/{story_json['scenes'][0]['image']['url']}",
                 f"/{story_json['scenes'][0]['content']['en']['audio_url']}",
                 f"/{story_json['scenes'][0]['content']['hi']['audio_url']}",
                 f"/{story_json['scenes'][0]['content']['es']['audio_url']}",
+                f"/{tth_json['scenes'][0]['content']['en']['audio_url']}",
+                f"/{tth_json['scenes'][0]['content']['hi']['audio_url']}",
+                f"/{tth_json['scenes'][0]['content']['es']['audio_url']}",
             ):
                 with urllib.request.urlopen(f"http://127.0.0.1:{port}{path}", timeout=5) as resp:
                     self.assertEqual(resp.status, 200, f"Expected 200 for {path}")

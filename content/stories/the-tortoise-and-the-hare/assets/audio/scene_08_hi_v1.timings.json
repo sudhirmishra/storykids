@@ -1,0 +1,205 @@
+[
+  {
+    "index": 0,
+    "display": "सबकी",
+    "spoken": "सबकी",
+    "start_ms": 100,
+    "end_ms": 752
+  },
+  {
+    "index": 1,
+    "display": "तालियों",
+    "spoken": "तालियों",
+    "start_ms": 765,
+    "end_ms": 1270
+  },
+  {
+    "index": 2,
+    "display": "के",
+    "spoken": "के",
+    "start_ms": 1284,
+    "end_ms": 1430
+  },
+  {
+    "index": 3,
+    "display": "बीच",
+    "spoken": "बीच",
+    "start_ms": 1443,
+    "end_ms": 1855
+  },
+  {
+    "index": 4,
+    "display": "टोबी",
+    "spoken": "टोबी",
+    "start_ms": 1869,
+    "end_ms": 2241
+  },
+  {
+    "index": 5,
+    "display": "ने",
+    "spoken": "ने",
+    "start_ms": 2254,
+    "end_ms": 2427
+  },
+  {
+    "index": 6,
+    "display": "सबसे",
+    "spoken": "सबसे",
+    "start_ms": 2440,
+    "end_ms": 2959
+  },
+  {
+    "index": 7,
+    "display": "पहले",
+    "spoken": "पहले",
+    "start_ms": 2972,
+    "end_ms": 3411
+  },
+  {
+    "index": 8,
+    "display": "जीत",
+    "spoken": "जीत",
+    "start_ms": 3424,
+    "end_ms": 3717
+  },
+  {
+    "index": 9,
+    "display": "का",
+    "spoken": "का",
+    "start_ms": 3730,
+    "end_ms": 3929
+  },
+  {
+    "index": 10,
+    "display": "फीता",
+    "spoken": "फीता",
+    "start_ms": 3943,
+    "end_ms": 4395
+  },
+  {
+    "index": 11,
+    "display": "पार",
+    "spoken": "पार",
+    "start_ms": 4408,
+    "end_ms": 4687
+  },
+  {
+    "index": 12,
+    "display": "किया!",
+    "spoken": "किया",
+    "start_ms": 4701,
+    "end_ms": 5153
+  },
+  {
+    "index": 13,
+    "display": "हैरी",
+    "spoken": "हैरी",
+    "start_ms": 6074,
+    "end_ms": 6500
+  },
+  {
+    "index": 14,
+    "display": "ने",
+    "spoken": "ने",
+    "start_ms": 6513,
+    "end_ms": 6686
+  },
+  {
+    "index": 15,
+    "display": "मुस्कुराकर",
+    "spoken": "मुस्कुराकर",
+    "start_ms": 6699,
+    "end_ms": 7457
+  },
+  {
+    "index": 16,
+    "display": "ताली",
+    "spoken": "ताली",
+    "start_ms": 7470,
+    "end_ms": 7842
+  },
+  {
+    "index": 17,
+    "display": "बजाई",
+    "spoken": "बजाई",
+    "start_ms": 7856,
+    "end_ms": 8375
+  },
+  {
+    "index": 18,
+    "display": "और",
+    "spoken": "और",
+    "start_ms": 8388,
+    "end_ms": 8641
+  },
+  {
+    "index": 19,
+    "display": "सीखा",
+    "spoken": "सीखा",
+    "start_ms": 8654,
+    "end_ms": 9173
+  },
+  {
+    "index": 20,
+    "display": "कि",
+    "spoken": "कि",
+    "start_ms": 9186,
+    "end_ms": 9372
+  },
+  {
+    "index": 21,
+    "display": "धीरे",
+    "spoken": "धीरे",
+    "start_ms": 9385,
+    "end_ms": 9850
+  },
+  {
+    "index": 22,
+    "display": "और",
+    "spoken": "और",
+    "start_ms": 9864,
+    "end_ms": 10090
+  },
+  {
+    "index": 23,
+    "display": "लगातार",
+    "spoken": "लगातार",
+    "start_ms": 10103,
+    "end_ms": 10741
+  },
+  {
+    "index": 24,
+    "display": "चलने",
+    "spoken": "चलने",
+    "start_ms": 10755,
+    "end_ms": 11154
+  },
+  {
+    "index": 25,
+    "display": "वाला",
+    "spoken": "वाला",
+    "start_ms": 11167,
+    "end_ms": 11446
+  },
+  {
+    "index": 26,
+    "display": "ही",
+    "spoken": "ही",
+    "start_ms": 11460,
+    "end_ms": 11699
+  },
+  {
+    "index": 27,
+    "display": "जीतता",
+    "spoken": "जीतता",
+    "start_ms": 11712,
+    "end_ms": 12191
+  },
+  {
+    "index": 28,
+    "display": "है।",
+    "spoken": "है",
+    "start_ms": 12204,
+    "end_ms": 12510
+  }
+]

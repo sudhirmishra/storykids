@@ -1,0 +1,156 @@
+[
+  {
+    "index": 0,
+    "display": "एक",
+    "spoken": "एक",
+    "start_ms": 100,
+    "end_ms": 446
+  },
+  {
+    "index": 1,
+    "display": "सुनहरे",
+    "spoken": "सुनहरे",
+    "start_ms": 459,
+    "end_ms": 911
+  },
+  {
+    "index": 2,
+    "display": "हरे",
+    "spoken": "हरे",
+    "start_ms": 924,
+    "end_ms": 1270
+  },
+  {
+    "index": 3,
+    "display": "मैदान",
+    "spoken": "मैदान",
+    "start_ms": 1284,
+    "end_ms": 1803
+  },
+  {
+    "index": 4,
+    "display": "में",
+    "spoken": "में",
+    "start_ms": 1815,
+    "end_ms": 2054
+  },
+  {
+    "index": 5,
+    "display": "हैरी",
+    "spoken": "हैरी",
+    "start_ms": 2068,
+    "end_ms": 2467
+  },
+  {
+    "index": 6,
+    "display": "खरगोश",
+    "spoken": "खरगोश",
+    "start_ms": 2480,
+    "end_ms": 3052
+  },
+  {
+    "index": 7,
+    "display": "को",
+    "spoken": "को",
+    "start_ms": 3065,
+    "end_ms": 3251
+  },
+  {
+    "index": 8,
+    "display": "डींग",
+    "spoken": "डींग",
+    "start_ms": 3265,
+    "end_ms": 3624
+  },
+  {
+    "index": 9,
+    "display": "मारना",
+    "spoken": "मारना",
+    "start_ms": 3637,
+    "end_ms": 4116
+  },
+  {
+    "index": 10,
+    "display": "बहुत",
+    "spoken": "बहुत",
+    "start_ms": 4129,
+    "end_ms": 4581
+  },
+  {
+    "index": 11,
+    "display": "पसंद",
+    "spoken": "पसंद",
+    "start_ms": 4595,
+    "end_ms": 5007
+  },
+  {
+    "index": 12,
+    "display": "था।",
+    "spoken": "था",
+    "start_ms": 5020,
+    "end_ms": 5406
+  },
+  {
+    "index": 13,
+    "display": "\"इस",
+    "spoken": "इस",
+    "start_ms": 6327,
+    "end_ms": 6646
+  },
+  {
+    "index": 14,
+    "display": "पूरे",
+    "spoken": "पूरे",
+    "start_ms": 6659,
+    "end_ms": 7058
+  },
+  {
+    "index": 15,
+    "display": "जंगल",
+    "spoken": "जंगल",
+    "start_ms": 7071,
+    "end_ms": 7483
+  },
+  {
+    "index": 16,
+    "display": "में",
+    "spoken": "में",
+    "start_ms": 7497,
+    "end_ms": 7670
+  },
+  {
+    "index": 17,
+    "display": "मुझसे",
+    "spoken": "मुझसे",
+    "start_ms": 7683,
+    "end_ms": 8148
+  },
+  {
+    "index": 18,
+    "display": "तेज़",
+    "spoken": "तेज़",
+    "start_ms": 8162,
+    "end_ms": 8494
+  },
+  {
+    "index": 19,
+    "display": "कोई",
+    "spoken": "कोई",
+    "start_ms": 8507,
+    "end_ms": 8813
+  },
+  {
+    "index": 20,
+    "display": "नहीं",
+    "spoken": "नहीं",
+    "start_ms": 8827,
+    "end_ms": 9479
+  },
+  {
+    "index": 21,
+    "display": "है!\"",
+    "spoken": "है",
+    "start_ms": 9492,
+    "end_ms": 9585
+  }
+]

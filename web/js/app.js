@@ -30,6 +30,10 @@ const els = {
   progressDots: document.getElementById("progressDots"),
   artCard: document.getElementById("artCard"),
   sceneImage: document.getElementById("sceneImage"),
+  scenePromptCard: document.getElementById("scenePromptCard"),
+  promptMood: document.getElementById("promptMood"),
+  promptSceneTitle: document.getElementById("promptSceneTitle"),
+  promptSceneText: document.getElementById("promptSceneText"),
   playingIndicator: document.getElementById("playingIndicator"),
   edgePrev: document.getElementById("edgePrev"),
   edgeNext: document.getElementById("edgeNext"),
@@ -120,6 +124,14 @@ function setLanguage(langCode, { replayIfReading = false } = {}) {
 
 /* ---------- Library ---------- */
 
+function escapeHtml(str) {
+  return String(str ?? "")
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;");
+}
+
 function renderLibrary() {
   const ui = tUI(state.lang);
   const stories = state.catalog?.stories || [];
@@ -132,22 +144,29 @@ function renderLibrary() {
   els.storyGrid.innerHTML = "";
   for (const st of stories) {
     const trans = st.translations[state.lang] || st.translations[st.default_lang] || Object.values(st.translations)[0];
+    const title = trans?.title || st.slug;
+    const coverHtml = st.cover_image
+      ? `<img class="story-cover" src="${escapeHtml(st.cover_image)}" alt="${escapeHtml(title)}" loading="lazy" />`
+      : `<div class="story-cover-prompt">
+           <span class="story-cover-prompt-badge">🎨 Storyboard Prompts</span>
+           <p class="story-cover-prompt-text">${escapeHtml(st.cover_prompt || trans?.summary || "")}</p>
+         </div>`;
     const card = document.createElement("button");
     card.className = "story-card";
     card.innerHTML = `
       <div class="story-cover-wrap">
-        <img class="story-cover" src="${st.cover_image || ""}" alt="${trans?.title || st.slug}" loading="lazy" />
-        <span class="story-age-pill">${ui.ages(st.age_group)}</span>
+        ${coverHtml}
+        <span class="story-age-pill">${escapeHtml(ui.ages(st.age_group))}</span>
       </div>
       <div class="story-card-body">
-        <h3 class="story-card-title">${trans?.title || st.slug}</h3>
-        <p class="story-card-sub">${trans?.summary || trans?.subtitle || ""}</p>
+        <h3 class="story-card-title">${escapeHtml(title)}</h3>
+        <p class="story-card-sub">${escapeHtml(trans?.summary || trans?.subtitle || "")}</p>
         <div class="story-card-footer">
           <div class="story-meta-chips">
-            <span class="chip">${ui.scenesCount(st.scene_count)}</span>
-            ${(st.languages || []).map((l) => `<span class="chip">${l.native}</span>`).join("")}
+            <span class="chip">${escapeHtml(ui.scenesCount(st.scene_count))}</span>
+            ${(st.languages || []).map((l) => `<span class="chip">${escapeHtml(l.native)}</span>`).join("")}
           </div>
-          <span class="read-cta">${ui.readListen} →</span>
+          <span class="read-cta">${escapeHtml(ui.readListen)} →</span>
         </div>
       </div>
     `;
@@ -204,14 +223,25 @@ function renderScene({ autoPlay = false } = {}) {
   els.sceneCounter.textContent = ui.sceneOf(state.sceneIndex + 1, scenes.length);
   renderProgressDots();
 
-  // Artwork transition
+  // Artwork or illustration prompt storyboard card
   if (sc.image?.url) {
+    els.scenePromptCard.hidden = true;
+    els.sceneImage.hidden = false;
     els.sceneImage.classList.add("entering");
     els.sceneImage.src = sc.image.url;
     els.sceneImage.alt = sc.title;
     requestAnimationFrame(() => {
       setTimeout(() => els.sceneImage.classList.remove("entering"), 35);
     });
+  } else {
+    els.sceneImage.hidden = true;
+    els.sceneImage.removeAttribute("src");
+    els.scenePromptCard.hidden = false;
+    els.scenePromptCard.scrollTop = 0;
+    els.promptSceneTitle.textContent = sc.title || `Scene ${state.sceneIndex + 1}`;
+    els.promptMood.textContent = sc.mood ? sc.mood.charAt(0).toUpperCase() + sc.mood.slice(1) : "";
+    els.promptMood.hidden = !sc.mood;
+    els.promptSceneText.textContent = sc.image_prompt?.prompt_text || sc.setting || "";
   }
 
   // Preload next scene's image for instant page turns

@@ -1,0 +1,142 @@
+[
+  {
+    "index": 0,
+    "display": "A",
+    "spoken": "A",
+    "start_ms": 103,
+    "end_ms": 196
+  },
+  {
+    "index": 1,
+    "display": "mitad",
+    "spoken": "mitad",
+    "start_ms": 210,
+    "end_ms": 529
+  },
+  {
+    "index": 2,
+    "display": "de",
+    "spoken": "de",
+    "start_ms": 542,
+    "end_ms": 622
+  },
+  {
+    "index": 3,
+    "display": "la",
+    "spoken": "la",
+    "start_ms": 635,
+    "end_ms": 741
+  },
+  {
+    "index": 4,
+    "display": "colina,",
+    "spoken": "colina",
+    "start_ms": 755,
+    "end_ms": 1234
+  },
+  {
+    "index": 5,
+    "display": "Harry",
+    "spoken": "Harry",
+    "start_ms": 1566,
+    "end_ms": 1792
+  },
+  {
+    "index": 6,
+    "display": "miró",
+    "spoken": "miró",
+    "start_ms": 1805,
+    "end_ms": 2124
+  },
+  {
+    "index": 7,
+    "display": "atrás",
+    "spoken": "atrás",
+    "start_ms": 2138,
+    "end_ms": 2590
+  },
+  {
+    "index": 8,
+    "display": "y",
+    "spoken": "y",
+    "start_ms": 2603,
+    "end_ms": 2683
+  },
+  {
+    "index": 9,
+    "display": "se",
+    "spoken": "se",
+    "start_ms": 2670,
+    "end_ms": 2830
+  },
+  {
+    "index": 10,
+    "display": "rió.",
+    "spoken": "rió",
+    "start_ms": 2843,
+    "end_ms": 3109
+  },
+  {
+    "index": 11,
+    "display": "Toby",
+    "spoken": "Toby",
+    "start_ms": 4029,
+    "end_ms": 4282
+  },
+  {
+    "index": 12,
+    "display": "era",
+    "spoken": "era",
+    "start_ms": 4295,
+    "end_ms": 4548
+  },
+  {
+    "index": 13,
+    "display": "apenas",
+    "spoken": "apenas",
+    "start_ms": 4561,
+    "end_ms": 5000
+  },
+  {
+    "index": 14,
+    "display": "un",
+    "spoken": "un",
+    "start_ms": 5013,
+    "end_ms": 5133
+  },
+  {
+    "index": 15,
+    "display": "puntito",
+    "spoken": "puntito",
+    "start_ms": 5146,
+    "end_ms": 5611
+  },
+  {
+    "index": 16,
+    "display": "lejano",
+    "spoken": "lejano",
+    "start_ms": 5625,
+    "end_ms": 6090
+  },
+  {
+    "index": 17,
+    "display": "en",
+    "spoken": "en",
+    "start_ms": 6104,
+    "end_ms": 6197
+  },
+  {
+    "index": 18,
+    "display": "el",
+    "spoken": "el",
+    "start_ms": 6210,
+    "end_ms": 6343
+  },
+  {
+    "index": 19,
+    "display": "camino.",
+    "spoken": "camino",
+    "start_ms": 6356,
+    "end_ms": 6848
+  }
+]

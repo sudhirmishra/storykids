@@ -209,6 +209,46 @@ h1, h2, h3, .brand-name, .play-btn, .action-btn {
   display: block;
 }
 
+.story-cover-prompt {
+  width: 100%;
+  height: 100%;
+  padding: 46px 18px 16px;
+  background:
+    radial-gradient(circle at top right, rgba(255, 209, 102, 0.45), transparent 55%),
+    linear-gradient(145deg, #fff6e3 0%, #fdebd0 55%, #f9e4c8 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+  border-bottom: 2px dashed #e9cfa8;
+}
+
+.story-cover-prompt-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  align-self: flex-start;
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: #9a4a00;
+  background: rgba(255, 255, 255, 0.88);
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid #f2cfa0;
+}
+
+.story-cover-prompt-text {
+  margin: 0;
+  font-size: 0.84rem;
+  line-height: 1.48;
+  font-weight: 700;
+  color: #4a3723;
+  display: -webkit-box;
+  -webkit-line-clamp: 5;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
 .story-age-pill {
   position: absolute;
   top: 12px;
@@ -377,6 +417,71 @@ h1, h2, h3, .brand-name, .play-btn, .action-btn {
 .scene-image.entering {
   opacity: 0.15;
   transform: scale(1.03);
+}
+
+.scene-prompt-card {
+  width: 100%;
+  height: 100%;
+  padding: 18px 46px;
+  background:
+    radial-gradient(circle at top right, rgba(255, 209, 102, 0.45), transparent 55%),
+    linear-gradient(145deg, #fff8eb 0%, #fdebd0 60%, #f9e1be 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.scene-prompt-card[hidden],
+.scene-image[hidden] {
+  display: none;
+}
+
+.prompt-card-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding-right: 42px;
+}
+
+.prompt-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: #9a4a00;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid #f2cfa0;
+  padding: 3px 9px;
+  border-radius: 999px;
+}
+
+.prompt-mood {
+  font-size: 0.7rem;
+  font-weight: 800;
+  color: #0f766e;
+  background: rgba(230, 255, 250, 0.92);
+  border: 1px solid #99f6e4;
+  padding: 3px 9px;
+  border-radius: 999px;
+}
+
+.prompt-scene-title {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.25;
+  color: var(--ink);
+}
+
+.prompt-scene-text {
+  margin: 0;
+  font-size: 0.84rem;
+  line-height: 1.5;
+  font-weight: 600;
+  color: #463522;
 }
 
 .playing-pill {

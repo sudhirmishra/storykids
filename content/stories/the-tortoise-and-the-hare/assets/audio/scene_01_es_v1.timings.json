@@ -1,0 +1,149 @@
+[
+  {
+    "index": 0,
+    "display": "En",
+    "spoken": "En",
+    "start_ms": 103,
+    "end_ms": 263
+  },
+  {
+    "index": 1,
+    "display": "un",
+    "spoken": "un",
+    "start_ms": 276,
+    "end_ms": 396
+  },
+  {
+    "index": 2,
+    "display": "prado",
+    "spoken": "prado",
+    "start_ms": 409,
+    "end_ms": 675
+  },
+  {
+    "index": 3,
+    "display": "soleado,",
+    "spoken": "soleado",
+    "start_ms": 688,
+    "end_ms": 1246
+  },
+  {
+    "index": 4,
+    "display": "a",
+    "spoken": "a",
+    "start_ms": 1539,
+    "end_ms": 1645
+  },
+  {
+    "index": 5,
+    "display": "Harry",
+    "spoken": "Harry",
+    "start_ms": 1659,
+    "end_ms": 1952
+  },
+  {
+    "index": 6,
+    "display": "la",
+    "spoken": "la",
+    "start_ms": 1965,
+    "end_ms": 2098
+  },
+  {
+    "index": 7,
+    "display": "Liebre",
+    "spoken": "Liebre",
+    "start_ms": 2111,
+    "end_ms": 2497
+  },
+  {
+    "index": 8,
+    "display": "le",
+    "spoken": "le",
+    "start_ms": 2510,
+    "end_ms": 2630
+  },
+  {
+    "index": 9,
+    "display": "encantaba",
+    "spoken": "encantaba",
+    "start_ms": 2643,
+    "end_ms": 3228
+  },
+  {
+    "index": 10,
+    "display": "presumir.",
+    "spoken": "presumir",
+    "start_ms": 3242,
+    "end_ms": 3867
+  },
+  {
+    "index": 11,
+    "display": "\"¡Nadie",
+    "spoken": "Nadie",
+    "start_ms": 4787,
+    "end_ms": 5159
+  },
+  {
+    "index": 12,
+    "display": "en",
+    "spoken": "en",
+    "start_ms": 5173,
+    "end_ms": 5279
+  },
+  {
+    "index": 13,
+    "display": "todo",
+    "spoken": "todo",
+    "start_ms": 5293,
+    "end_ms": 5519
+  },
+  {
+    "index": 14,
+    "display": "el",
+    "spoken": "el",
+    "start_ms": 5532,
+    "end_ms": 5612
+  },
+  {
+    "index": 15,
+    "display": "bosque",
+    "spoken": "bosque",
+    "start_ms": 5625,
+    "end_ms": 5997
+  },
+  {
+    "index": 16,
+    "display": "es",
+    "spoken": "es",
+    "start_ms": 6011,
+    "end_ms": 6117
+  },
+  {
+    "index": 17,
+    "display": "más",
+    "spoken": "más",
+    "start_ms": 6130,
+    "end_ms": 6356
+  },
+  {
+    "index": 18,
+    "display": "rápido",
+    "spoken": "rápido",
+    "start_ms": 6370,
+    "end_ms": 6742
+  },
+  {
+    "index": 19,
+    "display": "que",
+    "spoken": "que",
+    "start_ms": 6755,
+    "end_ms": 6848
+  },
+  {
+    "index": 20,
+    "display": "yo!\"",
+    "spoken": "yo",
+    "start_ms": 6862,
+    "end_ms": 7128
+  }
+]

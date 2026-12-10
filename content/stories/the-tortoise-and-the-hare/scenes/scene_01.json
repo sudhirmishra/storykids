@@ -1,0 +1,570 @@
+{
+  "id": 9,
+  "story_id": 2,
+  "scene_number": 1,
+  "title": "The Speedy Boaster",
+  "narrative_beat": "Establish the bright meadow where energetic Harry the Hare shows off his speed and boasts while calm Toby the Tortoise watches with a patient smile.",
+  "setting": "Sunlit wildflower meadow beside a winding golden dirt trail with lush green hills",
+  "mood": "playful",
+  "camera_shot": "wide establishing shot",
+  "created_at": "2026-12-10T21:44:34+00:00",
+  "updated_at": "2026-12-10T21:44:34+00:00",
+  "characters": [
+    "Toby the Tortoise",
+    "Harry the Hare"
+  ],
+  "scripts": {
+    "en": {
+      "id": 25,
+      "scene_id": 9,
+      "lang": "en",
+      "version": 1,
+      "script_type": "dialogue",
+      "narration_text": "In a sunny green meadow, Harry the Hare loved to boast. \"Nobody in the whole woods is faster than me!\"",
+      "audio_script": "In a sunny green meadow, Harry the Hare loved to boast. \"Nobody in the whole woods is faster than me!\"",
+      "delivery_notes": "Bright, playful storybook opening with lively boasting flair",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:44:34+00:00"
+    },
+    "es": {
+      "id": 27,
+      "scene_id": 9,
+      "lang": "es",
+      "version": 1,
+      "script_type": "dialogue",
+      "narration_text": "En un prado soleado, a Harry la Liebre le encantaba presumir. \"¡Nadie en todo el bosque es más rápido que yo!\"",
+      "audio_script": "En un prado soleado, a Harry la Liebre le encantaba presumir. \"¡Nadie en todo el bosque es más rápido que yo!\"",
+      "delivery_notes": "Cheerful, bouncy Spanish opening",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:44:34+00:00"
+    },
+    "hi": {
+      "id": 26,
+      "scene_id": 9,
+      "lang": "hi",
+      "version": 1,
+      "script_type": "dialogue",
+      "narration_text": "एक सुनहरे हरे मैदान में हैरी खरगोश को डींग मारना बहुत पसंद था। \"इस पूरे जंगल में मुझसे तेज़ कोई नहीं है!\"",
+      "audio_script": "एक सुनहरे हरे मैदान में हैरी खरगोश को डींग मारना बहुत पसंद था। \"इस पूरे जंगल में मुझसे तेज़ कोई नहीं है!\"",
+      "delivery_notes": "Cheerful, lively Hindi opening",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:44:34+00:00"
+    }
+  },
+  "image_prompt": {
+    "id": 9,
+    "scene_id": 9,
+    "version": 1,
+    "prompt_text": "Wide establishing comic-art children's book illustration of a sunlit green meadow with blooming daisies and a winding golden dirt trail. On the right, lanky energetic Harry the Hare wearing his bright emerald-green knotted bandana around his neck strikes a proud, boastful pose mid-hop on one springy foot, pointing dramatically to his chest with a huge cheeky grin and tall caramel ears perked high. On the left, adorable shorter Toby the Tortoise wearing his bright royal-blue peaked baseball cap stands calmly on the mossy grass beside wildflowers, looking up at Harry with warm amused brown eyes and a gentle smile. Lush rolling hills, fluffy white clouds in a blue sky, colorful butterflies, crisp ink outlines and warm gouache colors. Strictly no text, no words, no letters, no speech bubbles, no borders.",
+    "negative_prompt": "text, words, letters, speech bubbles, captions, typography, watermark, signature, logo, frame border",
+    "aspect_ratio": "4:3",
+    "style_tags": "establishing, playful, meadow, comic art",
+    "source_script_id": 25,
+    "is_active": 1,
+    "created_at": "2026-12-10T21:44:34+00:00"
+  },
+  "image": null,
+  "audio": {
+    "en": {
+      "id": 25,
+      "scene_id": 9,
+      "lang": "en",
+      "script_id": 25,
+      "version": 1,
+      "voice": "en-US-AnaNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "file_path": "assets/audio/scene_01_en_v1.mp3",
+      "duration_ms": 8329,
+      "provider": "edge-tts",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:44:46+00:00",
+      "word_timings": [
+        {
+          "index": 0,
+          "display": "In",
+          "spoken": "In",
+          "start_ms": 103,
+          "end_ms": 276
+        },
+        {
+          "index": 1,
+          "display": "a",
+          "spoken": "a",
+          "start_ms": 289,
+          "end_ms": 369
+        },
+        {
+          "index": 2,
+          "display": "sunny",
+          "spoken": "sunny",
+          "start_ms": 369,
+          "end_ms": 808
+        },
+        {
+          "index": 3,
+          "display": "green",
+          "spoken": "green",
+          "start_ms": 821,
+          "end_ms": 1207
+        },
+        {
+          "index": 4,
+          "display": "meadow,",
+          "spoken": "meadow",
+          "start_ms": 1220,
+          "end_ms": 1672
+        },
+        {
+          "index": 5,
+          "display": "Harry",
+          "spoken": "Harry",
+          "start_ms": 1992,
+          "end_ms": 2391
+        },
+        {
+          "index": 6,
+          "display": "the",
+          "spoken": "the",
+          "start_ms": 2404,
+          "end_ms": 2537
+        },
+        {
+          "index": 7,
+          "display": "Hare",
+          "spoken": "Hare",
+          "start_ms": 2550,
+          "end_ms": 2922
+        },
+        {
+          "index": 8,
+          "display": "loved",
+          "spoken": "loved",
+          "start_ms": 2936,
+          "end_ms": 3348
+        },
+        {
+          "index": 9,
+          "display": "to",
+          "spoken": "to",
+          "start_ms": 3361,
+          "end_ms": 3494
+        },
+        {
+          "index": 10,
+          "display": "boast.",
+          "spoken": "boast",
+          "start_ms": 3507,
+          "end_ms": 4079
+        },
+        {
+          "index": 11,
+          "display": "\"Nobody",
+          "spoken": "Nobody",
+          "start_ms": 5000,
+          "end_ms": 5598
+        },
+        {
+          "index": 12,
+          "display": "in",
+          "spoken": "in",
+          "start_ms": 5612,
+          "end_ms": 5745
+        },
+        {
+          "index": 13,
+          "display": "the",
+          "spoken": "the",
+          "start_ms": 5758,
+          "end_ms": 5838
+        },
+        {
+          "index": 14,
+          "display": "whole",
+          "spoken": "whole",
+          "start_ms": 5851,
+          "end_ms": 6250
+        },
+        {
+          "index": 15,
+          "display": "woods",
+          "spoken": "woods",
+          "start_ms": 6263,
+          "end_ms": 6662
+        },
+        {
+          "index": 16,
+          "display": "is",
+          "spoken": "is",
+          "start_ms": 6676,
+          "end_ms": 6875
+        },
+        {
+          "index": 17,
+          "display": "faster",
+          "spoken": "faster",
+          "start_ms": 6888,
+          "end_ms": 7433
+        },
+        {
+          "index": 18,
+          "display": "than",
+          "spoken": "than",
+          "start_ms": 7447,
+          "end_ms": 7646
+        },
+        {
+          "index": 19,
+          "display": "me!\"",
+          "spoken": "me",
+          "start_ms": 7660,
+          "end_ms": 7979
+        }
+      ]
+    },
+    "es": {
+      "id": 26,
+      "scene_id": 9,
+      "lang": "es",
+      "script_id": 27,
+      "version": 1,
+      "voice": "es-MX-DaliaNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "file_path": "assets/audio/scene_01_es_v1.mp3",
+      "duration_ms": 7478,
+      "provider": "edge-tts",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:44:48+00:00",
+      "word_timings": [
+        {
+          "index": 0,
+          "display": "En",
+          "spoken": "En",
+          "start_ms": 103,
+          "end_ms": 263
+        },
+        {
+          "index": 1,
+          "display": "un",
+          "spoken": "un",
+          "start_ms": 276,
+          "end_ms": 396
+        },
+        {
+          "index": 2,
+          "display": "prado",
+          "spoken": "prado",
+          "start_ms": 409,
+          "end_ms": 675
+        },
+        {
+          "index": 3,
+          "display": "soleado,",
+          "spoken": "soleado",
+          "start_ms": 688,
+          "end_ms": 1246
+        },
+        {
+          "index": 4,
+          "display": "a",
+          "spoken": "a",
+          "start_ms": 1539,
+          "end_ms": 1645
+        },
+        {
+          "index": 5,
+          "display": "Harry",
+          "spoken": "Harry",
+          "start_ms": 1659,
+          "end_ms": 1952
+        },
+        {
+          "index": 6,
+          "display": "la",
+          "spoken": "la",
+          "start_ms": 1965,
+          "end_ms": 2098
+        },
+        {
+          "index": 7,
+          "display": "Liebre",
+          "spoken": "Liebre",
+          "start_ms": 2111,
+          "end_ms": 2497
+        },
+        {
+          "index": 8,
+          "display": "le",
+          "spoken": "le",
+          "start_ms": 2510,
+          "end_ms": 2630
+        },
+        {
+          "index": 9,
+          "display": "encantaba",
+          "spoken": "encantaba",
+          "start_ms": 2643,
+          "end_ms": 3228
+        },
+        {
+          "index": 10,
+          "display": "presumir.",
+          "spoken": "presumir",
+          "start_ms": 3242,
+          "end_ms": 3867
+        },
+        {
+          "index": 11,
+          "display": "\"¡Nadie",
+          "spoken": "Nadie",
+          "start_ms": 4787,
+          "end_ms": 5159
+        },
+        {
+          "index": 12,
+          "display": "en",
+          "spoken": "en",
+          "start_ms": 5173,
+          "end_ms": 5279
+        },
+        {
+          "index": 13,
+          "display": "todo",
+          "spoken": "todo",
+          "start_ms": 5293,
+          "end_ms": 5519
+        },
+        {
+          "index": 14,
+          "display": "el",
+          "spoken": "el",
+          "start_ms": 5532,
+          "end_ms": 5612
+        },
+        {
+          "index": 15,
+          "display": "bosque",
+          "spoken": "bosque",
+          "start_ms": 5625,
+          "end_ms": 5997
+        },
+        {
+          "index": 16,
+          "display": "es",
+          "spoken": "es",
+          "start_ms": 6011,
+          "end_ms": 6117
+        },
+        {
+          "index": 17,
+          "display": "más",
+          "spoken": "más",
+          "start_ms": 6130,
+          "end_ms": 6356
+        },
+        {
+          "index": 18,
+          "display": "rápido",
+          "spoken": "rápido",
+          "start_ms": 6370,
+          "end_ms": 6742
+        },
+        {
+          "index": 19,
+          "display": "que",
+          "spoken": "que",
+          "start_ms": 6755,
+          "end_ms": 6848
+        },
+        {
+          "index": 20,
+          "display": "yo!\"",
+          "spoken": "yo",
+          "start_ms": 6862,
+          "end_ms": 7128
+        }
+      ]
+    },
+    "hi": {
+      "id": 27,
+      "scene_id": 9,
+      "lang": "hi",
+      "script_id": 26,
+      "version": 1,
+      "voice": "hi-IN-SwaraNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "file_path": "assets/audio/scene_01_hi_v1.mp3",
+      "duration_ms": 9935,
+      "provider": "edge-tts",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:45:05+00:00",
+      "word_timings": [
+        {
+          "index": 0,
+          "display": "एक",
+          "spoken": "एक",
+          "start_ms": 100,
+          "end_ms": 446
+        },
+        {
+          "index": 1,
+          "display": "सुनहरे",
+          "spoken": "सुनहरे",
+          "start_ms": 459,
+          "end_ms": 911
+        },
+        {
+          "index": 2,
+          "display": "हरे",
+          "spoken": "हरे",
+          "start_ms": 924,
+          "end_ms": 1270
+        },
+        {
+          "index": 3,
+          "display": "मैदान",
+          "spoken": "मैदान",
+          "start_ms": 1284,
+          "end_ms": 1803
+        },
+        {
+          "index": 4,
+          "display": "में",
+          "spoken": "में",
+          "start_ms": 1815,
+          "end_ms": 2054
+        },
+        {
+          "index": 5,
+          "display": "हैरी",
+          "spoken": "हैरी",
+          "start_ms": 2068,
+          "end_ms": 2467
+        },
+        {
+          "index": 6,
+          "display": "खरगोश",
+          "spoken": "खरगोश",
+          "start_ms": 2480,
+          "end_ms": 3052
+        },
+        {
+          "index": 7,
+          "display": "को",
+          "spoken": "को",
+          "start_ms": 3065,
+          "end_ms": 3251
+        },
+        {
+          "index": 8,
+          "display": "डींग",
+          "spoken": "डींग",
+          "start_ms": 3265,
+          "end_ms": 3624
+        },
+        {
+          "index": 9,
+          "display": "मारना",
+          "spoken": "मारना",
+          "start_ms": 3637,
+          "end_ms": 4116
+        },
+        {
+          "index": 10,
+          "display": "बहुत",
+          "spoken": "बहुत",
+          "start_ms": 4129,
+          "end_ms": 4581
+        },
+        {
+          "index": 11,
+          "display": "पसंद",
+          "spoken": "पसंद",
+          "start_ms": 4595,
+          "end_ms": 5007
+        },
+        {
+          "index": 12,
+          "display": "था।",
+          "spoken": "था",
+          "start_ms": 5020,
+          "end_ms": 5406
+        },
+        {
+          "index": 13,
+          "display": "\"इस",
+          "spoken": "इस",
+          "start_ms": 6327,
+          "end_ms": 6646
+        },
+        {
+          "index": 14,
+          "display": "पूरे",
+          "spoken": "पूरे",
+          "start_ms": 6659,
+          "end_ms": 7058
+        },
+        {
+          "index": 15,
+          "display": "जंगल",
+          "spoken": "जंगल",
+          "start_ms": 7071,
+          "end_ms": 7483
+        },
+        {
+          "index": 16,
+          "display": "में",
+          "spoken": "में",
+          "start_ms": 7497,
+          "end_ms": 7670
+        },
+        {
+          "index": 17,
+          "display": "मुझसे",
+          "spoken": "मुझसे",
+          "start_ms": 7683,
+          "end_ms": 8148
+        },
+        {
+          "index": 18,
+          "display": "तेज़",
+          "spoken": "तेज़",
+          "start_ms": 8162,
+          "end_ms": 8494
+        },
+        {
+          "index": 19,
+          "display": "कोई",
+          "spoken": "कोई",
+          "start_ms": 8507,
+          "end_ms": 8813
+        },
+        {
+          "index": 20,
+          "display": "नहीं",
+          "spoken": "नहीं",
+          "start_ms": 8827,
+          "end_ms": 9479
+        },
+        {
+          "index": 21,
+          "display": "है!\"",
+          "spoken": "है",
+          "start_ms": 9492,
+          "end_ms": 9585
+        }
+      ]
+    }
+  },
+  "readiness": {
+    "prompt": "current",
+    "image": "missing",
+    "audio": {
+      "en": "current",
+      "es": "current",
+      "hi": "current"
+    }
+  }
+}

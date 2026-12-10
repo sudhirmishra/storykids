@@ -1,0 +1,142 @@
+[
+  {
+    "index": 0,
+    "display": "Toby",
+    "spoken": "Toby",
+    "start_ms": 103,
+    "end_ms": 542
+  },
+  {
+    "index": 1,
+    "display": "the",
+    "spoken": "the",
+    "start_ms": 555,
+    "end_ms": 688
+  },
+  {
+    "index": 2,
+    "display": "Tortoise",
+    "spoken": "Tortoise",
+    "start_ms": 702,
+    "end_ms": 1181
+  },
+  {
+    "index": 3,
+    "display": "adjusted",
+    "spoken": "adjusted",
+    "start_ms": 1194,
+    "end_ms": 1819
+  },
+  {
+    "index": 4,
+    "display": "his",
+    "spoken": "his",
+    "start_ms": 1832,
+    "end_ms": 2045
+  },
+  {
+    "index": 5,
+    "display": "blue",
+    "spoken": "blue",
+    "start_ms": 2058,
+    "end_ms": 2364
+  },
+  {
+    "index": 6,
+    "display": "cap",
+    "spoken": "cap",
+    "start_ms": 2377,
+    "end_ms": 2789
+  },
+  {
+    "index": 7,
+    "display": "and",
+    "spoken": "and",
+    "start_ms": 2803,
+    "end_ms": 2976
+  },
+  {
+    "index": 8,
+    "display": "smiled",
+    "spoken": "smiled",
+    "start_ms": 2989,
+    "end_ms": 3561
+  },
+  {
+    "index": 9,
+    "display": "kindly.",
+    "spoken": "kindly",
+    "start_ms": 3574,
+    "end_ms": 4252
+  },
+  {
+    "index": 10,
+    "display": "\"Let's",
+    "spoken": "Let's",
+    "start_ms": 5173,
+    "end_ms": 5519
+  },
+  {
+    "index": 11,
+    "display": "have",
+    "spoken": "have",
+    "start_ms": 5532,
+    "end_ms": 5745
+  },
+  {
+    "index": 12,
+    "display": "a",
+    "spoken": "a",
+    "start_ms": 5758,
+    "end_ms": 5838
+  },
+  {
+    "index": 13,
+    "display": "race",
+    "spoken": "race",
+    "start_ms": 5838,
+    "end_ms": 6237
+  },
+  {
+    "index": 14,
+    "display": "to",
+    "spoken": "to",
+    "start_ms": 6250,
+    "end_ms": 6383
+  },
+  {
+    "index": 15,
+    "display": "the",
+    "spoken": "the",
+    "start_ms": 6396,
+    "end_ms": 6529
+  },
+  {
+    "index": 16,
+    "display": "big",
+    "spoken": "big",
+    "start_ms": 6543,
+    "end_ms": 6849
+  },
+  {
+    "index": 17,
+    "display": "willow",
+    "spoken": "willow",
+    "start_ms": 6862,
+    "end_ms": 7248
+  },
+  {
+    "index": 18,
+    "display": "tree,",
+    "spoken": "tree",
+    "start_ms": 7261,
+    "end_ms": 7687
+  },
+  {
+    "index": 19,
+    "display": "Harry!\"",
+    "spoken": "Harry",
+    "start_ms": 7952,
+    "end_ms": 8431
+  }
+]

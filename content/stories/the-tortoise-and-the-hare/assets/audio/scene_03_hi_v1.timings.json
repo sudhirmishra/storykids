@@ -1,0 +1,149 @@
+[
+  {
+    "index": 0,
+    "display": "एक,",
+    "spoken": "एक",
+    "start_ms": 100,
+    "end_ms": 672
+  },
+  {
+    "index": 1,
+    "display": "दो,",
+    "spoken": "दो",
+    "start_ms": 818,
+    "end_ms": 1337
+  },
+  {
+    "index": 2,
+    "display": "तीन,",
+    "spoken": "तीन",
+    "start_ms": 1589,
+    "end_ms": 2241
+  },
+  {
+    "index": 3,
+    "display": "भागो!",
+    "spoken": "भागो",
+    "start_ms": 2414,
+    "end_ms": 3159
+  },
+  {
+    "index": 4,
+    "display": "हैरी",
+    "spoken": "हैरी",
+    "start_ms": 4079,
+    "end_ms": 4544
+  },
+  {
+    "index": 5,
+    "display": "धूल",
+    "spoken": "धूल",
+    "start_ms": 4558,
+    "end_ms": 4930
+  },
+  {
+    "index": 6,
+    "display": "उड़ाता",
+    "spoken": "उड़ाता",
+    "start_ms": 4944,
+    "end_ms": 5370
+  },
+  {
+    "index": 7,
+    "display": "हुआ",
+    "spoken": "हुआ",
+    "start_ms": 5382,
+    "end_ms": 5701
+  },
+  {
+    "index": 8,
+    "display": "हवा",
+    "spoken": "हवा",
+    "start_ms": 5715,
+    "end_ms": 6087
+  },
+  {
+    "index": 9,
+    "display": "की",
+    "spoken": "की",
+    "start_ms": 6101,
+    "end_ms": 6287
+  },
+  {
+    "index": 10,
+    "display": "तरह",
+    "spoken": "तरह",
+    "start_ms": 6300,
+    "end_ms": 6672
+  },
+  {
+    "index": 11,
+    "display": "आगे",
+    "spoken": "आगे",
+    "start_ms": 6686,
+    "end_ms": 7032
+  },
+  {
+    "index": 12,
+    "display": "निकल",
+    "spoken": "निकल",
+    "start_ms": 7045,
+    "end_ms": 7391
+  },
+  {
+    "index": 13,
+    "display": "गया,",
+    "spoken": "गया",
+    "start_ms": 7404,
+    "end_ms": 7803
+  },
+  {
+    "index": 14,
+    "display": "और",
+    "spoken": "और",
+    "start_ms": 8082,
+    "end_ms": 8375
+  },
+  {
+    "index": 15,
+    "display": "टोबी",
+    "spoken": "टोबी",
+    "start_ms": 8388,
+    "end_ms": 8867
+  },
+  {
+    "index": 16,
+    "display": "आराम",
+    "spoken": "आराम",
+    "start_ms": 8880,
+    "end_ms": 9332
+  },
+  {
+    "index": 17,
+    "display": "से",
+    "spoken": "से",
+    "start_ms": 9345,
+    "end_ms": 9571
+  },
+  {
+    "index": 18,
+    "display": "कदम",
+    "spoken": "कदम",
+    "start_ms": 9585,
+    "end_ms": 9931
+  },
+  {
+    "index": 19,
+    "display": "बढ़ाने",
+    "spoken": "बढ़ाने",
+    "start_ms": 9944,
+    "end_ms": 10409
+  },
+  {
+    "index": 20,
+    "display": "लगा।",
+    "spoken": "लगा",
+    "start_ms": 10422,
+    "end_ms": 10874
+  }
+]

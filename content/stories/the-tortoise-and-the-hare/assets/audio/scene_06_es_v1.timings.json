@@ -1,0 +1,142 @@
+[
+  {
+    "index": 0,
+    "display": "Paso",
+    "spoken": "Paso",
+    "start_ms": 103,
+    "end_ms": 382
+  },
+  {
+    "index": 1,
+    "display": "a",
+    "spoken": "a",
+    "start_ms": 396,
+    "end_ms": 476
+  },
+  {
+    "index": 2,
+    "display": "paso,",
+    "spoken": "paso",
+    "start_ms": 462,
+    "end_ms": 927
+  },
+  {
+    "index": 3,
+    "display": "Toby",
+    "spoken": "Toby",
+    "start_ms": 1247,
+    "end_ms": 1526
+  },
+  {
+    "index": 4,
+    "display": "nunca",
+    "spoken": "nunca",
+    "start_ms": 1539,
+    "end_ms": 1951
+  },
+  {
+    "index": 5,
+    "display": "se",
+    "spoken": "se",
+    "start_ms": 1965,
+    "end_ms": 2111
+  },
+  {
+    "index": 6,
+    "display": "detuvo.",
+    "spoken": "detuvo",
+    "start_ms": 2124,
+    "end_ms": 2656
+  },
+  {
+    "index": 7,
+    "display": "Con",
+    "spoken": "Con",
+    "start_ms": 3590,
+    "end_ms": 3776
+  },
+  {
+    "index": 8,
+    "display": "su",
+    "spoken": "su",
+    "start_ms": 3790,
+    "end_ms": 3923
+  },
+  {
+    "index": 9,
+    "display": "gorra",
+    "spoken": "gorra",
+    "start_ms": 3936,
+    "end_ms": 4215
+  },
+  {
+    "index": 10,
+    "display": "azul,",
+    "spoken": "azul",
+    "start_ms": 4229,
+    "end_ms": 4628
+  },
+  {
+    "index": 11,
+    "display": "pasó",
+    "spoken": "pasó",
+    "start_ms": 4947,
+    "end_ms": 5253
+  },
+  {
+    "index": 12,
+    "display": "en",
+    "spoken": "en",
+    "start_ms": 5266,
+    "end_ms": 5372
+  },
+  {
+    "index": 13,
+    "display": "silencio",
+    "spoken": "silencio",
+    "start_ms": 5386,
+    "end_ms": 5931
+  },
+  {
+    "index": 14,
+    "display": "justo",
+    "spoken": "justo",
+    "start_ms": 5944,
+    "end_ms": 6370
+  },
+  {
+    "index": 15,
+    "display": "frente",
+    "spoken": "frente",
+    "start_ms": 6383,
+    "end_ms": 6676
+  },
+  {
+    "index": 16,
+    "display": "a",
+    "spoken": "a",
+    "start_ms": 6689,
+    "end_ms": 6769
+  },
+  {
+    "index": 17,
+    "display": "la",
+    "spoken": "la",
+    "start_ms": 6729,
+    "end_ms": 6849
+  },
+  {
+    "index": 18,
+    "display": "liebre",
+    "spoken": "liebre",
+    "start_ms": 6862,
+    "end_ms": 7221
+  },
+  {
+    "index": 19,
+    "display": "dormida.",
+    "spoken": "dormida",
+    "start_ms": 7234,
+    "end_ms": 7792
+  }
+]

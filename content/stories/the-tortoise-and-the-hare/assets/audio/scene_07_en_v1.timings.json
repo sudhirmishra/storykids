@@ -1,0 +1,156 @@
+[
+  {
+    "index": 0,
+    "display": "Suddenly",
+    "spoken": "Suddenly",
+    "start_ms": 103,
+    "end_ms": 768
+  },
+  {
+    "index": 1,
+    "display": "Harry",
+    "spoken": "Harry",
+    "start_ms": 781,
+    "end_ms": 1207
+  },
+  {
+    "index": 2,
+    "display": "woke",
+    "spoken": "woke",
+    "start_ms": 1220,
+    "end_ms": 1539
+  },
+  {
+    "index": 3,
+    "display": "up",
+    "spoken": "up",
+    "start_ms": 1553,
+    "end_ms": 1779
+  },
+  {
+    "index": 4,
+    "display": "with",
+    "spoken": "with",
+    "start_ms": 1792,
+    "end_ms": 1965
+  },
+  {
+    "index": 5,
+    "display": "a",
+    "spoken": "a",
+    "start_ms": 1978,
+    "end_ms": 2058
+  },
+  {
+    "index": 6,
+    "display": "gasp!",
+    "spoken": "gasp",
+    "start_ms": 2058,
+    "end_ms": 2643
+  },
+  {
+    "index": 7,
+    "display": "He",
+    "spoken": "He",
+    "start_ms": 3577,
+    "end_ms": 3790
+  },
+  {
+    "index": 8,
+    "display": "leaped",
+    "spoken": "leaped",
+    "start_ms": 3803,
+    "end_ms": 4175
+  },
+  {
+    "index": 9,
+    "display": "up",
+    "spoken": "up",
+    "start_ms": 4189,
+    "end_ms": 4428
+  },
+  {
+    "index": 10,
+    "display": "and",
+    "spoken": "and",
+    "start_ms": 4442,
+    "end_ms": 4615
+  },
+  {
+    "index": 11,
+    "display": "sprinted",
+    "spoken": "sprinted",
+    "start_ms": 4628,
+    "end_ms": 5253
+  },
+  {
+    "index": 12,
+    "display": "as",
+    "spoken": "as",
+    "start_ms": 5266,
+    "end_ms": 5492
+  },
+  {
+    "index": 13,
+    "display": "fast",
+    "spoken": "fast",
+    "start_ms": 5505,
+    "end_ms": 5970
+  },
+  {
+    "index": 14,
+    "display": "as",
+    "spoken": "as",
+    "start_ms": 5984,
+    "end_ms": 6104
+  },
+  {
+    "index": 15,
+    "display": "he",
+    "spoken": "he",
+    "start_ms": 6117,
+    "end_ms": 6237
+  },
+  {
+    "index": 16,
+    "display": "could",
+    "spoken": "could",
+    "start_ms": 6250,
+    "end_ms": 6449
+  },
+  {
+    "index": 17,
+    "display": "toward",
+    "spoken": "toward",
+    "start_ms": 6463,
+    "end_ms": 6835
+  },
+  {
+    "index": 18,
+    "display": "the",
+    "spoken": "the",
+    "start_ms": 6848,
+    "end_ms": 6954
+  },
+  {
+    "index": 19,
+    "display": "big",
+    "spoken": "big",
+    "start_ms": 6968,
+    "end_ms": 7261
+  },
+  {
+    "index": 20,
+    "display": "willow",
+    "spoken": "willow",
+    "start_ms": 7274,
+    "end_ms": 7646
+  },
+  {
+    "index": 21,
+    "display": "tree.",
+    "spoken": "tree",
+    "start_ms": 7660,
+    "end_ms": 8099
+  }
+]

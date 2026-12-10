@@ -1,0 +1,135 @@
+[
+  {
+    "index": 0,
+    "display": "Ready,",
+    "spoken": "Ready",
+    "start_ms": 103,
+    "end_ms": 582
+  },
+  {
+    "index": 1,
+    "display": "set,",
+    "spoken": "set",
+    "start_ms": 888,
+    "end_ms": 1300
+  },
+  {
+    "index": 2,
+    "display": "go!",
+    "spoken": "go",
+    "start_ms": 1553,
+    "end_ms": 1965
+  },
+  {
+    "index": 3,
+    "display": "Harry",
+    "spoken": "Harry",
+    "start_ms": 2886,
+    "end_ms": 3312
+  },
+  {
+    "index": 4,
+    "display": "zoomed",
+    "spoken": "zoomed",
+    "start_ms": 3324,
+    "end_ms": 3736
+  },
+  {
+    "index": 5,
+    "display": "ahead",
+    "spoken": "ahead",
+    "start_ms": 3750,
+    "end_ms": 4122
+  },
+  {
+    "index": 6,
+    "display": "in",
+    "spoken": "in",
+    "start_ms": 4136,
+    "end_ms": 4282
+  },
+  {
+    "index": 7,
+    "display": "a",
+    "spoken": "a",
+    "start_ms": 4295,
+    "end_ms": 4388
+  },
+  {
+    "index": 8,
+    "display": "dusty",
+    "spoken": "dusty",
+    "start_ms": 4402,
+    "end_ms": 4854
+  },
+  {
+    "index": 9,
+    "display": "blur,",
+    "spoken": "blur",
+    "start_ms": 4867,
+    "end_ms": 5293
+  },
+  {
+    "index": 10,
+    "display": "while",
+    "spoken": "while",
+    "start_ms": 5638,
+    "end_ms": 5877
+  },
+  {
+    "index": 11,
+    "display": "Toby",
+    "spoken": "Toby",
+    "start_ms": 5891,
+    "end_ms": 6330
+  },
+  {
+    "index": 12,
+    "display": "took",
+    "spoken": "took",
+    "start_ms": 6343,
+    "end_ms": 6636
+  },
+  {
+    "index": 13,
+    "display": "one",
+    "spoken": "one",
+    "start_ms": 6649,
+    "end_ms": 6981
+  },
+  {
+    "index": 14,
+    "display": "calm,",
+    "spoken": "calm",
+    "start_ms": 6995,
+    "end_ms": 7394
+  },
+  {
+    "index": 15,
+    "display": "steady",
+    "spoken": "steady",
+    "start_ms": 7739,
+    "end_ms": 8165
+  },
+  {
+    "index": 16,
+    "display": "step",
+    "spoken": "step",
+    "start_ms": 8178,
+    "end_ms": 8630
+  },
+  {
+    "index": 17,
+    "display": "after",
+    "spoken": "after",
+    "start_ms": 8644,
+    "end_ms": 9043
+  },
+  {
+    "index": 18,
+    "display": "another.",
+    "spoken": "another",
+    "start_ms": 9056,
+    "end_ms": 9601
+  }
+]

@@ -1,0 +1,106 @@
+{
+  "id": 2,
+  "slug": "the-tortoise-and-the-hare",
+  "default_lang": "en",
+  "age_group": "4-7",
+  "art_style_bible": "Vibrant hand-inked comic-art children's picture-book illustration, crisp dark-brown expressive ink linework, rich sunlit gouache and watercolor shading, bright cheerful meadow daylight and warm golden rim lighting, charming cartoon proportions, expressive eyes and playful body language, clean readable silhouettes, lush stylized grass and wildflowers, strictly NO text, NO words, NO letters, NO numbers, NO speech bubbles, NO signs with writing, NO comic panel borders.",
+  "cover_scene_number": 8,
+  "status": "published",
+  "created_at": "2026-12-10T21:44:34+00:00",
+  "updated_at": "2026-12-10T21:54:17+00:00",
+  "translations": {
+    "en": {
+      "id": 4,
+      "story_id": 2,
+      "lang": "en",
+      "title": "The Tortoise and the Hare",
+      "subtitle": "Slow and steady wins the race",
+      "summary": "Speedy Harry the Hare challenges gentle Toby the Tortoise to a big meadow race—and learns a joyful lesson about never giving up.",
+      "moral": "Slow and steady wins the race.",
+      "narrator_voice": "en-US-AnaNeural",
+      "updated_at": "2026-12-10T21:44:34+00:00"
+    },
+    "es": {
+      "id": 6,
+      "story_id": 2,
+      "lang": "es",
+      "title": "La Tortuga y la Liebre",
+      "subtitle": "Despacio y constante se gana la carrera",
+      "summary": "La veloz liebre Harry reta a la tranquila tortuga Toby a una gran carrera en el prado y aprende que la constancia siempre triunfa.",
+      "moral": "Despacio y constante se gana la carrera.",
+      "narrator_voice": "es-MX-DaliaNeural",
+      "updated_at": "2026-12-10T21:44:34+00:00"
+    },
+    "hi": {
+      "id": 5,
+      "story_id": 2,
+      "lang": "hi",
+      "title": "कछुआ और खरगोश",
+      "subtitle": "धीरे और लगातार चलने वाला ही जीतता है",
+      "summary": "तेज़ दौड़ने वाला हैरी खरगोश शांत टोबी कछुए के साथ दौड़ लगाता है—और सीखता है कि लगातार मेहनत करने से ही जीत मिलती है।",
+      "moral": "धीरे और लगातार चलने वाला ही जीतता है।",
+      "narrator_voice": "hi-IN-SwaraNeural",
+      "updated_at": "2026-12-10T21:44:34+00:00"
+    }
+  },
+  "characters": [
+    {
+      "id": 3,
+      "story_id": 2,
+      "name": "Toby the Tortoise",
+      "role": "Calm, determined little tortoise",
+      "visual_description": "Adorable cartoon tortoise wearing a bright royal-blue peaked baseball cap tilted cheerfully on his head. He has soft sage-green skin, big warm friendly dark-brown eyes, a gentle confident smile, a rounded olive-green domed shell patterned with warm golden-ochre hexagonal patches, cream-yellow underbelly plastron, and sturdy little legs.",
+      "voice_style": "Calm, warm, steady, and encouraging",
+      "created_at": "2026-12-10T21:44:34+00:00",
+      "updated_at": "2026-12-10T21:44:34+00:00"
+    },
+    {
+      "id": 4,
+      "story_id": 2,
+      "name": "Harry the Hare",
+      "role": "Speedy, energetic, playful hare",
+      "visual_description": "Lanky energetic cartoon hare wearing a bright emerald-green knotted bandana tied neatly around his neck. He has warm caramel-tan fur, cream-colored chest and muzzle, very tall expressive sandy-brown ears with soft cream inner ears, bright lively amber eyes, a twitching pink nose, long nimble springy legs, and a fluffy white cottontail.",
+      "voice_style": "Fast, bouncy, playful, and enthusiastic",
+      "created_at": "2026-12-10T21:44:34+00:00",
+      "updated_at": "2026-12-10T21:44:34+00:00"
+    }
+  ],
+  "master_scripts": {
+    "en": {
+      "id": 4,
+      "story_id": 2,
+      "lang": "en",
+      "version": 1,
+      "raw_text": "In a sunny green meadow, Harry the Hare loved to boast. 'Nobody in the whole woods is faster than me!' Toby the Tortoise adjusted his blue cap and smiled kindly. 'Let's have a race to the big willow tree, Harry!' Ready, set, go! Harry zoomed ahead in a dusty blur, while Toby took one calm, steady step after another. Halfway up the sunny hill, Harry looked back and giggled. Toby was still a tiny dot far down the winding path. 'I have plenty of time!' yawned Harry. He curled up under a shady apple tree and drifted into a cozy nap. Step by step, Toby never stopped. Wearing his blue cap, he walked quietly right past the snoring hare under the tree. Suddenly Harry woke up with a gasp! He leaped up and sprinted as fast as he could toward the big willow tree. Toby crossed the finish ribbon first as everyone cheered! Harry smiled and clapped, learning that slow and steady wins the race.",
+      "notes": "",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:44:34+00:00"
+    },
+    "es": {
+      "id": 6,
+      "story_id": 2,
+      "lang": "es",
+      "version": 1,
+      "raw_text": "En un prado soleado, a Harry la Liebre le encantaba presumir. '¡Nadie en todo el bosque es más rápido que yo!' Toby la Tortuga ajustó su gorra azul y sonrió amablemente. '¡Hagamos una carrera hasta el gran sauce, Harry!' ¡En sus marcas, listos, ya! Harry salió disparado en una nube de polvo, mientras Toby dio su primer paso firme. A mitad de la colina, Harry miró atrás y se rió. Toby era apenas un puntito lejano en el camino. '¡Tengo tiempo de sobra!' bostezó Harry. Se acurrucó bajo un manzano con sombra y se quedó profundamente dormido. Paso a paso, Toby nunca se detuvo. Con su gorra azul, pasó en silencio justo frente a la liebre dormida. ¡De pronto Harry despertó sobresaltado! Saltó de un brinco y corrió a toda velocidad hacia el gran sauce. ¡Toby cruzó la cinta primero mientras todos celebraban! Harry sonrió y aplaudió, aprendiendo que despacio y constante se gana la carrera.",
+      "notes": "",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:44:34+00:00"
+    },
+    "hi": {
+      "id": 5,
+      "story_id": 2,
+      "lang": "hi",
+      "version": 1,
+      "raw_text": "एक सुनहरे हरे मैदान में हैरी खरगोश को डींग मारना बहुत पसंद था। 'इस पूरे जंगल में मुझसे तेज़ कोई नहीं है!' टोबी कछुए ने अपनी नीली टोपी ठीक की और प्यार से मुस्कुराया। 'चलो बड़े पेड़ तक दौड़ लगाते हैं, हैरी!' एक, दो, तीन, भागो! हैरी धूल उड़ाता हुआ हवा की तरह आगे निकल गया, और टोबी आराम से कदम बढ़ाने लगा। धूप भरी पहाड़ी पर आधे रास्ते पहुँचकर हैरी ने पीछे मुड़कर हँसा। टोबी अभी भी घुमावदार रास्ते पर बहुत दूर था। 'मेरे पास तो बहुत समय है!' हैरी ने जम्हाई ली। वह एक छायादार सेब के पेड़ के नीचे गहरी नींद में सो गया। कदम-दर-कदम, टोबी कभी नहीं रुका। अपनी नीली टोपी पहने वह पेड़ के नीचे खर्राटे लेते खरगोश के पास से चुपचाप आगे बढ़ गया। अचानक हैरी हड़बड़ाकर जाग गया! वह उछलकर खड़ा हुआ और पूरी ताकत से बड़े पेड़ की तरफ़ सरपट दौड़ा। सबकी तालियों के बीच टोबी ने सबसे पहले जीत का फीता पार किया! हैरी ने मुस्कुराकर ताली बजाई और सीखा कि धीरे और लगातार चलने वाला ही जीतता है।",
+      "notes": "",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:44:34+00:00"
+    }
+  },
+  "languages": [
+    "en",
+    "es",
+    "hi"
+  ],
+  "scene_count": 8
+}

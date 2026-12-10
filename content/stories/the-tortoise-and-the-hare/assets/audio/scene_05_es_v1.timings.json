@@ -1,0 +1,128 @@
+[
+  {
+    "index": 0,
+    "display": "\"¡Tengo",
+    "spoken": "Tengo",
+    "start_ms": 103,
+    "end_ms": 369
+  },
+  {
+    "index": 1,
+    "display": "tiempo",
+    "spoken": "tiempo",
+    "start_ms": 382,
+    "end_ms": 768
+  },
+  {
+    "index": 2,
+    "display": "de",
+    "spoken": "de",
+    "start_ms": 781,
+    "end_ms": 887
+  },
+  {
+    "index": 3,
+    "display": "sobra!\"",
+    "spoken": "sobra",
+    "start_ms": 901,
+    "end_ms": 1287
+  },
+  {
+    "index": 4,
+    "display": "bostezó",
+    "spoken": "bostezó",
+    "start_ms": 1526,
+    "end_ms": 2045
+  },
+  {
+    "index": 5,
+    "display": "Harry.",
+    "spoken": "Harry",
+    "start_ms": 2058,
+    "end_ms": 2523
+  },
+  {
+    "index": 6,
+    "display": "Se",
+    "spoken": "Se",
+    "start_ms": 3444,
+    "end_ms": 3590
+  },
+  {
+    "index": 7,
+    "display": "acurrucó",
+    "spoken": "acurrucó",
+    "start_ms": 3604,
+    "end_ms": 4083
+  },
+  {
+    "index": 8,
+    "display": "bajo",
+    "spoken": "bajo",
+    "start_ms": 4096,
+    "end_ms": 4349
+  },
+  {
+    "index": 9,
+    "display": "un",
+    "spoken": "un",
+    "start_ms": 4362,
+    "end_ms": 4508
+  },
+  {
+    "index": 10,
+    "display": "manzano",
+    "spoken": "manzano",
+    "start_ms": 4521,
+    "end_ms": 5026
+  },
+  {
+    "index": 11,
+    "display": "con",
+    "spoken": "con",
+    "start_ms": 5040,
+    "end_ms": 5226
+  },
+  {
+    "index": 12,
+    "display": "sombra",
+    "spoken": "sombra",
+    "start_ms": 5239,
+    "end_ms": 5651
+  },
+  {
+    "index": 13,
+    "display": "y",
+    "spoken": "y",
+    "start_ms": 5665,
+    "end_ms": 5745
+  },
+  {
+    "index": 14,
+    "display": "se",
+    "spoken": "se",
+    "start_ms": 5745,
+    "end_ms": 5905
+  },
+  {
+    "index": 15,
+    "display": "quedó",
+    "spoken": "quedó",
+    "start_ms": 5918,
+    "end_ms": 6184
+  },
+  {
+    "index": 16,
+    "display": "profundamente",
+    "spoken": "profundamente",
+    "start_ms": 6197,
+    "end_ms": 7115
+  },
+  {
+    "index": 17,
+    "display": "dormido.",
+    "spoken": "dormido",
+    "start_ms": 7128,
+    "end_ms": 7686
+  }
+]

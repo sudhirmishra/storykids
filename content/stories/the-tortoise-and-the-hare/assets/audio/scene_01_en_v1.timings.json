@@ -1,0 +1,142 @@
+[
+  {
+    "index": 0,
+    "display": "In",
+    "spoken": "In",
+    "start_ms": 103,
+    "end_ms": 276
+  },
+  {
+    "index": 1,
+    "display": "a",
+    "spoken": "a",
+    "start_ms": 289,
+    "end_ms": 369
+  },
+  {
+    "index": 2,
+    "display": "sunny",
+    "spoken": "sunny",
+    "start_ms": 369,
+    "end_ms": 808
+  },
+  {
+    "index": 3,
+    "display": "green",
+    "spoken": "green",
+    "start_ms": 821,
+    "end_ms": 1207
+  },
+  {
+    "index": 4,
+    "display": "meadow,",
+    "spoken": "meadow",
+    "start_ms": 1220,
+    "end_ms": 1672
+  },
+  {
+    "index": 5,
+    "display": "Harry",
+    "spoken": "Harry",
+    "start_ms": 1992,
+    "end_ms": 2391
+  },
+  {
+    "index": 6,
+    "display": "the",
+    "spoken": "the",
+    "start_ms": 2404,
+    "end_ms": 2537
+  },
+  {
+    "index": 7,
+    "display": "Hare",
+    "spoken": "Hare",
+    "start_ms": 2550,
+    "end_ms": 2922
+  },
+  {
+    "index": 8,
+    "display": "loved",
+    "spoken": "loved",
+    "start_ms": 2936,
+    "end_ms": 3348
+  },
+  {
+    "index": 9,
+    "display": "to",
+    "spoken": "to",
+    "start_ms": 3361,
+    "end_ms": 3494
+  },
+  {
+    "index": 10,
+    "display": "boast.",
+    "spoken": "boast",
+    "start_ms": 3507,
+    "end_ms": 4079
+  },
+  {
+    "index": 11,
+    "display": "\"Nobody",
+    "spoken": "Nobody",
+    "start_ms": 5000,
+    "end_ms": 5598
+  },
+  {
+    "index": 12,
+    "display": "in",
+    "spoken": "in",
+    "start_ms": 5612,
+    "end_ms": 5745
+  },
+  {
+    "index": 13,
+    "display": "the",
+    "spoken": "the",
+    "start_ms": 5758,
+    "end_ms": 5838
+  },
+  {
+    "index": 14,
+    "display": "whole",
+    "spoken": "whole",
+    "start_ms": 5851,
+    "end_ms": 6250
+  },
+  {
+    "index": 15,
+    "display": "woods",
+    "spoken": "woods",
+    "start_ms": 6263,
+    "end_ms": 6662
+  },
+  {
+    "index": 16,
+    "display": "is",
+    "spoken": "is",
+    "start_ms": 6676,
+    "end_ms": 6875
+  },
+  {
+    "index": 17,
+    "display": "faster",
+    "spoken": "faster",
+    "start_ms": 6888,
+    "end_ms": 7433
+  },
+  {
+    "index": 18,
+    "display": "than",
+    "spoken": "than",
+    "start_ms": 7447,
+    "end_ms": 7646
+  },
+  {
+    "index": 19,
+    "display": "me!\"",
+    "spoken": "me",
+    "start_ms": 7660,
+    "end_ms": 7979
+  }
+]

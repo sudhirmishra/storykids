@@ -1,0 +1,577 @@
+{
+  "id": 14,
+  "story_id": 2,
+  "scene_number": 6,
+  "title": "Slow and Steady Wins the Way",
+  "narrative_beat": "Toby marches quietly and steadily right past the deeply sleeping Harry under the apple tree, determined and focused on the trail ahead.",
+  "setting": "Meadow trail passing right beside the shady apple tree in warm afternoon light",
+  "mood": "persevering",
+  "camera_shot": "low-angle heroic tracking shot",
+  "created_at": "2026-12-10T21:44:34+00:00",
+  "updated_at": "2026-12-10T21:44:34+00:00",
+  "characters": [
+    "Toby the Tortoise",
+    "Harry the Hare"
+  ],
+  "scripts": {
+    "en": {
+      "id": 40,
+      "scene_id": 14,
+      "lang": "en",
+      "version": 1,
+      "script_type": "voiceover",
+      "narration_text": "Step by step, Toby never stopped. Wearing his blue cap, he walked quietly right past the snoring hare under the tree.",
+      "audio_script": "Step by step, Toby never stopped. Wearing his blue cap, he walked quietly right past the snoring hare under the tree.",
+      "delivery_notes": "Steady, encouraging, quietly triumphant tone",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:44:34+00:00"
+    },
+    "es": {
+      "id": 42,
+      "scene_id": 14,
+      "lang": "es",
+      "version": 1,
+      "script_type": "voiceover",
+      "narration_text": "Paso a paso, Toby nunca se detuvo. Con su gorra azul, pasó en silencio justo frente a la liebre dormida.",
+      "audio_script": "Paso a paso, Toby nunca se detuvo. Con su gorra azul, pasó en silencio justo frente a la liebre dormida.",
+      "delivery_notes": "Steady, warm, inspiring Spanish narration",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:44:34+00:00"
+    },
+    "hi": {
+      "id": 41,
+      "scene_id": 14,
+      "lang": "hi",
+      "version": 1,
+      "script_type": "voiceover",
+      "narration_text": "कदम-दर-कदम, टोबी कभी नहीं रुका। अपनी नीली टोपी पहने वह पेड़ के नीचे खर्राटे लेते खरगोश के पास से चुपचाप आगे बढ़ गया।",
+      "audio_script": "कदम-दर-कदम, टोबी कभी नहीं रुका। अपनी नीली टोपी पहने वह पेड़ के नीचे खर्राटे लेते खरगोश के पास से चुपचाप आगे बढ़ गया।",
+      "delivery_notes": "Calm, steady, inspiring Hindi narration",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:44:34+00:00"
+    }
+  },
+  "image_prompt": {
+    "id": 14,
+    "scene_id": 14,
+    "version": 1,
+    "prompt_text": "Heroic low-angle comic-art illustration along the sunlit dirt trail in warm golden afternoon light. In the crisp left-center foreground, Toby the Tortoise wearing his bright royal-blue baseball cap walks purposefully forward step by step, olive-green hexagonal shell gleaming in the warm sun, eyes focused bravely ahead with a quiet determined smile. In the soft dappled shade of the apple tree just behind him on the right, Harry the Hare in his emerald-green neck bandana remains fast asleep curled on the mossy roots, completely unaware. Golden sunbeams illuminating the trail ahead toward the distant willow tree, crisp hand-inked lines and rich storybook watercolor. Do NOT draw any Zzz letters. Strictly no text, no words, no letters, no speech bubbles, no borders.",
+    "negative_prompt": "text, words, letters, speech bubbles, captions, typography, watermark, signature, logo, frame border",
+    "aspect_ratio": "4:3",
+    "style_tags": "persevering, low-angle, golden afternoon",
+    "source_script_id": 40,
+    "is_active": 1,
+    "created_at": "2026-12-10T21:44:34+00:00"
+  },
+  "image": null,
+  "audio": {
+    "en": {
+      "id": 40,
+      "scene_id": 14,
+      "lang": "en",
+      "script_id": 40,
+      "version": 1,
+      "voice": "en-US-AnaNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "file_path": "assets/audio/scene_06_en_v1.mp3",
+      "duration_ms": 10124,
+      "provider": "edge-tts",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:45:41+00:00",
+      "word_timings": [
+        {
+          "index": 0,
+          "display": "Step",
+          "spoken": "Step",
+          "start_ms": 103,
+          "end_ms": 582
+        },
+        {
+          "index": 1,
+          "display": "by",
+          "spoken": "by",
+          "start_ms": 595,
+          "end_ms": 781
+        },
+        {
+          "index": 2,
+          "display": "step,",
+          "spoken": "step",
+          "start_ms": 795,
+          "end_ms": 1274
+        },
+        {
+          "index": 3,
+          "display": "Toby",
+          "spoken": "Toby",
+          "start_ms": 1526,
+          "end_ms": 1938
+        },
+        {
+          "index": 4,
+          "display": "never",
+          "spoken": "never",
+          "start_ms": 1952,
+          "end_ms": 2351
+        },
+        {
+          "index": 5,
+          "display": "stopped.",
+          "spoken": "stopped",
+          "start_ms": 2364,
+          "end_ms": 2976
+        },
+        {
+          "index": 6,
+          "display": "Wearing",
+          "spoken": "Wearing",
+          "start_ms": 3896,
+          "end_ms": 4348
+        },
+        {
+          "index": 7,
+          "display": "his",
+          "spoken": "his",
+          "start_ms": 4362,
+          "end_ms": 4588
+        },
+        {
+          "index": 8,
+          "display": "blue",
+          "spoken": "blue",
+          "start_ms": 4601,
+          "end_ms": 4907
+        },
+        {
+          "index": 9,
+          "display": "cap,",
+          "spoken": "cap",
+          "start_ms": 4920,
+          "end_ms": 5346
+        },
+        {
+          "index": 10,
+          "display": "he",
+          "spoken": "he",
+          "start_ms": 5678,
+          "end_ms": 5824
+        },
+        {
+          "index": 11,
+          "display": "walked",
+          "spoken": "walked",
+          "start_ms": 5838,
+          "end_ms": 6250
+        },
+        {
+          "index": 12,
+          "display": "quietly",
+          "spoken": "quietly",
+          "start_ms": 6263,
+          "end_ms": 6915
+        },
+        {
+          "index": 13,
+          "display": "right",
+          "spoken": "right",
+          "start_ms": 6928,
+          "end_ms": 7274
+        },
+        {
+          "index": 14,
+          "display": "past",
+          "spoken": "past",
+          "start_ms": 7287,
+          "end_ms": 7739
+        },
+        {
+          "index": 15,
+          "display": "the",
+          "spoken": "the",
+          "start_ms": 7753,
+          "end_ms": 7846
+        },
+        {
+          "index": 16,
+          "display": "snoring",
+          "spoken": "snoring",
+          "start_ms": 7859,
+          "end_ms": 8444
+        },
+        {
+          "index": 17,
+          "display": "hare",
+          "spoken": "hare",
+          "start_ms": 8457,
+          "end_ms": 8883
+        },
+        {
+          "index": 18,
+          "display": "under",
+          "spoken": "under",
+          "start_ms": 8896,
+          "end_ms": 9189
+        },
+        {
+          "index": 19,
+          "display": "the",
+          "spoken": "the",
+          "start_ms": 9202,
+          "end_ms": 9308
+        },
+        {
+          "index": 20,
+          "display": "tree.",
+          "spoken": "tree",
+          "start_ms": 9322,
+          "end_ms": 9774
+        }
+      ]
+    },
+    "es": {
+      "id": 41,
+      "scene_id": 14,
+      "lang": "es",
+      "script_id": 42,
+      "version": 1,
+      "voice": "es-MX-DaliaNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "file_path": "assets/audio/scene_06_es_v1.mp3",
+      "duration_ms": 8142,
+      "provider": "edge-tts",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:45:43+00:00",
+      "word_timings": [
+        {
+          "index": 0,
+          "display": "Paso",
+          "spoken": "Paso",
+          "start_ms": 103,
+          "end_ms": 382
+        },
+        {
+          "index": 1,
+          "display": "a",
+          "spoken": "a",
+          "start_ms": 396,
+          "end_ms": 476
+        },
+        {
+          "index": 2,
+          "display": "paso,",
+          "spoken": "paso",
+          "start_ms": 462,
+          "end_ms": 927
+        },
+        {
+          "index": 3,
+          "display": "Toby",
+          "spoken": "Toby",
+          "start_ms": 1247,
+          "end_ms": 1526
+        },
+        {
+          "index": 4,
+          "display": "nunca",
+          "spoken": "nunca",
+          "start_ms": 1539,
+          "end_ms": 1951
+        },
+        {
+          "index": 5,
+          "display": "se",
+          "spoken": "se",
+          "start_ms": 1965,
+          "end_ms": 2111
+        },
+        {
+          "index": 6,
+          "display": "detuvo.",
+          "spoken": "detuvo",
+          "start_ms": 2124,
+          "end_ms": 2656
+        },
+        {
+          "index": 7,
+          "display": "Con",
+          "spoken": "Con",
+          "start_ms": 3590,
+          "end_ms": 3776
+        },
+        {
+          "index": 8,
+          "display": "su",
+          "spoken": "su",
+          "start_ms": 3790,
+          "end_ms": 3923
+        },
+        {
+          "index": 9,
+          "display": "gorra",
+          "spoken": "gorra",
+          "start_ms": 3936,
+          "end_ms": 4215
+        },
+        {
+          "index": 10,
+          "display": "azul,",
+          "spoken": "azul",
+          "start_ms": 4229,
+          "end_ms": 4628
+        },
+        {
+          "index": 11,
+          "display": "pasó",
+          "spoken": "pasó",
+          "start_ms": 4947,
+          "end_ms": 5253
+        },
+        {
+          "index": 12,
+          "display": "en",
+          "spoken": "en",
+          "start_ms": 5266,
+          "end_ms": 5372
+        },
+        {
+          "index": 13,
+          "display": "silencio",
+          "spoken": "silencio",
+          "start_ms": 5386,
+          "end_ms": 5931
+        },
+        {
+          "index": 14,
+          "display": "justo",
+          "spoken": "justo",
+          "start_ms": 5944,
+          "end_ms": 6370
+        },
+        {
+          "index": 15,
+          "display": "frente",
+          "spoken": "frente",
+          "start_ms": 6383,
+          "end_ms": 6676
+        },
+        {
+          "index": 16,
+          "display": "a",
+          "spoken": "a",
+          "start_ms": 6689,
+          "end_ms": 6769
+        },
+        {
+          "index": 17,
+          "display": "la",
+          "spoken": "la",
+          "start_ms": 6729,
+          "end_ms": 6849
+        },
+        {
+          "index": 18,
+          "display": "liebre",
+          "spoken": "liebre",
+          "start_ms": 6862,
+          "end_ms": 7221
+        },
+        {
+          "index": 19,
+          "display": "dormida.",
+          "spoken": "dormida",
+          "start_ms": 7234,
+          "end_ms": 7792
+        }
+      ]
+    },
+    "hi": {
+      "id": 42,
+      "scene_id": 14,
+      "lang": "hi",
+      "script_id": 41,
+      "version": 1,
+      "voice": "hi-IN-SwaraNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "file_path": "assets/audio/scene_06_hi_v1.mp3",
+      "duration_ms": 11557,
+      "provider": "edge-tts",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:45:45+00:00",
+      "word_timings": [
+        {
+          "index": 0,
+          "display": "कदम-दर-कदम,",
+          "spoken": "कदम-दर-कदम",
+          "start_ms": 100,
+          "end_ms": 1390
+        },
+        {
+          "index": 1,
+          "display": "टोबी",
+          "spoken": "टोबी",
+          "start_ms": 1510,
+          "end_ms": 1989
+        },
+        {
+          "index": 2,
+          "display": "कभी",
+          "spoken": "कभी",
+          "start_ms": 2002,
+          "end_ms": 2348
+        },
+        {
+          "index": 3,
+          "display": "नहीं",
+          "spoken": "नहीं",
+          "start_ms": 2361,
+          "end_ms": 2640
+        },
+        {
+          "index": 4,
+          "display": "रुका।",
+          "spoken": "रुका",
+          "start_ms": 2653,
+          "end_ms": 3158
+        },
+        {
+          "index": 5,
+          "display": "अपनी",
+          "spoken": "अपनी",
+          "start_ms": 4079,
+          "end_ms": 4531
+        },
+        {
+          "index": 6,
+          "display": "नीली",
+          "spoken": "नीली",
+          "start_ms": 4545,
+          "end_ms": 4944
+        },
+        {
+          "index": 7,
+          "display": "टोपी",
+          "spoken": "टोपी",
+          "start_ms": 4957,
+          "end_ms": 5383
+        },
+        {
+          "index": 8,
+          "display": "पहने",
+          "spoken": "पहने",
+          "start_ms": 5396,
+          "end_ms": 5861
+        },
+        {
+          "index": 9,
+          "display": "वह",
+          "spoken": "वह",
+          "start_ms": 5874,
+          "end_ms": 6127
+        },
+        {
+          "index": 10,
+          "display": "पेड़",
+          "spoken": "पेड़",
+          "start_ms": 6140,
+          "end_ms": 6526
+        },
+        {
+          "index": 11,
+          "display": "के",
+          "spoken": "के",
+          "start_ms": 6539,
+          "end_ms": 6712
+        },
+        {
+          "index": 12,
+          "display": "नीचे",
+          "spoken": "नीचे",
+          "start_ms": 6726,
+          "end_ms": 7191
+        },
+        {
+          "index": 13,
+          "display": "खर्राटे",
+          "spoken": "खर्राटे",
+          "start_ms": 7204,
+          "end_ms": 7776
+        },
+        {
+          "index": 14,
+          "display": "लेते",
+          "spoken": "लेते",
+          "start_ms": 7789,
+          "end_ms": 8161
+        },
+        {
+          "index": 15,
+          "display": "खरगोश",
+          "spoken": "खरगोश",
+          "start_ms": 8175,
+          "end_ms": 8747
+        },
+        {
+          "index": 16,
+          "display": "के",
+          "spoken": "के",
+          "start_ms": 8760,
+          "end_ms": 8933
+        },
+        {
+          "index": 17,
+          "display": "पास",
+          "spoken": "पास",
+          "start_ms": 8946,
+          "end_ms": 9292
+        },
+        {
+          "index": 18,
+          "display": "से",
+          "spoken": "से",
+          "start_ms": 9305,
+          "end_ms": 9518
+        },
+        {
+          "index": 19,
+          "display": "चुपचाप",
+          "spoken": "चुपचाप",
+          "start_ms": 9531,
+          "end_ms": 10156
+        },
+        {
+          "index": 20,
+          "display": "आगे",
+          "spoken": "आगे",
+          "start_ms": 10170,
+          "end_ms": 10542
+        },
+        {
+          "index": 21,
+          "display": "बढ़",
+          "spoken": "बढ़",
+          "start_ms": 10555,
+          "end_ms": 10808
+        },
+        {
+          "index": 22,
+          "display": "गया।",
+          "spoken": "गया",
+          "start_ms": 10821,
+          "end_ms": 11207
+        }
+      ]
+    }
+  },
+  "readiness": {
+    "prompt": "current",
+    "image": "missing",
+    "audio": {
+      "en": "current",
+      "es": "current",
+      "hi": "current"
+    }
+  }
+}

@@ -1,0 +1,149 @@
+[
+  {
+    "index": 0,
+    "display": "Toby",
+    "spoken": "Toby",
+    "start_ms": 103,
+    "end_ms": 542
+  },
+  {
+    "index": 1,
+    "display": "crossed",
+    "spoken": "crossed",
+    "start_ms": 555,
+    "end_ms": 1060
+  },
+  {
+    "index": 2,
+    "display": "the",
+    "spoken": "the",
+    "start_ms": 1074,
+    "end_ms": 1180
+  },
+  {
+    "index": 3,
+    "display": "finish",
+    "spoken": "finish",
+    "start_ms": 1194,
+    "end_ms": 1620
+  },
+  {
+    "index": 4,
+    "display": "ribbon",
+    "spoken": "ribbon",
+    "start_ms": 1632,
+    "end_ms": 2031
+  },
+  {
+    "index": 5,
+    "display": "first",
+    "spoken": "first",
+    "start_ms": 2045,
+    "end_ms": 2564
+  },
+  {
+    "index": 6,
+    "display": "as",
+    "spoken": "as",
+    "start_ms": 2577,
+    "end_ms": 2790
+  },
+  {
+    "index": 7,
+    "display": "everyone",
+    "spoken": "everyone",
+    "start_ms": 2803,
+    "end_ms": 3335
+  },
+  {
+    "index": 8,
+    "display": "cheered!",
+    "spoken": "cheered",
+    "start_ms": 3348,
+    "end_ms": 3893
+  },
+  {
+    "index": 9,
+    "display": "Harry",
+    "spoken": "Harry",
+    "start_ms": 4827,
+    "end_ms": 5253
+  },
+  {
+    "index": 10,
+    "display": "smiled",
+    "spoken": "smiled",
+    "start_ms": 5266,
+    "end_ms": 5864
+  },
+  {
+    "index": 11,
+    "display": "and",
+    "spoken": "and",
+    "start_ms": 5878,
+    "end_ms": 6077
+  },
+  {
+    "index": 12,
+    "display": "clapped,",
+    "spoken": "clapped",
+    "start_ms": 6090,
+    "end_ms": 6662
+  },
+  {
+    "index": 13,
+    "display": "learning",
+    "spoken": "learning",
+    "start_ms": 6968,
+    "end_ms": 7433
+  },
+  {
+    "index": 14,
+    "display": "that",
+    "spoken": "that",
+    "start_ms": 7447,
+    "end_ms": 7700
+  },
+  {
+    "index": 15,
+    "display": "slow",
+    "spoken": "slow",
+    "start_ms": 7713,
+    "end_ms": 8165
+  },
+  {
+    "index": 16,
+    "display": "and",
+    "spoken": "and",
+    "start_ms": 8178,
+    "end_ms": 8377
+  },
+  {
+    "index": 17,
+    "display": "steady",
+    "spoken": "steady",
+    "start_ms": 8391,
+    "end_ms": 8843
+  },
+  {
+    "index": 18,
+    "display": "wins",
+    "spoken": "wins",
+    "start_ms": 8856,
+    "end_ms": 9255
+  },
+  {
+    "index": 19,
+    "display": "the",
+    "spoken": "the",
+    "start_ms": 9269,
+    "end_ms": 9402
+  },
+  {
+    "index": 20,
+    "display": "race.",
+    "spoken": "race",
+    "start_ms": 9415,
+    "end_ms": 9934
+  }
+]

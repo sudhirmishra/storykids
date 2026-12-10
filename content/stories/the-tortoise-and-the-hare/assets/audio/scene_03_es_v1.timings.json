@@ -1,0 +1,142 @@
+[
+  {
+    "index": 0,
+    "display": "¡En",
+    "spoken": "En",
+    "start_ms": 103,
+    "end_ms": 263
+  },
+  {
+    "index": 1,
+    "display": "sus",
+    "spoken": "sus",
+    "start_ms": 276,
+    "end_ms": 475
+  },
+  {
+    "index": 2,
+    "display": "marcas,",
+    "spoken": "marcas",
+    "start_ms": 489,
+    "end_ms": 1074
+  },
+  {
+    "index": 3,
+    "display": "listos,",
+    "spoken": "listos",
+    "start_ms": 1287,
+    "end_ms": 1845
+  },
+  {
+    "index": 4,
+    "display": "ya!",
+    "spoken": "ya",
+    "start_ms": 2071,
+    "end_ms": 2443
+  },
+  {
+    "index": 5,
+    "display": "Harry",
+    "spoken": "Harry",
+    "start_ms": 3378,
+    "end_ms": 3631
+  },
+  {
+    "index": 6,
+    "display": "salió",
+    "spoken": "salió",
+    "start_ms": 3644,
+    "end_ms": 3976
+  },
+  {
+    "index": 7,
+    "display": "disparado",
+    "spoken": "disparado",
+    "start_ms": 3989,
+    "end_ms": 4587
+  },
+  {
+    "index": 8,
+    "display": "en",
+    "spoken": "en",
+    "start_ms": 4601,
+    "end_ms": 4721
+  },
+  {
+    "index": 9,
+    "display": "una",
+    "spoken": "una",
+    "start_ms": 4734,
+    "end_ms": 4933
+  },
+  {
+    "index": 10,
+    "display": "nube",
+    "spoken": "nube",
+    "start_ms": 4947,
+    "end_ms": 5253
+  },
+  {
+    "index": 11,
+    "display": "de",
+    "spoken": "de",
+    "start_ms": 5266,
+    "end_ms": 5399
+  },
+  {
+    "index": 12,
+    "display": "polvo,",
+    "spoken": "polvo",
+    "start_ms": 5412,
+    "end_ms": 5811
+  },
+  {
+    "index": 13,
+    "display": "mientras",
+    "spoken": "mientras",
+    "start_ms": 6144,
+    "end_ms": 6543
+  },
+  {
+    "index": 14,
+    "display": "Toby",
+    "spoken": "Toby",
+    "start_ms": 6556,
+    "end_ms": 6835
+  },
+  {
+    "index": 15,
+    "display": "dio",
+    "spoken": "dio",
+    "start_ms": 6848,
+    "end_ms": 7061
+  },
+  {
+    "index": 16,
+    "display": "su",
+    "spoken": "su",
+    "start_ms": 7074,
+    "end_ms": 7220
+  },
+  {
+    "index": 17,
+    "display": "primer",
+    "spoken": "primer",
+    "start_ms": 7234,
+    "end_ms": 7660
+  },
+  {
+    "index": 18,
+    "display": "paso",
+    "spoken": "paso",
+    "start_ms": 7673,
+    "end_ms": 7979
+  },
+  {
+    "index": 19,
+    "display": "firme.",
+    "spoken": "firme",
+    "start_ms": 7992,
+    "end_ms": 8431
+  }
+]

@@ -1,0 +1,626 @@
+{
+  "id": 16,
+  "story_id": 2,
+  "scene_number": 8,
+  "title": "Slow and Steady Wins the Race!",
+  "narrative_beat": "Toby joyfully crosses the fluttering red finish ribbon under the willow tree as woodland friends cheer and a smiling, good-sport Harry claps beside him.",
+  "setting": "Sunlit golden-hour clearing beneath the grand weeping willow tree with wildflowers and cheering forest animals",
+  "mood": "triumphant",
+  "camera_shot": "warm iconic hero portrait",
+  "created_at": "2026-12-10T21:44:35+00:00",
+  "updated_at": "2026-12-10T21:44:35+00:00",
+  "characters": [
+    "Toby the Tortoise",
+    "Harry the Hare"
+  ],
+  "scripts": {
+    "en": {
+      "id": 46,
+      "scene_id": 16,
+      "lang": "en",
+      "version": 1,
+      "script_type": "voiceover",
+      "narration_text": "Toby crossed the finish ribbon first as everyone cheered! Harry smiled and clapped, learning that slow and steady wins the race.",
+      "audio_script": "Toby crossed the finish ribbon first as everyone cheered! Harry smiled and clapped, learning that slow and steady wins the race.",
+      "delivery_notes": "Joyful, heartwarming, triumphant finale",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:44:35+00:00"
+    },
+    "es": {
+      "id": 48,
+      "scene_id": 16,
+      "lang": "es",
+      "version": 1,
+      "script_type": "voiceover",
+      "narration_text": "¡Toby cruzó la cinta primero mientras todos celebraban! Harry sonrió y aplaudió, aprendiendo que despacio y constante se gana la carrera.",
+      "audio_script": "¡Toby cruzó la cinta primero mientras todos celebraban! Harry sonrió y aplaudió, aprendiendo que despacio y constante se gana la carrera.",
+      "delivery_notes": "Warm, triumphant, celebratory Spanish finale",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:44:35+00:00"
+    },
+    "hi": {
+      "id": 47,
+      "scene_id": 16,
+      "lang": "hi",
+      "version": 1,
+      "script_type": "voiceover",
+      "narration_text": "सबकी तालियों के बीच टोबी ने सबसे पहले जीत का फीता पार किया! हैरी ने मुस्कुराकर ताली बजाई और सीखा कि धीरे और लगातार चलने वाला ही जीतता है।",
+      "audio_script": "सबकी तालियों के बीच टोबी ने सबसे पहले जीत का फीता पार किया! हैरी ने मुस्कुराकर ताली बजाई और सीखा कि धीरे और लगातार चलने वाला ही जीतता है।",
+      "delivery_notes": "Warm, joyful, celebratory Hindi finale",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:44:35+00:00"
+    }
+  },
+  "image_prompt": {
+    "id": 16,
+    "scene_id": 16,
+    "version": 1,
+    "prompt_text": "Heartwarming golden-hour finale comic-art illustration beneath the glowing green canopy of a grand weeping willow tree. In the center foreground, triumphant Toby the Tortoise wearing his bright royal-blue baseball cap beams with pure joy, arms raised happily as a plain bright-red silk finish ribbon parts and flutters gracefully around his olive-green shell. Right beside him, slightly winded Harry the Hare wearing his bright emerald-green neck bandana smiles warmly with good sportsmanship, clapping his paws enthusiastically for his friend. Cute cheering woodland friends—a happy squirrel, a little red fox cub, and fluttering songbirds—celebrate amid floating flower petals and golden sunset sunbeams. Warm amber, emerald, and sky-blue storybook palette, iconic cover-worthy composition. Strictly no text, no words, no letters, no speech bubbles, no borders.",
+    "negative_prompt": "text, words, letters, speech bubbles, captions, typography, watermark, signature, logo, frame border",
+    "aspect_ratio": "4:3",
+    "style_tags": "triumphant, golden hour, finale, cover-worthy",
+    "source_script_id": 46,
+    "is_active": 1,
+    "created_at": "2026-12-10T21:44:35+00:00"
+  },
+  "image": null,
+  "audio": {
+    "en": {
+      "id": 46,
+      "scene_id": 16,
+      "lang": "en",
+      "script_id": 46,
+      "version": 1,
+      "voice": "en-US-AnaNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "file_path": "assets/audio/scene_08_en_v1.mp3",
+      "duration_ms": 10284,
+      "provider": "edge-tts",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:45:55+00:00",
+      "word_timings": [
+        {
+          "index": 0,
+          "display": "Toby",
+          "spoken": "Toby",
+          "start_ms": 103,
+          "end_ms": 542
+        },
+        {
+          "index": 1,
+          "display": "crossed",
+          "spoken": "crossed",
+          "start_ms": 555,
+          "end_ms": 1060
+        },
+        {
+          "index": 2,
+          "display": "the",
+          "spoken": "the",
+          "start_ms": 1074,
+          "end_ms": 1180
+        },
+        {
+          "index": 3,
+          "display": "finish",
+          "spoken": "finish",
+          "start_ms": 1194,
+          "end_ms": 1620
+        },
+        {
+          "index": 4,
+          "display": "ribbon",
+          "spoken": "ribbon",
+          "start_ms": 1632,
+          "end_ms": 2031
+        },
+        {
+          "index": 5,
+          "display": "first",
+          "spoken": "first",
+          "start_ms": 2045,
+          "end_ms": 2564
+        },
+        {
+          "index": 6,
+          "display": "as",
+          "spoken": "as",
+          "start_ms": 2577,
+          "end_ms": 2790
+        },
+        {
+          "index": 7,
+          "display": "everyone",
+          "spoken": "everyone",
+          "start_ms": 2803,
+          "end_ms": 3335
+        },
+        {
+          "index": 8,
+          "display": "cheered!",
+          "spoken": "cheered",
+          "start_ms": 3348,
+          "end_ms": 3893
+        },
+        {
+          "index": 9,
+          "display": "Harry",
+          "spoken": "Harry",
+          "start_ms": 4827,
+          "end_ms": 5253
+        },
+        {
+          "index": 10,
+          "display": "smiled",
+          "spoken": "smiled",
+          "start_ms": 5266,
+          "end_ms": 5864
+        },
+        {
+          "index": 11,
+          "display": "and",
+          "spoken": "and",
+          "start_ms": 5878,
+          "end_ms": 6077
+        },
+        {
+          "index": 12,
+          "display": "clapped,",
+          "spoken": "clapped",
+          "start_ms": 6090,
+          "end_ms": 6662
+        },
+        {
+          "index": 13,
+          "display": "learning",
+          "spoken": "learning",
+          "start_ms": 6968,
+          "end_ms": 7433
+        },
+        {
+          "index": 14,
+          "display": "that",
+          "spoken": "that",
+          "start_ms": 7447,
+          "end_ms": 7700
+        },
+        {
+          "index": 15,
+          "display": "slow",
+          "spoken": "slow",
+          "start_ms": 7713,
+          "end_ms": 8165
+        },
+        {
+          "index": 16,
+          "display": "and",
+          "spoken": "and",
+          "start_ms": 8178,
+          "end_ms": 8377
+        },
+        {
+          "index": 17,
+          "display": "steady",
+          "spoken": "steady",
+          "start_ms": 8391,
+          "end_ms": 8843
+        },
+        {
+          "index": 18,
+          "display": "wins",
+          "spoken": "wins",
+          "start_ms": 8856,
+          "end_ms": 9255
+        },
+        {
+          "index": 19,
+          "display": "the",
+          "spoken": "the",
+          "start_ms": 9269,
+          "end_ms": 9402
+        },
+        {
+          "index": 20,
+          "display": "race.",
+          "spoken": "race",
+          "start_ms": 9415,
+          "end_ms": 9934
+        }
+      ]
+    },
+    "es": {
+      "id": 47,
+      "scene_id": 16,
+      "lang": "es",
+      "script_id": 48,
+      "version": 1,
+      "voice": "es-MX-DaliaNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "file_path": "assets/audio/scene_08_es_v1.mp3",
+      "duration_ms": 9618,
+      "provider": "edge-tts",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:45:57+00:00",
+      "word_timings": [
+        {
+          "index": 0,
+          "display": "¡Toby",
+          "spoken": "Toby",
+          "start_ms": 103,
+          "end_ms": 356
+        },
+        {
+          "index": 1,
+          "display": "cruzó",
+          "spoken": "cruzó",
+          "start_ms": 369,
+          "end_ms": 701
+        },
+        {
+          "index": 2,
+          "display": "la",
+          "spoken": "la",
+          "start_ms": 715,
+          "end_ms": 835
+        },
+        {
+          "index": 3,
+          "display": "cinta",
+          "spoken": "cinta",
+          "start_ms": 848,
+          "end_ms": 1234
+        },
+        {
+          "index": 4,
+          "display": "primero",
+          "spoken": "primero",
+          "start_ms": 1247,
+          "end_ms": 1686
+        },
+        {
+          "index": 5,
+          "display": "mientras",
+          "spoken": "mientras",
+          "start_ms": 1699,
+          "end_ms": 2191
+        },
+        {
+          "index": 6,
+          "display": "todos",
+          "spoken": "todos",
+          "start_ms": 2204,
+          "end_ms": 2536
+        },
+        {
+          "index": 7,
+          "display": "celebraban!",
+          "spoken": "celebraban",
+          "start_ms": 2550,
+          "end_ms": 3281
+        },
+        {
+          "index": 8,
+          "display": "Harry",
+          "spoken": "Harry",
+          "start_ms": 4215,
+          "end_ms": 4481
+        },
+        {
+          "index": 9,
+          "display": "sonrió",
+          "spoken": "sonrió",
+          "start_ms": 4495,
+          "end_ms": 4974
+        },
+        {
+          "index": 10,
+          "display": "y",
+          "spoken": "y",
+          "start_ms": 4987,
+          "end_ms": 5093
+        },
+        {
+          "index": 11,
+          "display": "aplaudió,",
+          "spoken": "aplaudió",
+          "start_ms": 5106,
+          "end_ms": 5651
+        },
+        {
+          "index": 12,
+          "display": "aprendiendo",
+          "spoken": "aprendiendo",
+          "start_ms": 6011,
+          "end_ms": 6649
+        },
+        {
+          "index": 13,
+          "display": "que",
+          "spoken": "que",
+          "start_ms": 6662,
+          "end_ms": 6782
+        },
+        {
+          "index": 14,
+          "display": "despacio",
+          "spoken": "despacio",
+          "start_ms": 6795,
+          "end_ms": 7380
+        },
+        {
+          "index": 15,
+          "display": "y",
+          "spoken": "y",
+          "start_ms": 7394,
+          "end_ms": 7474
+        },
+        {
+          "index": 16,
+          "display": "constante",
+          "spoken": "constante",
+          "start_ms": 7473,
+          "end_ms": 8151
+        },
+        {
+          "index": 17,
+          "display": "se",
+          "spoken": "se",
+          "start_ms": 8165,
+          "end_ms": 8311
+        },
+        {
+          "index": 18,
+          "display": "gana",
+          "spoken": "gana",
+          "start_ms": 8324,
+          "end_ms": 8617
+        },
+        {
+          "index": 19,
+          "display": "la",
+          "spoken": "la",
+          "start_ms": 8630,
+          "end_ms": 8750
+        },
+        {
+          "index": 20,
+          "display": "carrera.",
+          "spoken": "carrera",
+          "start_ms": 8763,
+          "end_ms": 9268
+        }
+      ]
+    },
+    "hi": {
+      "id": 48,
+      "scene_id": 16,
+      "lang": "hi",
+      "script_id": 47,
+      "version": 1,
+      "voice": "hi-IN-SwaraNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "file_path": "assets/audio/scene_08_hi_v1.mp3",
+      "duration_ms": 12860,
+      "provider": "edge-tts",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:45:59+00:00",
+      "word_timings": [
+        {
+          "index": 0,
+          "display": "सबकी",
+          "spoken": "सबकी",
+          "start_ms": 100,
+          "end_ms": 752
+        },
+        {
+          "index": 1,
+          "display": "तालियों",
+          "spoken": "तालियों",
+          "start_ms": 765,
+          "end_ms": 1270
+        },
+        {
+          "index": 2,
+          "display": "के",
+          "spoken": "के",
+          "start_ms": 1284,
+          "end_ms": 1430
+        },
+        {
+          "index": 3,
+          "display": "बीच",
+          "spoken": "बीच",
+          "start_ms": 1443,
+          "end_ms": 1855
+        },
+        {
+          "index": 4,
+          "display": "टोबी",
+          "spoken": "टोबी",
+          "start_ms": 1869,
+          "end_ms": 2241
+        },
+        {
+          "index": 5,
+          "display": "ने",
+          "spoken": "ने",
+          "start_ms": 2254,
+          "end_ms": 2427
+        },
+        {
+          "index": 6,
+          "display": "सबसे",
+          "spoken": "सबसे",
+          "start_ms": 2440,
+          "end_ms": 2959
+        },
+        {
+          "index": 7,
+          "display": "पहले",
+          "spoken": "पहले",
+          "start_ms": 2972,
+          "end_ms": 3411
+        },
+        {
+          "index": 8,
+          "display": "जीत",
+          "spoken": "जीत",
+          "start_ms": 3424,
+          "end_ms": 3717
+        },
+        {
+          "index": 9,
+          "display": "का",
+          "spoken": "का",
+          "start_ms": 3730,
+          "end_ms": 3929
+        },
+        {
+          "index": 10,
+          "display": "फीता",
+          "spoken": "फीता",
+          "start_ms": 3943,
+          "end_ms": 4395
+        },
+        {
+          "index": 11,
+          "display": "पार",
+          "spoken": "पार",
+          "start_ms": 4408,
+          "end_ms": 4687
+        },
+        {
+          "index": 12,
+          "display": "किया!",
+          "spoken": "किया",
+          "start_ms": 4701,
+          "end_ms": 5153
+        },
+        {
+          "index": 13,
+          "display": "हैरी",
+          "spoken": "हैरी",
+          "start_ms": 6074,
+          "end_ms": 6500
+        },
+        {
+          "index": 14,
+          "display": "ने",
+          "spoken": "ने",
+          "start_ms": 6513,
+          "end_ms": 6686
+        },
+        {
+          "index": 15,
+          "display": "मुस्कुराकर",
+          "spoken": "मुस्कुराकर",
+          "start_ms": 6699,
+          "end_ms": 7457
+        },
+        {
+          "index": 16,
+          "display": "ताली",
+          "spoken": "ताली",
+          "start_ms": 7470,
+          "end_ms": 7842
+        },
+        {
+          "index": 17,
+          "display": "बजाई",
+          "spoken": "बजाई",
+          "start_ms": 7856,
+          "end_ms": 8375
+        },
+        {
+          "index": 18,
+          "display": "और",
+          "spoken": "और",
+          "start_ms": 8388,
+          "end_ms": 8641
+        },
+        {
+          "index": 19,
+          "display": "सीखा",
+          "spoken": "सीखा",
+          "start_ms": 8654,
+          "end_ms": 9173
+        },
+        {
+          "index": 20,
+          "display": "कि",
+          "spoken": "कि",
+          "start_ms": 9186,
+          "end_ms": 9372
+        },
+        {
+          "index": 21,
+          "display": "धीरे",
+          "spoken": "धीरे",
+          "start_ms": 9385,
+          "end_ms": 9850
+        },
+        {
+          "index": 22,
+          "display": "और",
+          "spoken": "और",
+          "start_ms": 9864,
+          "end_ms": 10090
+        },
+        {
+          "index": 23,
+          "display": "लगातार",
+          "spoken": "लगातार",
+          "start_ms": 10103,
+          "end_ms": 10741
+        },
+        {
+          "index": 24,
+          "display": "चलने",
+          "spoken": "चलने",
+          "start_ms": 10755,
+          "end_ms": 11154
+        },
+        {
+          "index": 25,
+          "display": "वाला",
+          "spoken": "वाला",
+          "start_ms": 11167,
+          "end_ms": 11446
+        },
+        {
+          "index": 26,
+          "display": "ही",
+          "spoken": "ही",
+          "start_ms": 11460,
+          "end_ms": 11699
+        },
+        {
+          "index": 27,
+          "display": "जीतता",
+          "spoken": "जीतता",
+          "start_ms": 11712,
+          "end_ms": 12191
+        },
+        {
+          "index": 28,
+          "display": "है।",
+          "spoken": "है",
+          "start_ms": 12204,
+          "end_ms": 12510
+        }
+      ]
+    }
+  },
+  "readiness": {
+    "prompt": "current",
+    "image": "missing",
+    "audio": {
+      "en": "current",
+      "es": "current",
+      "hi": "current"
+    }
+  }
+}

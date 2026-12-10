@@ -1,0 +1,142 @@
+[
+  {
+    "index": 0,
+    "display": "टोबी",
+    "spoken": "टोबी",
+    "start_ms": 100,
+    "end_ms": 619
+  },
+  {
+    "index": 1,
+    "display": "कछुए",
+    "spoken": "कछुए",
+    "start_ms": 632,
+    "end_ms": 1084
+  },
+  {
+    "index": 2,
+    "display": "ने",
+    "spoken": "ने",
+    "start_ms": 1097,
+    "end_ms": 1336
+  },
+  {
+    "index": 3,
+    "display": "अपनी",
+    "spoken": "अपनी",
+    "start_ms": 1350,
+    "end_ms": 1709
+  },
+  {
+    "index": 4,
+    "display": "नीली",
+    "spoken": "नीली",
+    "start_ms": 1722,
+    "end_ms": 2134
+  },
+  {
+    "index": 5,
+    "display": "टोपी",
+    "spoken": "टोपी",
+    "start_ms": 2148,
+    "end_ms": 2587
+  },
+  {
+    "index": 6,
+    "display": "ठीक",
+    "spoken": "ठीक",
+    "start_ms": 2600,
+    "end_ms": 2932
+  },
+  {
+    "index": 7,
+    "display": "की",
+    "spoken": "की",
+    "start_ms": 2946,
+    "end_ms": 3212
+  },
+  {
+    "index": 8,
+    "display": "और",
+    "spoken": "और",
+    "start_ms": 3225,
+    "end_ms": 3531
+  },
+  {
+    "index": 9,
+    "display": "प्यार",
+    "spoken": "प्यार",
+    "start_ms": 3544,
+    "end_ms": 3916
+  },
+  {
+    "index": 10,
+    "display": "से",
+    "spoken": "से",
+    "start_ms": 3930,
+    "end_ms": 4129
+  },
+  {
+    "index": 11,
+    "display": "मुस्कुराया।",
+    "spoken": "मुस्कुराया",
+    "start_ms": 4143,
+    "end_ms": 5034
+  },
+  {
+    "index": 12,
+    "display": "\"चलो",
+    "spoken": "चलो",
+    "start_ms": 5954,
+    "end_ms": 6486
+  },
+  {
+    "index": 13,
+    "display": "बड़े",
+    "spoken": "बड़े",
+    "start_ms": 6499,
+    "end_ms": 6818
+  },
+  {
+    "index": 14,
+    "display": "पेड़",
+    "spoken": "पेड़",
+    "start_ms": 6832,
+    "end_ms": 7191
+  },
+  {
+    "index": 15,
+    "display": "तक",
+    "spoken": "तक",
+    "start_ms": 7204,
+    "end_ms": 7457
+  },
+  {
+    "index": 16,
+    "display": "दौड़",
+    "spoken": "दौड़",
+    "start_ms": 7470,
+    "end_ms": 7789
+  },
+  {
+    "index": 17,
+    "display": "लगाते",
+    "spoken": "लगाते",
+    "start_ms": 7803,
+    "end_ms": 8295
+  },
+  {
+    "index": 18,
+    "display": "हैं,",
+    "spoken": "हैं",
+    "start_ms": 8308,
+    "end_ms": 8654
+  },
+  {
+    "index": 19,
+    "display": "हैरी!\"",
+    "spoken": "हैरी",
+    "start_ms": 8906,
+    "end_ms": 9504
+  }
+]

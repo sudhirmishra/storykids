@@ -1,0 +1,128 @@
+[
+  {
+    "index": 0,
+    "display": "¡De",
+    "spoken": "De",
+    "start_ms": 103,
+    "end_ms": 249
+  },
+  {
+    "index": 1,
+    "display": "pronto",
+    "spoken": "pronto",
+    "start_ms": 263,
+    "end_ms": 595
+  },
+  {
+    "index": 2,
+    "display": "Harry",
+    "spoken": "Harry",
+    "start_ms": 608,
+    "end_ms": 927
+  },
+  {
+    "index": 3,
+    "display": "despertó",
+    "spoken": "despertó",
+    "start_ms": 941,
+    "end_ms": 1473
+  },
+  {
+    "index": 4,
+    "display": "sobresaltado!",
+    "spoken": "sobresaltado",
+    "start_ms": 1486,
+    "end_ms": 2390
+  },
+  {
+    "index": 5,
+    "display": "Saltó",
+    "spoken": "Saltó",
+    "start_ms": 3324,
+    "end_ms": 3763
+  },
+  {
+    "index": 6,
+    "display": "de",
+    "spoken": "de",
+    "start_ms": 3777,
+    "end_ms": 3883
+  },
+  {
+    "index": 7,
+    "display": "un",
+    "spoken": "un",
+    "start_ms": 3896,
+    "end_ms": 4029
+  },
+  {
+    "index": 8,
+    "display": "brinco",
+    "spoken": "brinco",
+    "start_ms": 4043,
+    "end_ms": 4442
+  },
+  {
+    "index": 9,
+    "display": "y",
+    "spoken": "y",
+    "start_ms": 4455,
+    "end_ms": 4548
+  },
+  {
+    "index": 10,
+    "display": "corrió",
+    "spoken": "corrió",
+    "start_ms": 4561,
+    "end_ms": 4947
+  },
+  {
+    "index": 11,
+    "display": "a",
+    "spoken": "a",
+    "start_ms": 4960,
+    "end_ms": 5040
+  },
+  {
+    "index": 12,
+    "display": "toda",
+    "spoken": "toda",
+    "start_ms": 5053,
+    "end_ms": 5346
+  },
+  {
+    "index": 13,
+    "display": "velocidad",
+    "spoken": "velocidad",
+    "start_ms": 5359,
+    "end_ms": 5971
+  },
+  {
+    "index": 14,
+    "display": "hacia",
+    "spoken": "hacia",
+    "start_ms": 5984,
+    "end_ms": 6237
+  },
+  {
+    "index": 15,
+    "display": "el",
+    "spoken": "el",
+    "start_ms": 6250,
+    "end_ms": 6356
+  },
+  {
+    "index": 16,
+    "display": "gran",
+    "spoken": "gran",
+    "start_ms": 6370,
+    "end_ms": 6689
+  },
+  {
+    "index": 17,
+    "display": "sauce.",
+    "spoken": "sauce",
+    "start_ms": 6702,
+    "end_ms": 7194
+  }
+]

@@ -1,0 +1,149 @@
+[
+  {
+    "index": 0,
+    "display": "धूप",
+    "spoken": "धूप",
+    "start_ms": 100,
+    "end_ms": 605
+  },
+  {
+    "index": 1,
+    "display": "भरी",
+    "spoken": "भरी",
+    "start_ms": 619,
+    "end_ms": 951
+  },
+  {
+    "index": 2,
+    "display": "पहाड़ी",
+    "spoken": "पहाड़ी",
+    "start_ms": 964,
+    "end_ms": 1416
+  },
+  {
+    "index": 3,
+    "display": "पर",
+    "spoken": "पर",
+    "start_ms": 1430,
+    "end_ms": 1683
+  },
+  {
+    "index": 4,
+    "display": "आधे",
+    "spoken": "आधे",
+    "start_ms": 1696,
+    "end_ms": 2082
+  },
+  {
+    "index": 5,
+    "display": "रास्ते",
+    "spoken": "रास्ते",
+    "start_ms": 2095,
+    "end_ms": 2600
+  },
+  {
+    "index": 6,
+    "display": "पहुँचकर",
+    "spoken": "पहुँचकर",
+    "start_ms": 2613,
+    "end_ms": 3105
+  },
+  {
+    "index": 7,
+    "display": "हैरी",
+    "spoken": "हैरी",
+    "start_ms": 3119,
+    "end_ms": 3518
+  },
+  {
+    "index": 8,
+    "display": "ने",
+    "spoken": "ने",
+    "start_ms": 3531,
+    "end_ms": 3704
+  },
+  {
+    "index": 9,
+    "display": "पीछे",
+    "spoken": "पीछे",
+    "start_ms": 3717,
+    "end_ms": 4182
+  },
+  {
+    "index": 10,
+    "display": "मुड़कर",
+    "spoken": "मुड़कर",
+    "start_ms": 4196,
+    "end_ms": 4608
+  },
+  {
+    "index": 11,
+    "display": "हँसा।",
+    "spoken": "हँसा",
+    "start_ms": 4621,
+    "end_ms": 5259
+  },
+  {
+    "index": 12,
+    "display": "टोबी",
+    "spoken": "टोबी",
+    "start_ms": 6180,
+    "end_ms": 6738
+  },
+  {
+    "index": 13,
+    "display": "अभी",
+    "spoken": "अभी",
+    "start_ms": 6752,
+    "end_ms": 7111
+  },
+  {
+    "index": 14,
+    "display": "भी",
+    "spoken": "भी",
+    "start_ms": 7124,
+    "end_ms": 7323
+  },
+  {
+    "index": 15,
+    "display": "घुमावदार",
+    "spoken": "घुमावदार",
+    "start_ms": 7337,
+    "end_ms": 8068
+  },
+  {
+    "index": 16,
+    "display": "रास्ते",
+    "spoken": "रास्ते",
+    "start_ms": 8082,
+    "end_ms": 8587
+  },
+  {
+    "index": 17,
+    "display": "पर",
+    "spoken": "पर",
+    "start_ms": 8601,
+    "end_ms": 8800
+  },
+  {
+    "index": 18,
+    "display": "बहुत",
+    "spoken": "बहुत",
+    "start_ms": 8813,
+    "end_ms": 9239
+  },
+  {
+    "index": 19,
+    "display": "दूर",
+    "spoken": "दूर",
+    "start_ms": 9252,
+    "end_ms": 9558
+  },
+  {
+    "index": 20,
+    "display": "था।",
+    "spoken": "था",
+    "start_ms": 9571,
+    "end_ms": 9997
+  }
+]

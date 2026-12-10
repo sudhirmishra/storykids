@@ -1,0 +1,135 @@
+[
+  {
+    "index": 0,
+    "display": "अचानक",
+    "spoken": "अचानक",
+    "start_ms": 100,
+    "end_ms": 738
+  },
+  {
+    "index": 1,
+    "display": "हैरी",
+    "spoken": "हैरी",
+    "start_ms": 752,
+    "end_ms": 1071
+  },
+  {
+    "index": 2,
+    "display": "हड़बड़ाकर",
+    "spoken": "हड़बड़ाकर",
+    "start_ms": 1084,
+    "end_ms": 1882
+  },
+  {
+    "index": 3,
+    "display": "जाग",
+    "spoken": "जाग",
+    "start_ms": 1895,
+    "end_ms": 2201
+  },
+  {
+    "index": 4,
+    "display": "गया!",
+    "spoken": "गया",
+    "start_ms": 2214,
+    "end_ms": 2626
+  },
+  {
+    "index": 5,
+    "display": "वह",
+    "spoken": "वह",
+    "start_ms": 3547,
+    "end_ms": 3906
+  },
+  {
+    "index": 6,
+    "display": "उछलकर",
+    "spoken": "उछलकर",
+    "start_ms": 3920,
+    "end_ms": 4518
+  },
+  {
+    "index": 7,
+    "display": "खड़ा",
+    "spoken": "खड़ा",
+    "start_ms": 4531,
+    "end_ms": 4877
+  },
+  {
+    "index": 8,
+    "display": "हुआ",
+    "spoken": "हुआ",
+    "start_ms": 4890,
+    "end_ms": 5329
+  },
+  {
+    "index": 9,
+    "display": "और",
+    "spoken": "और",
+    "start_ms": 5343,
+    "end_ms": 5649
+  },
+  {
+    "index": 10,
+    "display": "पूरी",
+    "spoken": "पूरी",
+    "start_ms": 5662,
+    "end_ms": 6088
+  },
+  {
+    "index": 11,
+    "display": "ताकत",
+    "spoken": "ताकत",
+    "start_ms": 6101,
+    "end_ms": 6540
+  },
+  {
+    "index": 12,
+    "display": "से",
+    "spoken": "से",
+    "start_ms": 6553,
+    "end_ms": 6752
+  },
+  {
+    "index": 13,
+    "display": "बड़े",
+    "spoken": "बड़े",
+    "start_ms": 6765,
+    "end_ms": 7097
+  },
+  {
+    "index": 14,
+    "display": "पेड़",
+    "spoken": "पेड़",
+    "start_ms": 7111,
+    "end_ms": 7483
+  },
+  {
+    "index": 15,
+    "display": "की",
+    "spoken": "की",
+    "start_ms": 7497,
+    "end_ms": 7696
+  },
+  {
+    "index": 16,
+    "display": "तरफ़",
+    "spoken": "तरफ़",
+    "start_ms": 7710,
+    "end_ms": 8056
+  },
+  {
+    "index": 17,
+    "display": "सरपट",
+    "spoken": "सरपट",
+    "start_ms": 8069,
+    "end_ms": 8548
+  },
+  {
+    "index": 18,
+    "display": "दौड़ा।",
+    "spoken": "दौड़ा",
+    "start_ms": 8561,
+    "end_ms": 9133
+  }
+]

@@ -74,6 +74,7 @@ def build_static_site(
 
         exported_scenes: list[dict[str, Any]] = []
         cover_image_rel: str | None = None
+        cover_prompt_text: str | None = None
 
         for sc in full["scenes"]:
             num = sc["scene_number"]
@@ -96,6 +97,18 @@ def build_static_site(
                     }
                     if num == full["cover_scene_number"] or cover_image_rel is None:
                         cover_image_rel = rel_url
+
+            # Export active image prompt so scenes without generated artwork can display their prompt
+            prompt_payload: dict[str, Any] | None = None
+            if sc.get("image_prompt"):
+                prompt_payload = {
+                    "prompt_text": sc["image_prompt"]["prompt_text"],
+                    "aspect_ratio": sc["image_prompt"].get("aspect_ratio") or "4:3",
+                    "style_tags": sc["image_prompt"].get("style_tags") or "",
+                    "version": sc["image_prompt"]["version"],
+                }
+                if num == full["cover_scene_number"] or cover_prompt_text is None:
+                    cover_prompt_text = sc["image_prompt"]["prompt_text"]
 
             # Export per-language captions, audio, and word timings
             lang_content: dict[str, Any] = {}
@@ -148,6 +161,7 @@ def build_static_site(
                     "mood": sc["mood"],
                     "setting": sc["setting"],
                     "image": image_payload,
+                    "image_prompt": prompt_payload,
                     "content": lang_content,
                 }
             )
@@ -203,6 +217,7 @@ def build_static_site(
                 for lc, t in full["translations"].items()
             },
             "cover_image": cover_image_rel,
+            "cover_prompt": cover_prompt_text,
             "scene_count": len(exported_scenes),
             "scenes": exported_scenes,
             "featured_words": featured_words,
@@ -221,6 +236,7 @@ def build_static_site(
                 "languages": lang_list,
                 "translations": story_payload["translations"],
                 "cover_image": cover_image_rel,
+                "cover_prompt": cover_prompt_text,
                 "scene_count": len(exported_scenes),
                 "data_url": f"data/stories/{slug}.json",
             }

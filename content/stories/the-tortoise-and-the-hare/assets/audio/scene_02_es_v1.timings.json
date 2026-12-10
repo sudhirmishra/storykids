@@ -1,0 +1,128 @@
+[
+  {
+    "index": 0,
+    "display": "Toby",
+    "spoken": "Toby",
+    "start_ms": 103,
+    "end_ms": 329
+  },
+  {
+    "index": 1,
+    "display": "la",
+    "spoken": "la",
+    "start_ms": 343,
+    "end_ms": 463
+  },
+  {
+    "index": 2,
+    "display": "Tortuga",
+    "spoken": "Tortuga",
+    "start_ms": 476,
+    "end_ms": 1048
+  },
+  {
+    "index": 3,
+    "display": "ajustó",
+    "spoken": "ajustó",
+    "start_ms": 1061,
+    "end_ms": 1540
+  },
+  {
+    "index": 4,
+    "display": "su",
+    "spoken": "su",
+    "start_ms": 1553,
+    "end_ms": 1699
+  },
+  {
+    "index": 5,
+    "display": "gorra",
+    "spoken": "gorra",
+    "start_ms": 1712,
+    "end_ms": 2018
+  },
+  {
+    "index": 6,
+    "display": "azul",
+    "spoken": "azul",
+    "start_ms": 2031,
+    "end_ms": 2390
+  },
+  {
+    "index": 7,
+    "display": "y",
+    "spoken": "y",
+    "start_ms": 2404,
+    "end_ms": 2484
+  },
+  {
+    "index": 8,
+    "display": "sonrió",
+    "spoken": "sonrió",
+    "start_ms": 2470,
+    "end_ms": 2949
+  },
+  {
+    "index": 9,
+    "display": "amablemente.",
+    "spoken": "amablemente",
+    "start_ms": 2962,
+    "end_ms": 3813
+  },
+  {
+    "index": 10,
+    "display": "\"¡Hagamos",
+    "spoken": "Hagamos",
+    "start_ms": 4734,
+    "end_ms": 5186
+  },
+  {
+    "index": 11,
+    "display": "una",
+    "spoken": "una",
+    "start_ms": 5199,
+    "end_ms": 5385
+  },
+  {
+    "index": 12,
+    "display": "carrera",
+    "spoken": "carrera",
+    "start_ms": 5399,
+    "end_ms": 5957
+  },
+  {
+    "index": 13,
+    "display": "hasta",
+    "spoken": "hasta",
+    "start_ms": 5971,
+    "end_ms": 6184
+  },
+  {
+    "index": 14,
+    "display": "el",
+    "spoken": "el",
+    "start_ms": 6197,
+    "end_ms": 6290
+  },
+  {
+    "index": 15,
+    "display": "gran",
+    "spoken": "gran",
+    "start_ms": 6303,
+    "end_ms": 6596
+  },
+  {
+    "index": 16,
+    "display": "sauce,",
+    "spoken": "sauce",
+    "start_ms": 6609,
+    "end_ms": 7035
+  },
+  {
+    "index": 17,
+    "display": "Harry!\"",
+    "spoken": "Harry",
+    "start_ms": 7367,
+    "end_ms": 7766
+  }
+]

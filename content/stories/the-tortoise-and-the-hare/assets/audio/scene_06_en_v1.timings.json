@@ -1,0 +1,149 @@
+[
+  {
+    "index": 0,
+    "display": "Step",
+    "spoken": "Step",
+    "start_ms": 103,
+    "end_ms": 582
+  },
+  {
+    "index": 1,
+    "display": "by",
+    "spoken": "by",
+    "start_ms": 595,
+    "end_ms": 781
+  },
+  {
+    "index": 2,
+    "display": "step,",
+    "spoken": "step",
+    "start_ms": 795,
+    "end_ms": 1274
+  },
+  {
+    "index": 3,
+    "display": "Toby",
+    "spoken": "Toby",
+    "start_ms": 1526,
+    "end_ms": 1938
+  },
+  {
+    "index": 4,
+    "display": "never",
+    "spoken": "never",
+    "start_ms": 1952,
+    "end_ms": 2351
+  },
+  {
+    "index": 5,
+    "display": "stopped.",
+    "spoken": "stopped",
+    "start_ms": 2364,
+    "end_ms": 2976
+  },
+  {
+    "index": 6,
+    "display": "Wearing",
+    "spoken": "Wearing",
+    "start_ms": 3896,
+    "end_ms": 4348
+  },
+  {
+    "index": 7,
+    "display": "his",
+    "spoken": "his",
+    "start_ms": 4362,
+    "end_ms": 4588
+  },
+  {
+    "index": 8,
+    "display": "blue",
+    "spoken": "blue",
+    "start_ms": 4601,
+    "end_ms": 4907
+  },
+  {
+    "index": 9,
+    "display": "cap,",
+    "spoken": "cap",
+    "start_ms": 4920,
+    "end_ms": 5346
+  },
+  {
+    "index": 10,
+    "display": "he",
+    "spoken": "he",
+    "start_ms": 5678,
+    "end_ms": 5824
+  },
+  {
+    "index": 11,
+    "display": "walked",
+    "spoken": "walked",
+    "start_ms": 5838,
+    "end_ms": 6250
+  },
+  {
+    "index": 12,
+    "display": "quietly",
+    "spoken": "quietly",
+    "start_ms": 6263,
+    "end_ms": 6915
+  },
+  {
+    "index": 13,
+    "display": "right",
+    "spoken": "right",
+    "start_ms": 6928,
+    "end_ms": 7274
+  },
+  {
+    "index": 14,
+    "display": "past",
+    "spoken": "past",
+    "start_ms": 7287,
+    "end_ms": 7739
+  },
+  {
+    "index": 15,
+    "display": "the",
+    "spoken": "the",
+    "start_ms": 7753,
+    "end_ms": 7846
+  },
+  {
+    "index": 16,
+    "display": "snoring",
+    "spoken": "snoring",
+    "start_ms": 7859,
+    "end_ms": 8444
+  },
+  {
+    "index": 17,
+    "display": "hare",
+    "spoken": "hare",
+    "start_ms": 8457,
+    "end_ms": 8883
+  },
+  {
+    "index": 18,
+    "display": "under",
+    "spoken": "under",
+    "start_ms": 8896,
+    "end_ms": 9189
+  },
+  {
+    "index": 19,
+    "display": "the",
+    "spoken": "the",
+    "start_ms": 9202,
+    "end_ms": 9308
+  },
+  {
+    "index": 20,
+    "display": "tree.",
+    "spoken": "tree",
+    "start_ms": 9322,
+    "end_ms": 9774
+  }
+]

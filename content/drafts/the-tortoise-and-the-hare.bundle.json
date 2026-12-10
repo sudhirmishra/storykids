@@ -1,0 +1,300 @@
+{
+  "slug": "the-tortoise-and-the-hare",
+  "default_lang": "en",
+  "age_group": "4-7",
+  "status": "draft",
+  "cover_scene_number": 8,
+  "art_style_bible": "Vibrant hand-inked comic-art children's picture-book illustration, crisp dark-brown expressive ink linework, rich sunlit gouache and watercolor shading, bright cheerful meadow daylight and warm golden rim lighting, charming cartoon proportions, expressive eyes and playful body language, clean readable silhouettes, lush stylized grass and wildflowers, strictly NO text, NO words, NO letters, NO numbers, NO speech bubbles, NO signs with writing, NO comic panel borders.",
+  "translations": {
+    "en": {
+      "title": "The Tortoise and the Hare",
+      "subtitle": "Slow and steady wins the race",
+      "summary": "Speedy Harry the Hare challenges gentle Toby the Tortoise to a big meadow race—and learns a joyful lesson about never giving up.",
+      "moral": "Slow and steady wins the race.",
+      "narrator_voice": "en-US-AnaNeural"
+    },
+    "hi": {
+      "title": "कछुआ और खरगोश",
+      "subtitle": "धीरे और लगातार चलने वाला ही जीतता है",
+      "summary": "तेज़ दौड़ने वाला हैरी खरगोश शांत टोबी कछुए के साथ दौड़ लगाता है—और सीखता है कि लगातार मेहनत करने से ही जीत मिलती है।",
+      "moral": "धीरे और लगातार चलने वाला ही जीतता है।",
+      "narrator_voice": "hi-IN-SwaraNeural"
+    },
+    "es": {
+      "title": "La Tortuga y la Liebre",
+      "subtitle": "Despacio y constante se gana la carrera",
+      "summary": "La veloz liebre Harry reta a la tranquila tortuga Toby a una gran carrera en el prado y aprende que la constancia siempre triunfa.",
+      "moral": "Despacio y constante se gana la carrera.",
+      "narrator_voice": "es-MX-DaliaNeural"
+    }
+  },
+  "master_scripts": {
+    "en": "In a sunny green meadow, Harry the Hare loved to boast. 'Nobody in the whole woods is faster than me!' Toby the Tortoise adjusted his blue cap and smiled kindly. 'Let's have a race to the big willow tree, Harry!' Ready, set, go! Harry zoomed ahead in a dusty blur, while Toby took one calm, steady step after another. Halfway up the sunny hill, Harry looked back and giggled. Toby was still a tiny dot far down the winding path. 'I have plenty of time!' yawned Harry. He curled up under a shady apple tree and drifted into a cozy nap. Step by step, Toby never stopped. Wearing his blue cap, he walked quietly right past the snoring hare under the tree. Suddenly Harry woke up with a gasp! He leaped up and sprinted as fast as he could toward the big willow tree. Toby crossed the finish ribbon first as everyone cheered! Harry smiled and clapped, learning that slow and steady wins the race.",
+    "hi": "एक सुनहरे हरे मैदान में हैरी खरगोश को डींग मारना बहुत पसंद था। 'इस पूरे जंगल में मुझसे तेज़ कोई नहीं है!' टोबी कछुए ने अपनी नीली टोपी ठीक की और प्यार से मुस्कुराया। 'चलो बड़े पेड़ तक दौड़ लगाते हैं, हैरी!' एक, दो, तीन, भागो! हैरी धूल उड़ाता हुआ हवा की तरह आगे निकल गया, और टोबी आराम से कदम बढ़ाने लगा। धूप भरी पहाड़ी पर आधे रास्ते पहुँचकर हैरी ने पीछे मुड़कर हँसा। टोबी अभी भी घुमावदार रास्ते पर बहुत दूर था। 'मेरे पास तो बहुत समय है!' हैरी ने जम्हाई ली। वह एक छायादार सेब के पेड़ के नीचे गहरी नींद में सो गया। कदम-दर-कदम, टोबी कभी नहीं रुका। अपनी नीली टोपी पहने वह पेड़ के नीचे खर्राटे लेते खरगोश के पास से चुपचाप आगे बढ़ गया। अचानक हैरी हड़बड़ाकर जाग गया! वह उछलकर खड़ा हुआ और पूरी ताकत से बड़े पेड़ की तरफ़ सरपट दौड़ा। सबकी तालियों के बीच टोबी ने सबसे पहले जीत का फीता पार किया! हैरी ने मुस्कुराकर ताली बजाई और सीखा कि धीरे और लगातार चलने वाला ही जीतता है।",
+    "es": "En un prado soleado, a Harry la Liebre le encantaba presumir. '¡Nadie en todo el bosque es más rápido que yo!' Toby la Tortuga ajustó su gorra azul y sonrió amablemente. '¡Hagamos una carrera hasta el gran sauce, Harry!' ¡En sus marcas, listos, ya! Harry salió disparado en una nube de polvo, mientras Toby dio su primer paso firme. A mitad de la colina, Harry miró atrás y se rió. Toby era apenas un puntito lejano en el camino. '¡Tengo tiempo de sobra!' bostezó Harry. Se acurrucó bajo un manzano con sombra y se quedó profundamente dormido. Paso a paso, Toby nunca se detuvo. Con su gorra azul, pasó en silencio justo frente a la liebre dormida. ¡De pronto Harry despertó sobresaltado! Saltó de un brinco y corrió a toda velocidad hacia el gran sauce. ¡Toby cruzó la cinta primero mientras todos celebraban! Harry sonrió y aplaudió, aprendiendo que despacio y constante se gana la carrera."
+  },
+  "characters": [
+    {
+      "name": "Toby the Tortoise",
+      "role": "Calm, determined little tortoise",
+      "visual_description": "Adorable cartoon tortoise wearing a bright royal-blue peaked baseball cap tilted cheerfully on his head. He has soft sage-green skin, big warm friendly dark-brown eyes, a gentle confident smile, a rounded olive-green domed shell patterned with warm golden-ochre hexagonal patches, cream-yellow underbelly plastron, and sturdy little legs.",
+      "voice_style": "Calm, warm, steady, and encouraging"
+    },
+    {
+      "name": "Harry the Hare",
+      "role": "Speedy, energetic, playful hare",
+      "visual_description": "Lanky energetic cartoon hare wearing a bright emerald-green knotted bandana tied neatly around his neck. He has warm caramel-tan fur, cream-colored chest and muzzle, very tall expressive sandy-brown ears with soft cream inner ears, bright lively amber eyes, a twitching pink nose, long nimble springy legs, and a fluffy white cottontail.",
+      "voice_style": "Fast, bouncy, playful, and enthusiastic"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "title": "The Speedy Boaster",
+      "narrative_beat": "Establish the bright meadow where energetic Harry the Hare shows off his speed and boasts while calm Toby the Tortoise watches with a patient smile.",
+      "setting": "Sunlit wildflower meadow beside a winding golden dirt trail with lush green hills",
+      "mood": "playful",
+      "camera_shot": "wide establishing shot",
+      "characters": ["Toby the Tortoise", "Harry the Hare"],
+      "scripts": {
+        "en": {
+          "script_type": "dialogue",
+          "narration_text": "In a sunny green meadow, Harry the Hare loved to boast. \"Nobody in the whole woods is faster than me!\"",
+          "delivery_notes": "Bright, playful storybook opening with lively boasting flair"
+        },
+        "hi": {
+          "script_type": "dialogue",
+          "narration_text": "एक सुनहरे हरे मैदान में हैरी खरगोश को डींग मारना बहुत पसंद था। \"इस पूरे जंगल में मुझसे तेज़ कोई नहीं है!\"",
+          "delivery_notes": "Cheerful, lively Hindi opening"
+        },
+        "es": {
+          "script_type": "dialogue",
+          "narration_text": "En un prado soleado, a Harry la Liebre le encantaba presumir. \"¡Nadie en todo el bosque es más rápido que yo!\"",
+          "delivery_notes": "Cheerful, bouncy Spanish opening"
+        }
+      },
+      "image_prompt": {
+        "prompt_text": "Wide establishing comic-art children's book illustration of a sunlit green meadow with blooming daisies and a winding golden dirt trail. On the right, lanky energetic Harry the Hare wearing his bright emerald-green knotted bandana around his neck strikes a proud, boastful pose mid-hop on one springy foot, pointing dramatically to his chest with a huge cheeky grin and tall caramel ears perked high. On the left, adorable shorter Toby the Tortoise wearing his bright royal-blue peaked baseball cap stands calmly on the mossy grass beside wildflowers, looking up at Harry with warm amused brown eyes and a gentle smile. Lush rolling hills, fluffy white clouds in a blue sky, colorful butterflies, crisp ink outlines and warm gouache colors. Strictly no text, no words, no letters, no speech bubbles, no borders.",
+        "aspect_ratio": "4:3",
+        "style_tags": "establishing, playful, meadow, comic art"
+      }
+    },
+    {
+      "scene_number": 2,
+      "title": "A Friendly Challenge",
+      "narrative_beat": "Toby adjusts his blue cap and cheerfully challenges surprised Harry to a friendly race toward the distant grand willow tree.",
+      "setting": "Meadow trail with a distant tall weeping willow tree visible on a sunlit hill",
+      "mood": "determined",
+      "camera_shot": "medium two-shot",
+      "characters": ["Toby the Tortoise", "Harry the Hare"],
+      "scripts": {
+        "en": {
+          "script_type": "dialogue",
+          "narration_text": "Toby the Tortoise adjusted his blue cap and smiled kindly. \"Let's have a race to the big willow tree, Harry!\"",
+          "delivery_notes": "Calm, warm, confident invitation"
+        },
+        "hi": {
+          "script_type": "dialogue",
+          "narration_text": "टोबी कछुए ने अपनी नीली टोपी ठीक की और प्यार से मुस्कुराया। \"चलो बड़े पेड़ तक दौड़ लगाते हैं, हैरी!\"",
+          "delivery_notes": "Gentle, friendly Hindi tone"
+        },
+        "es": {
+          "script_type": "dialogue",
+          "narration_text": "Toby la Tortuga ajustó su gorra azul y sonrió amablemente. \"¡Hagamos una carrera hasta el gran sauce, Harry!\"",
+          "delivery_notes": "Warm, polite Spanish tone"
+        }
+      },
+      "image_prompt": {
+        "prompt_text": "Expressive medium two-shot comic-art illustration on a sunny meadow path. On the left, Toby the Tortoise lifts one sturdy little sage-green hand to touch the brim of his bright royal-blue baseball cap with a calm, kind, determined smile, pointing his other hand toward a grand leafy willow tree far away on a sunlit green hill in the background. On the right, Harry the Hare in his emerald-green neck bandana leans down laughing in amused disbelief, one paw on his hip and one long ear tilted playfully. A curious little red squirrel and bluebird peek from clover blossoms in the foreground. Warm golden daylight, crisp hand-inked lines, rich watercolor shading. Strictly no text, no words, no letters, no speech bubbles, no borders.",
+        "aspect_ratio": "4:3",
+        "style_tags": "medium two-shot, friendly challenge, expressive"
+      }
+    },
+    {
+      "scene_number": 3,
+      "title": "Ready, Set, Go!",
+      "narrative_beat": "At a colorful flower-garland starting line, Harry rockets ahead in a comic swirl of dust while Toby begins his calm, steady walk.",
+      "setting": "Festive woodland starting line marked by bright wildflowers and blank colorful triangular bunting flags strung between two bushes",
+      "mood": "exciting",
+      "camera_shot": "dynamic diagonal action shot",
+      "characters": ["Toby the Tortoise", "Harry the Hare"],
+      "scripts": {
+        "en": {
+          "script_type": "voiceover",
+          "narration_text": "Ready, set, go! Harry zoomed ahead in a dusty blur, while Toby took one calm, steady step after another.",
+          "delivery_notes": "Energetic kickoff transitioning to steady calm rhythm"
+        },
+        "hi": {
+          "script_type": "voiceover",
+          "narration_text": "एक, दो, तीन, भागो! हैरी धूल उड़ाता हुआ हवा की तरह आगे निकल गया, और टोबी आराम से कदम बढ़ाने लगा।",
+          "delivery_notes": "Exciting, joyful race kickoff"
+        },
+        "es": {
+          "script_type": "voiceover",
+          "narration_text": "¡En sus marcas, listos, ya! Harry salió disparado en una nube de polvo, mientras Toby dio su primer paso firme.",
+          "delivery_notes": "Lively, exciting race start"
+        }
+      },
+      "image_prompt": {
+        "prompt_text": "Dynamic diagonal action comic-art illustration of the race start on a sunny dirt meadow track decorated only with plain colorful blank triangular pennant flags and a line of white daisies across the dirt (zero text or letters anywhere). On the right, Harry the Hare in his fluttering bright emerald-green bandana explodes forward in an energetic sprint, long ears streaming back, kicking up billowing comic dust puffs and swirling yellow flower petals. Back near the flower line on the left, Toby the Tortoise in his royal-blue baseball cap steps forward cheerfully with steady focused posture and a calm smile. A friendly brown owl on a low branch waves a plain white handkerchief and cute woodland squirrels cheer from the grass. Crisp ink linework, vibrant storybook colors. Strictly no text, no words, no letters, no speech bubbles, no borders.",
+        "aspect_ratio": "4:3",
+        "style_tags": "dynamic action, race start, comic motion"
+      }
+    },
+    {
+      "scene_number": 4,
+      "title": "Way Out in Front",
+      "narrative_beat": "High on a sunny hilltop halfway along the trail, Harry pauses and peeks back chuckling at tiny Toby plodding far behind down the winding path.",
+      "setting": "Sunlit grassy hilltop overlooking a long S-curved dirt trail winding through green meadows",
+      "mood": "playful",
+      "camera_shot": "high-angle scenic over-the-shoulder shot",
+      "characters": ["Harry the Hare", "Toby the Tortoise"],
+      "scripts": {
+        "en": {
+          "script_type": "voiceover",
+          "narration_text": "Halfway up the sunny hill, Harry looked back and giggled. Toby was still a tiny dot far down the winding path.",
+          "delivery_notes": "Light, playful, amused storytelling"
+        },
+        "hi": {
+          "script_type": "voiceover",
+          "narration_text": "धूप भरी पहाड़ी पर आधे रास्ते पहुँचकर हैरी ने पीछे मुड़कर हँसा। टोबी अभी भी घुमावदार रास्ते पर बहुत दूर था।",
+          "delivery_notes": "Playful, light-hearted Hindi narration"
+        },
+        "es": {
+          "script_type": "voiceover",
+          "narration_text": "A mitad de la colina, Harry miró atrás y se rió. Toby era apenas un puntito lejano en el camino.",
+          "delivery_notes": "Playful, amused Spanish narration"
+        }
+      },
+      "image_prompt": {
+        "prompt_text": "Scenic comic-art illustration from a breezy sunlit hilltop looking back down a long winding dirt path curving through rolling green meadows. In the right foreground, Harry the Hare wearing his bright emerald-green neck bandana stands relaxed with paws behind his head, glancing back over his shoulder with a playful smug giggle and squinting amused amber eyes. Far down the winding trail in the sunlit distance, tiny Toby the Tortoise with his recognizable bright royal-blue cap and olive-green shell plods steadily forward along the path. Dandelion seeds drifting in the sunny breeze, sweeping layered hills and bright sky, crisp ink lines and gouache textures. Strictly no text, no words, no letters, no speech bubbles, no borders.",
+        "aspect_ratio": "4:3",
+        "style_tags": "scenic perspective, comic contrast, sunlit hills"
+      }
+    },
+    {
+      "scene_number": 5,
+      "title": "Time for a Cozy Nap",
+      "narrative_beat": "Feeling sure of victory, Harry yawns sleepily and curls up on soft clover beneath a shady red-apple tree beside the trail for a cozy nap.",
+      "setting": "Dappled cool shade under a leafy apple tree with red apples right beside the sunlit trail",
+      "mood": "cozy",
+      "camera_shot": "warm cozy medium close-up",
+      "characters": ["Harry the Hare"],
+      "scripts": {
+        "en": {
+          "script_type": "dialogue",
+          "narration_text": "\"I have plenty of time!\" yawned Harry. He curled up under a shady apple tree and drifted into a cozy nap.",
+          "delivery_notes": "Sleepy, relaxed, cozy cadence"
+        },
+        "hi": {
+          "script_type": "dialogue",
+          "narration_text": "\"मेरे पास तो बहुत समय है!\" हैरी ने जम्हाई ली। वह एक छायादार सेब के पेड़ के नीचे गहरी नींद में सो गया।",
+          "delivery_notes": "Soft, sleepy, cozy Hindi tone"
+        },
+        "es": {
+          "script_type": "dialogue",
+          "narration_text": "\"¡Tengo tiempo de sobra!\" bostezó Harry. Se acurrucó bajo un manzano con sombra y se quedó profundamente dormido.",
+          "delivery_notes": "Soft, cozy, sleepy Spanish tone"
+        }
+      },
+      "image_prompt": {
+        "prompt_text": "Cozy warm comic-art medium close-up beneath the dappled shade of a leafy green apple tree dotted with shiny red apples beside the meadow path. Harry the Hare wearing his bright emerald-green knotted bandana around his neck is curled up soundly asleep on a soft bed of clover and mossy roots, paws tucked snugly under his cheek, tall caramel ears flopped relaxedly over the grass, eyes peacefully closed with a content sleepy smile. Soft floating dandelion fluff and dappled golden sunbeams filtering through leaves, a tiny ladybug resting on a blade of grass nearby. Do NOT draw any Zzz letters or sleep symbols. Strictly no text, no words, no letters, no speech bubbles, no borders.",
+        "aspect_ratio": "4:3",
+        "style_tags": "cozy, shaded apple tree, peaceful nap"
+      }
+    },
+    {
+      "scene_number": 6,
+      "title": "Slow and Steady Wins the Way",
+      "narrative_beat": "Toby marches quietly and steadily right past the deeply sleeping Harry under the apple tree, determined and focused on the trail ahead.",
+      "setting": "Meadow trail passing right beside the shady apple tree in warm afternoon light",
+      "mood": "persevering",
+      "camera_shot": "low-angle heroic tracking shot",
+      "characters": ["Toby the Tortoise", "Harry the Hare"],
+      "scripts": {
+        "en": {
+          "script_type": "voiceover",
+          "narration_text": "Step by step, Toby never stopped. Wearing his blue cap, he walked quietly right past the snoring hare under the tree.",
+          "delivery_notes": "Steady, encouraging, quietly triumphant tone"
+        },
+        "hi": {
+          "script_type": "voiceover",
+          "narration_text": "कदम-दर-कदम, टोबी कभी नहीं रुका। अपनी नीली टोपी पहने वह पेड़ के नीचे खर्राटे लेते खरगोश के पास से चुपचाप आगे बढ़ गया।",
+          "delivery_notes": "Calm, steady, inspiring Hindi narration"
+        },
+        "es": {
+          "script_type": "voiceover",
+          "narration_text": "Paso a paso, Toby nunca se detuvo. Con su gorra azul, pasó en silencio justo frente a la liebre dormida.",
+          "delivery_notes": "Steady, warm, inspiring Spanish narration"
+        }
+      },
+      "image_prompt": {
+        "prompt_text": "Heroic low-angle comic-art illustration along the sunlit dirt trail in warm golden afternoon light. In the crisp left-center foreground, Toby the Tortoise wearing his bright royal-blue baseball cap walks purposefully forward step by step, olive-green hexagonal shell gleaming in the warm sun, eyes focused bravely ahead with a quiet determined smile. In the soft dappled shade of the apple tree just behind him on the right, Harry the Hare in his emerald-green neck bandana remains fast asleep curled on the mossy roots, completely unaware. Golden sunbeams illuminating the trail ahead toward the distant willow tree, crisp hand-inked lines and rich storybook watercolor. Do NOT draw any Zzz letters. Strictly no text, no words, no letters, no speech bubbles, no borders.",
+        "aspect_ratio": "4:3",
+        "style_tags": "persevering, low-angle, golden afternoon"
+      }
+    },
+    {
+      "scene_number": 7,
+      "title": "The Big Wake-Up Dash",
+      "narrative_beat": "Startled awake by the low golden sun, Harry springs up wide-eyed and dashes frantically down the path as Toby nears the willow tree ahead.",
+      "setting": "Golden late-afternoon meadow trail sloping down toward the grand weeping willow tree",
+      "mood": "urgent",
+      "camera_shot": "wide high-energy chase shot",
+      "characters": ["Harry the Hare", "Toby the Tortoise"],
+      "scripts": {
+        "en": {
+          "script_type": "voiceover",
+          "narration_text": "Suddenly Harry woke up with a gasp! He leaped up and sprinted as fast as he could toward the big willow tree.",
+          "delivery_notes": "Exciting, urgent, fast-paced suspense"
+        },
+        "hi": {
+          "script_type": "voiceover",
+          "narration_text": "अचानक हैरी हड़बड़ाकर जाग गया! वह उछलकर खड़ा हुआ और पूरी ताकत से बड़े पेड़ की तरफ़ सरपट दौड़ा।",
+          "delivery_notes": "Urgent, energetic Hindi narration"
+        },
+        "es": {
+          "script_type": "voiceover",
+          "narration_text": "¡De pronto Harry despertó sobresaltado! Saltó de un brinco y corrió a toda velocidad hacia el gran sauce.",
+          "delivery_notes": "Fast, exciting Spanish narration"
+        }
+      },
+      "image_prompt": {
+        "prompt_text": "High-energy comic-art chase illustration bathed in dramatic golden late-afternoon light. In the left foreground, startled Harry the Hare wearing his streaming bright emerald-green bandana leaps forward in a frantic full-speed sprint down the dirt path, eyes popped wide in comic surprise, ears flattened back, kicking up swirls of sunlit dust and stray leaves. Ahead down the trail on the right beneath the sweeping branches of the grand weeping willow tree, determined Toby the Tortoise in his royal-blue baseball cap is only a few steps away from a plain solid bright-red silk finish ribbon stretched between two wooden posts while woodland animals wave in excitement. Pure visual excitement with zero written words or signs. Strictly no text, no words, no letters, no speech bubbles, no borders.",
+        "aspect_ratio": "4:3",
+        "style_tags": "urgent, comic chase, golden sunset"
+      }
+    },
+    {
+      "scene_number": 8,
+      "title": "Slow and Steady Wins the Race!",
+      "narrative_beat": "Toby joyfully crosses the fluttering red finish ribbon under the willow tree as woodland friends cheer and a smiling, good-sport Harry claps beside him.",
+      "setting": "Sunlit golden-hour clearing beneath the grand weeping willow tree with wildflowers and cheering forest animals",
+      "mood": "triumphant",
+      "camera_shot": "warm iconic hero portrait",
+      "characters": ["Toby the Tortoise", "Harry the Hare"],
+      "scripts": {
+        "en": {
+          "script_type": "voiceover",
+          "narration_text": "Toby crossed the finish ribbon first as everyone cheered! Harry smiled and clapped, learning that slow and steady wins the race.",
+          "delivery_notes": "Joyful, heartwarming, triumphant finale"
+        },
+        "hi": {
+          "script_type": "voiceover",
+          "narration_text": "सबकी तालियों के बीच टोबी ने सबसे पहले जीत का फीता पार किया! हैरी ने मुस्कुराकर ताली बजाई और सीखा कि धीरे और लगातार चलने वाला ही जीतता है।",
+          "delivery_notes": "Warm, joyful, celebratory Hindi finale"
+        },
+        "es": {
+          "script_type": "voiceover",
+          "narration_text": "¡Toby cruzó la cinta primero mientras todos celebraban! Harry sonrió y aplaudió, aprendiendo que despacio y constante se gana la carrera.",
+          "delivery_notes": "Warm, triumphant, celebratory Spanish finale"
+        }
+      },
+      "image_prompt": {
+        "prompt_text": "Heartwarming golden-hour finale comic-art illustration beneath the glowing green canopy of a grand weeping willow tree. In the center foreground, triumphant Toby the Tortoise wearing his bright royal-blue baseball cap beams with pure joy, arms raised happily as a plain bright-red silk finish ribbon parts and flutters gracefully around his olive-green shell. Right beside him, slightly winded Harry the Hare wearing his bright emerald-green neck bandana smiles warmly with good sportsmanship, clapping his paws enthusiastically for his friend. Cute cheering woodland friends—a happy squirrel, a little red fox cub, and fluttering songbirds—celebrate amid floating flower petals and golden sunset sunbeams. Warm amber, emerald, and sky-blue storybook palette, iconic cover-worthy composition. Strictly no text, no words, no letters, no speech bubbles, no borders.",
+        "aspect_ratio": "4:3",
+        "style_tags": "triumphant, golden hour, finale, cover-worthy"
+      }
+    }
+  ]
+}
