@@ -7,9 +7,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
-  pages: write
-  id-token: write
+  contents: write
 
 concurrency:
   group: "pages"
@@ -17,9 +15,6 @@ concurrency:
 
 jobs:
   build-and-deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Code (SHA-256 compatible)
@@ -37,14 +32,13 @@ jobs:
       - name: Build StoryKids Static Website
         run: python -m cms build
 
-      - name: Setup GitHub Pages
-        uses: actions/configure-pages@v5
-
-      - name: Upload Pages Artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: "./dist"
-
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+      - name: Publish dist/ to gh-pages branch
+        run: |
+          TMP_GHP="$(mktemp -d)"
+          cp -a dist/. "$TMP_GHP/"
+          git -C "$TMP_GHP" init --object-format=sha256 -b gh-pages
+          git -C "$TMP_GHP" config user.name "github-actions[bot]"
+          git -C "$TMP_GHP" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C "$TMP_GHP" add -A
+          git -C "$TMP_GHP" commit -m "deploy: StoryKids static site (${GITHUB_SHA::8})"
+          git -C "$TMP_GHP" push --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" gh-pages
