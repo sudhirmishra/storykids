@@ -1,0 +1,107 @@
+[
+  {
+    "index": 0,
+    "display": "Deep",
+    "spoken": "Deep",
+    "start_ms": 103,
+    "end_ms": 435
+  },
+  {
+    "index": 1,
+    "display": "in",
+    "spoken": "in",
+    "start_ms": 449,
+    "end_ms": 595
+  },
+  {
+    "index": 2,
+    "display": "a",
+    "spoken": "a",
+    "start_ms": 608,
+    "end_ms": 688
+  },
+  {
+    "index": 3,
+    "display": "sunny",
+    "spoken": "sunny",
+    "start_ms": 688,
+    "end_ms": 1140
+  },
+  {
+    "index": 4,
+    "display": "forest,",
+    "spoken": "forest",
+    "start_ms": 1154,
+    "end_ms": 1832
+  },
+  {
+    "index": 5,
+    "display": "a",
+    "spoken": "a",
+    "start_ms": 2164,
+    "end_ms": 2244
+  },
+  {
+    "index": 6,
+    "display": "mighty",
+    "spoken": "mighty",
+    "start_ms": 2231,
+    "end_ms": 2657
+  },
+  {
+    "index": 7,
+    "display": "lion",
+    "spoken": "lion",
+    "start_ms": 2670,
+    "end_ms": 3175
+  },
+  {
+    "index": 8,
+    "display": "slept",
+    "spoken": "slept",
+    "start_ms": 3188,
+    "end_ms": 3667
+  },
+  {
+    "index": 9,
+    "display": "soundly",
+    "spoken": "soundly",
+    "start_ms": 3680,
+    "end_ms": 4332
+  },
+  {
+    "index": 10,
+    "display": "under",
+    "spoken": "under",
+    "start_ms": 4345,
+    "end_ms": 4691
+  },
+  {
+    "index": 11,
+    "display": "a",
+    "spoken": "a",
+    "start_ms": 4704,
+    "end_ms": 4784
+  },
+  {
+    "index": 12,
+    "display": "shady",
+    "spoken": "shady",
+    "start_ms": 4784,
+    "end_ms": 5249
+  },
+  {
+    "index": 13,
+    "display": "green",
+    "spoken": "green",
+    "start_ms": 5263,
+    "end_ms": 5662
+  },
+  {
+    "index": 14,
+    "display": "tree.",
+    "spoken": "tree",
+    "start_ms": 5675,
+    "end_ms": 6127
+  }
+]

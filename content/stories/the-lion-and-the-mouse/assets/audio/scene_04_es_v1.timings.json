@@ -1,0 +1,107 @@
+[
+  {
+    "index": 0,
+    "display": "\"¡Por",
+    "spoken": "Por",
+    "start_ms": 103,
+    "end_ms": 263
+  },
+  {
+    "index": 1,
+    "display": "favor,",
+    "spoken": "favor",
+    "start_ms": 276,
+    "end_ms": 675
+  },
+  {
+    "index": 2,
+    "display": "déjame",
+    "spoken": "déjame",
+    "start_ms": 1007,
+    "end_ms": 1512
+  },
+  {
+    "index": 3,
+    "display": "ir!\"",
+    "spoken": "ir",
+    "start_ms": 1526,
+    "end_ms": 1779
+  },
+  {
+    "index": 4,
+    "display": "pidió",
+    "spoken": "pidió",
+    "start_ms": 2151,
+    "end_ms": 2510
+  },
+  {
+    "index": 5,
+    "display": "el",
+    "spoken": "el",
+    "start_ms": 2523,
+    "end_ms": 2643
+  },
+  {
+    "index": 6,
+    "display": "ratoncito.",
+    "spoken": "ratoncito",
+    "start_ms": 2656,
+    "end_ms": 3361
+  },
+  {
+    "index": 7,
+    "display": "\"Prometo",
+    "spoken": "Prometo",
+    "start_ms": 4282,
+    "end_ms": 4708
+  },
+  {
+    "index": 8,
+    "display": "que",
+    "spoken": "que",
+    "start_ms": 4721,
+    "end_ms": 4814
+  },
+  {
+    "index": 9,
+    "display": "algún",
+    "spoken": "algún",
+    "start_ms": 4827,
+    "end_ms": 5159
+  },
+  {
+    "index": 10,
+    "display": "día",
+    "spoken": "día",
+    "start_ms": 5173,
+    "end_ms": 5466
+  },
+  {
+    "index": 11,
+    "display": "yo",
+    "spoken": "yo",
+    "start_ms": 5479,
+    "end_ms": 5652
+  },
+  {
+    "index": 12,
+    "display": "también",
+    "spoken": "también",
+    "start_ms": 5665,
+    "end_ms": 6144
+  },
+  {
+    "index": 13,
+    "display": "te",
+    "spoken": "te",
+    "start_ms": 6157,
+    "end_ms": 6237
+  },
+  {
+    "index": 14,
+    "display": "ayudaré.\"",
+    "spoken": "ayudaré",
+    "start_ms": 6223,
+    "end_ms": 6715
+  }
+]

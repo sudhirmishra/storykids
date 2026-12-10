@@ -1,0 +1,107 @@
+[
+  {
+    "index": 0,
+    "display": "A",
+    "spoken": "A",
+    "start_ms": 103,
+    "end_ms": 209
+  },
+  {
+    "index": 1,
+    "display": "playful",
+    "spoken": "playful",
+    "start_ms": 223,
+    "end_ms": 795
+  },
+  {
+    "index": 2,
+    "display": "little",
+    "spoken": "little",
+    "start_ms": 808,
+    "end_ms": 1087
+  },
+  {
+    "index": 3,
+    "display": "mouse",
+    "spoken": "mouse",
+    "start_ms": 1101,
+    "end_ms": 1433
+  },
+  {
+    "index": 4,
+    "display": "scampered",
+    "spoken": "scampered",
+    "start_ms": 1446,
+    "end_ms": 2044
+  },
+  {
+    "index": 5,
+    "display": "across",
+    "spoken": "across",
+    "start_ms": 2058,
+    "end_ms": 2523
+  },
+  {
+    "index": 6,
+    "display": "his",
+    "spoken": "his",
+    "start_ms": 2537,
+    "end_ms": 2736
+  },
+  {
+    "index": 7,
+    "display": "paw",
+    "spoken": "paw",
+    "start_ms": 2749,
+    "end_ms": 3121
+  },
+  {
+    "index": 8,
+    "display": "and",
+    "spoken": "and",
+    "start_ms": 3135,
+    "end_ms": 3374
+  },
+  {
+    "index": 9,
+    "display": "tickled",
+    "spoken": "tickled",
+    "start_ms": 3388,
+    "end_ms": 3840
+  },
+  {
+    "index": 10,
+    "display": "the",
+    "spoken": "the",
+    "start_ms": 3853,
+    "end_ms": 3973
+  },
+  {
+    "index": 11,
+    "display": "lion's",
+    "spoken": "lion's",
+    "start_ms": 3986,
+    "end_ms": 4518
+  },
+  {
+    "index": 12,
+    "display": "big",
+    "spoken": "big",
+    "start_ms": 4531,
+    "end_ms": 4850
+  },
+  {
+    "index": 13,
+    "display": "fuzzy",
+    "spoken": "fuzzy",
+    "start_ms": 4864,
+    "end_ms": 5303
+  },
+  {
+    "index": 14,
+    "display": "nose!",
+    "spoken": "nose",
+    "start_ms": 5316,
+    "end_ms": 5874
+  }
+]

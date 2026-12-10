@@ -1,0 +1,107 @@
+[
+  {
+    "index": 0,
+    "display": "Hearing",
+    "spoken": "Hearing",
+    "start_ms": 103,
+    "end_ms": 555
+  },
+  {
+    "index": 1,
+    "display": "his",
+    "spoken": "his",
+    "start_ms": 569,
+    "end_ms": 795
+  },
+  {
+    "index": 2,
+    "display": "friend,",
+    "spoken": "friend",
+    "start_ms": 808,
+    "end_ms": 1287
+  },
+  {
+    "index": 3,
+    "display": "the",
+    "spoken": "the",
+    "start_ms": 1619,
+    "end_ms": 1752
+  },
+  {
+    "index": 4,
+    "display": "brave",
+    "spoken": "brave",
+    "start_ms": 1765,
+    "end_ms": 2204
+  },
+  {
+    "index": 5,
+    "display": "little",
+    "spoken": "little",
+    "start_ms": 2218,
+    "end_ms": 2524
+  },
+  {
+    "index": 6,
+    "display": "mouse",
+    "spoken": "mouse",
+    "start_ms": 2537,
+    "end_ms": 2936
+  },
+  {
+    "index": 7,
+    "display": "raced",
+    "spoken": "raced",
+    "start_ms": 2949,
+    "end_ms": 3335
+  },
+  {
+    "index": 8,
+    "display": "back",
+    "spoken": "back",
+    "start_ms": 3348,
+    "end_ms": 3694
+  },
+  {
+    "index": 9,
+    "display": "and",
+    "spoken": "and",
+    "start_ms": 3707,
+    "end_ms": 3880
+  },
+  {
+    "index": 10,
+    "display": "chewed",
+    "spoken": "chewed",
+    "start_ms": 3893,
+    "end_ms": 4279
+  },
+  {
+    "index": 11,
+    "display": "through",
+    "spoken": "through",
+    "start_ms": 4292,
+    "end_ms": 4531
+  },
+  {
+    "index": 12,
+    "display": "the",
+    "spoken": "the",
+    "start_ms": 4545,
+    "end_ms": 4665
+  },
+  {
+    "index": 13,
+    "display": "thick",
+    "spoken": "thick",
+    "start_ms": 4678,
+    "end_ms": 5010
+  },
+  {
+    "index": 14,
+    "display": "ropes!",
+    "spoken": "ropes",
+    "start_ms": 5023,
+    "end_ms": 5608
+  }
+]

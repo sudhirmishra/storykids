@@ -1,0 +1,121 @@
+[
+  {
+    "index": 0,
+    "display": "\"Please",
+    "spoken": "Please",
+    "start_ms": 103,
+    "end_ms": 515
+  },
+  {
+    "index": 1,
+    "display": "let",
+    "spoken": "let",
+    "start_ms": 529,
+    "end_ms": 715
+  },
+  {
+    "index": 2,
+    "display": "me",
+    "spoken": "me",
+    "start_ms": 728,
+    "end_ms": 874
+  },
+  {
+    "index": 3,
+    "display": "go!\"",
+    "spoken": "go",
+    "start_ms": 888,
+    "end_ms": 1220
+  },
+  {
+    "index": 4,
+    "display": "squeaked",
+    "spoken": "squeaked",
+    "start_ms": 1486,
+    "end_ms": 2018
+  },
+  {
+    "index": 5,
+    "display": "the",
+    "spoken": "the",
+    "start_ms": 2031,
+    "end_ms": 2164
+  },
+  {
+    "index": 6,
+    "display": "little",
+    "spoken": "little",
+    "start_ms": 2178,
+    "end_ms": 2471
+  },
+  {
+    "index": 7,
+    "display": "mouse.",
+    "spoken": "mouse",
+    "start_ms": 2484,
+    "end_ms": 3003
+  },
+  {
+    "index": 8,
+    "display": "\"One",
+    "spoken": "One",
+    "start_ms": 3923,
+    "end_ms": 4269
+  },
+  {
+    "index": 9,
+    "display": "day,",
+    "spoken": "day",
+    "start_ms": 4282,
+    "end_ms": 4614
+  },
+  {
+    "index": 10,
+    "display": "I",
+    "spoken": "I",
+    "start_ms": 4947,
+    "end_ms": 5080
+  },
+  {
+    "index": 11,
+    "display": "promise",
+    "spoken": "promise",
+    "start_ms": 5093,
+    "end_ms": 5718
+  },
+  {
+    "index": 12,
+    "display": "I",
+    "spoken": "I",
+    "start_ms": 5731,
+    "end_ms": 5851
+  },
+  {
+    "index": 13,
+    "display": "will",
+    "spoken": "will",
+    "start_ms": 5864,
+    "end_ms": 6050
+  },
+  {
+    "index": 14,
+    "display": "help",
+    "spoken": "help",
+    "start_ms": 6064,
+    "end_ms": 6330
+  },
+  {
+    "index": 15,
+    "display": "you",
+    "spoken": "you",
+    "start_ms": 6343,
+    "end_ms": 6516
+  },
+  {
+    "index": 16,
+    "display": "too.\"",
+    "spoken": "too",
+    "start_ms": 6529,
+    "end_ms": 6928
+  }
+]

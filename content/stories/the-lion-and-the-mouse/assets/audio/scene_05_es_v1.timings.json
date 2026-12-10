@@ -1,0 +1,107 @@
+[
+  {
+    "index": 0,
+    "display": "El",
+    "spoken": "El",
+    "start_ms": 103,
+    "end_ms": 249
+  },
+  {
+    "index": 1,
+    "display": "león",
+    "spoken": "león",
+    "start_ms": 263,
+    "end_ms": 556
+  },
+  {
+    "index": 2,
+    "display": "rió",
+    "spoken": "rió",
+    "start_ms": 569,
+    "end_ms": 782
+  },
+  {
+    "index": 3,
+    "display": "con",
+    "spoken": "con",
+    "start_ms": 795,
+    "end_ms": 981
+  },
+  {
+    "index": 4,
+    "display": "ternura,",
+    "spoken": "ternura",
+    "start_ms": 994,
+    "end_ms": 1420
+  },
+  {
+    "index": 5,
+    "display": "levantó",
+    "spoken": "levantó",
+    "start_ms": 1792,
+    "end_ms": 2191
+  },
+  {
+    "index": 6,
+    "display": "su",
+    "spoken": "su",
+    "start_ms": 2204,
+    "end_ms": 2337
+  },
+  {
+    "index": 7,
+    "display": "gran",
+    "spoken": "gran",
+    "start_ms": 2351,
+    "end_ms": 2644
+  },
+  {
+    "index": 8,
+    "display": "pata",
+    "spoken": "pata",
+    "start_ms": 2656,
+    "end_ms": 3015
+  },
+  {
+    "index": 9,
+    "display": "y",
+    "spoken": "y",
+    "start_ms": 3029,
+    "end_ms": 3109
+  },
+  {
+    "index": 10,
+    "display": "dejó",
+    "spoken": "dejó",
+    "start_ms": 3108,
+    "end_ms": 3427
+  },
+  {
+    "index": 11,
+    "display": "libre",
+    "spoken": "libre",
+    "start_ms": 3441,
+    "end_ms": 3787
+  },
+  {
+    "index": 12,
+    "display": "al",
+    "spoken": "al",
+    "start_ms": 3800,
+    "end_ms": 3933
+  },
+  {
+    "index": 13,
+    "display": "feliz",
+    "spoken": "feliz",
+    "start_ms": 3946,
+    "end_ms": 4358
+  },
+  {
+    "index": 14,
+    "display": "ratoncito.",
+    "spoken": "ratoncito",
+    "start_ms": 4372,
+    "end_ms": 5037
+  }
+]

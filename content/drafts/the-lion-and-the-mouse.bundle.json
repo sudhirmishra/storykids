@@ -1,0 +1,300 @@
+{
+  "slug": "the-lion-and-the-mouse",
+  "default_lang": "en",
+  "age_group": "4-7",
+  "status": "draft",
+  "cover_scene_number": 8,
+  "art_style_bible": "Vibrant hand-inked comic-art children's picture-book illustration, crisp dark-brown expressive ink linework, rich sunlit gouache and watercolor shading, soft golden dappled forest light, charming cartoon proportions, expressive eyes and body language, clean readable silhouettes, lush stylized greenery, strictly NO text, NO words, NO speech bubbles, NO comic panel borders.",
+  "translations": {
+    "en": {
+      "title": "The Lion and the Mouse",
+      "subtitle": "A tiny friend with a giant heart",
+      "summary": "A mighty lion spares a playful little mouse—and discovers that even the smallest friend can be the greatest hero.",
+      "moral": "No act of kindness, no matter how small, is ever wasted.",
+      "narrator_voice": "en-US-AnaNeural"
+    },
+    "hi": {
+      "title": "शेर और चूहा",
+      "subtitle": "छोटा दोस्त, बड़ा दिल",
+      "summary": "एक शक्तिशाली शेर एक नन्हे चूहे को छोड़ देता है—और जानता है कि सबसे छोटा दोस्त भी सबसे बड़ा मददगार बन सकता है।",
+      "moral": "दया का कोई भी काम छोटा नहीं होता।",
+      "narrator_voice": "hi-IN-SwaraNeural"
+    },
+    "es": {
+      "title": "El León y el Ratón",
+      "subtitle": "Un amigo pequeño con un gran corazón",
+      "summary": "Un poderoso león deja libre a un pequeño ratón y descubre que hasta el amigo más pequeño puede ser un gran héroe.",
+      "moral": "Ningún acto de bondad, por pequeño que sea, se pierde jamás.",
+      "narrator_voice": "es-MX-DaliaNeural"
+    }
+  },
+  "master_scripts": {
+    "en": "Deep in a sunny forest, a mighty lion named Leo napped under a shady tree. A playful little mouse named Milo scampered right across Leo's big fuzzy nose! Leo woke up and trapped Milo under his giant paw. Milo squeaked softly, 'Please let me go! One day I will help you too.' Leo chuckled at the tiny mouse and kindly set him free. A few days later, Leo got tangled in a hunter's thick rope net and roared for help. Hearing the roar, brave Milo raced back and chewed through the heavy ropes with his sharp little teeth. Snap! Leo leaped free, and the mighty lion and tiny mouse became best friends forever.",
+    "hi": "घने सुनहरे जंगल में एक शक्तिशाली शेर छायादार पेड़ के नीचे सो रहा था। तभी एक नटखट नन्हा चूहा खेलते-खेलते शेर की बड़ी नाक पर चढ़ गया! शेर जाग गया और उसने अपने बड़े पंजे से चूहे को पकड़ लिया। नन्हे चूहे ने विनती की, 'कृपया मुझे छोड़ दो! एक दिन मैं भी तुम्हारी मदद करूँगा।' शेर को हँसी आ गई और उसने दया करके चूहे को जाने दिया। कुछ दिनों बाद शेर एक शिकारी के मोटे जाल में फँस गया और ज़ोर से दहाड़ा। दहाड़ सुनकर बहादुर चूहा दौड़ा आया और अपने तेज़ दाँतों से रस्सियाँ कुतर दीं। जाल टूट गया, शेर आज़ाद हो गया, और दोनों हमेशा के लिए पक्के दोस्त बन गए।",
+    "es": "En un bosque soleado, un gran león dormía bajo un árbol lleno de sombra. Un ratoncito juguetón corrió sin querer sobre la enorme nariz del león. El león despertó y atrapó al pequeño ratón bajo su gran pata. El ratoncito suplicó: '¡Por favor, déjame ir! Algún día yo también te ayudaré.' El león se rió con ternura y lo dejó libre. Días después, el león quedó atrapado en una red de cuerdas y rugió pidiendo ayuda. Al oírlo, el valiente ratón corrió y mordió las gruesas cuerdas con sus dientecitos afilados. ¡Crac! El león saltó libre, y desde ese día fueron los mejores amigos para siempre."
+  },
+  "characters": [
+    {
+      "name": "Leo the Lion",
+      "role": "Mighty yet kind-hearted lion",
+      "visual_description": "Large friendly cartoon lion with warm golden-amber fur, a fluffy scalloped rust-orange mane, cream-colored muzzle, expressive hazel-amber eyes, thick rounded eyebrows, big soft paws, and a tufted tail.",
+      "voice_style": "Deep, warm, playful rumble"
+    },
+    {
+      "name": "Milo the Mouse",
+      "role": "Brave tiny field mouse",
+      "visual_description": "Tiny adorable cartoon gray field mouse (smaller than the lion's nose) with big round rosy-pink inner ears, bright sparkling dark eyes, delicate whiskers, a twitching pink nose, long curling tail, and a tiny bright crimson neckerchief tied around his neck.",
+      "voice_style": "Bright, cheerful, squeaky"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "title": "The Sleepy King",
+      "narrative_beat": "Establish the sunny forest clearing where Leo sleeps peacefully while tiny Milo peeks curiously from the grass.",
+      "setting": "Sunlit golden forest clearing beneath a grand shady oak tree",
+      "mood": "peaceful",
+      "camera_shot": "wide establishing shot",
+      "characters": ["Leo the Lion", "Milo the Mouse"],
+      "scripts": {
+        "en": {
+          "script_type": "voiceover",
+          "narration_text": "Deep in a sunny forest, a mighty lion slept soundly under a shady green tree.",
+          "delivery_notes": "Warm, gentle storybook opening"
+        },
+        "hi": {
+          "script_type": "voiceover",
+          "narration_text": "घने सुनहरे जंगल में एक शक्तिशाली शेर छायादार हरे पेड़ के नीचे गहरी नींद में सो रहा था।",
+          "delivery_notes": "Warm, soothing Hindi narration"
+        },
+        "es": {
+          "script_type": "voiceover",
+          "narration_text": "En un bosque soleado, un gran león dormía profundamente bajo un árbol verde y fresco.",
+          "delivery_notes": "Warm, gentle Spanish opening"
+        }
+      },
+      "image_prompt": {
+        "prompt_text": "Wide establishing comic-art illustration of a peaceful sunlit forest clearing. Leo the Lion is curled up fast asleep on soft moss beneath the sprawling roots of a giant leafy oak tree, eyes gently closed with a cozy smile, dappled golden sunbeams glowing across his fluffy rust-orange mane. In the lower-right foreground, tiny Milo the Mouse wearing his bright crimson neckerchief peeks curiously out from behind blooming wildflowers and tall grass blades, looking toward the sleeping lion with wonder. Lush layered forest foliage, floating golden pollen motes, warm storybook colors.",
+        "aspect_ratio": "4:3",
+        "style_tags": "establishing, peaceful, sunlit forest, comic art"
+      }
+    },
+    {
+      "scene_number": 2,
+      "title": "The Ticklish Adventure",
+      "narrative_beat": "Playful Milo scampers across Leo's fuzzy paw and climbs right onto Leo's big nose, tickling his whiskers.",
+      "setting": "Close view beside the sleeping lion under the oak tree",
+      "mood": "playful",
+      "camera_shot": "medium close-up",
+      "characters": ["Leo the Lion", "Milo the Mouse"],
+      "scripts": {
+        "en": {
+          "script_type": "voiceover",
+          "narration_text": "A playful little mouse scampered across his paw and tickled the lion's big fuzzy nose!",
+          "delivery_notes": "Bouncy, whimsical energy"
+        },
+        "hi": {
+          "script_type": "voiceover",
+          "narration_text": "एक नटखट नन्हा चूहा उसके पंजे पर दौड़ा और शेर की बड़ी नाक पर गुदगुदी करने लगा!",
+          "delivery_notes": "Playful, light-hearted tone"
+        },
+        "es": {
+          "script_type": "voiceover",
+          "narration_text": "¡Un ratoncito juguetón corrió por su pata y le hizo cosquillas en la gran nariz peluda!",
+          "delivery_notes": "Playful, joyful tone"
+        }
+      },
+      "image_prompt": {
+        "prompt_text": "Playful medium close-up comic-art scene of tiny Milo the Mouse in his crimson neckerchief joyfully tiptoeing right on top of sleeping Leo the Lion's broad cream-colored snout, with Milo's curving tail lightly brushing Leo's whiskers. Leo is still half-asleep, one eyebrow twitching and nose scrunching comically from the tickle while his eyes begin to peek open. Warm golden sunlight, emerald leaves and ferns framing the background, charming expressive humor.",
+        "aspect_ratio": "4:3",
+        "style_tags": "playful, close-up, comic timing"
+      }
+    },
+    {
+      "scene_number": 3,
+      "title": "Caught by the Giant Paw",
+      "narrative_beat": "Leo wakes up startled and traps tiny trembling Milo under his giant paw.",
+      "setting": "Forest clearing under the oak tree, dramatic sunbeam",
+      "mood": "tense",
+      "camera_shot": "low-angle dynamic two-shot",
+      "characters": ["Leo the Lion", "Milo the Mouse"],
+      "scripts": {
+        "en": {
+          "script_type": "voiceover",
+          "narration_text": "The lion woke up with a rumble and trapped the tiny mouse beneath his giant paw!",
+          "delivery_notes": "Dramatic but kid-safe suspense"
+        },
+        "hi": {
+          "script_type": "voiceover",
+          "narration_text": "शेर गरजते हुए जाग गया और उसने नन्हे चूहे को अपने बड़े पंजे के नीचे पकड़ लिया!",
+          "delivery_notes": "Exciting dramatic emphasis"
+        },
+        "es": {
+          "script_type": "voiceover",
+          "narration_text": "¡El león despertó con un gruñido y atrapó al pequeño ratón bajo su enorme pata!",
+          "delivery_notes": "Dramatic kid-friendly suspense"
+        }
+      },
+      "image_prompt": {
+        "prompt_text": "Dynamic low-angle comic-art illustration showing huge Leo the Lion now awake and leaning forward with a startled, grumpy scowl and ruffled rust-orange mane. His massive golden paw gently pins tiny Milo the Mouse by the tail on the mossy ground. Tiny Milo in his red neckerchief looks up wide-eyed and startled, ears perked straight up, emphasizing the huge size contrast between the towering lion and tiny mouse. Dramatic warm forest backlight, floating dust puffs around the paw.",
+        "aspect_ratio": "4:3",
+        "style_tags": "dramatic, scale contrast, low-angle"
+      }
+    },
+    {
+      "scene_number": 4,
+      "title": "A Brave Little Promise",
+      "narrative_beat": "Milo clasps his little paws and politely asks Leo to spare him, promising to help him someday.",
+      "setting": "Mossy forest floor beneath the lion's shadow",
+      "mood": "heartfelt",
+      "camera_shot": "over-the-shoulder close-up on Milo",
+      "characters": ["Leo the Lion", "Milo the Mouse"],
+      "scripts": {
+        "en": {
+          "script_type": "dialogue",
+          "narration_text": "\"Please let me go!\" squeaked the little mouse. \"One day, I promise I will help you too.\"",
+          "delivery_notes": "Sincere, sweet pleading voice"
+        },
+        "hi": {
+          "script_type": "dialogue",
+          "narration_text": "नन्हे चूहे ने विनती की, \"कृपया मुझे जाने दो! एक दिन मैं भी तुम्हारी मदद करूँगा।\"",
+          "delivery_notes": "Sweet, polite pleading tone"
+        },
+        "es": {
+          "script_type": "dialogue",
+          "narration_text": "\"¡Por favor, déjame ir!\" pidió el ratoncito. \"Prometo que algún día yo también te ayudaré.\"",
+          "delivery_notes": "Warm, sincere pleading tone"
+        }
+      },
+      "image_prompt": {
+        "prompt_text": "Heartfelt comic-art close-up showing tiny Milo the Mouse standing bravely on his hind legs right in front of Leo the Lion's giant paw, clasping his tiny pink paws together in a sincere plea with big shining hopeful eyes, crimson neckerchief fluttering slightly. In the warm soft-focus left foreground, Leo the Lion's huge golden head tilts downward in surprise and curiosity, his expression softening. Soft warm shafts of light through forest leaves.",
+        "aspect_ratio": "4:3",
+        "style_tags": "emotional, close-up, warm light"
+      }
+    },
+    {
+      "scene_number": 5,
+      "title": "The Gentle Giant Laughs",
+      "narrative_beat": "Leo chuckles warmly at the idea of a tiny mouse helping him, lifts his paw, and lets joyful Milo scamper free.",
+      "setting": "Bright sunlit forest path with wildflowers",
+      "mood": "joyful",
+      "camera_shot": "medium warm two-shot",
+      "characters": ["Leo the Lion", "Milo the Mouse"],
+      "scripts": {
+        "en": {
+          "script_type": "voiceover",
+          "narration_text": "The lion laughed warmly, lifted his big paw, and kindly let the happy little mouse go.",
+          "delivery_notes": "Cheerful, warmhearted"
+        },
+        "hi": {
+          "script_type": "voiceover",
+          "narration_text": "शेर मुस्कुराकर हँस पड़ा, उसने अपना बड़ा पंजा उठाया और नन्हे चूहे को खुशी-खुशी जाने दिया।",
+          "delivery_notes": "Warm, joyful storytelling"
+        },
+        "es": {
+          "script_type": "voiceover",
+          "narration_text": "El león rió con ternura, levantó su gran pata y dejó libre al feliz ratoncito.",
+          "delivery_notes": "Warm, cheerful storytelling"
+        }
+      },
+      "image_prompt": {
+        "prompt_text": "Joyful sunlit comic-art illustration of Leo the Lion sitting back with a hearty warm belly laugh, eyes crinkled happily and one giant paw raised kindly in a wave. On the mossy forest path, tiny Milo the Mouse in his red neckerchief leaps happily mid-hop, looking back over his shoulder with a grateful bright smile as yellow butterflies flutter nearby. Bright cheerful spring greens and golden sunlight.",
+        "aspect_ratio": "4:3",
+        "style_tags": "joyful, warm comedy, sunlit"
+      }
+    },
+    {
+      "scene_number": 6,
+      "title": "Trapped in the Hunter's Net",
+      "narrative_beat": "Days later, Leo gets tangled in a thick woven rope net in the forest and lets out a mighty roar for help.",
+      "setting": "Shady emerald forest glade with thick woven rope net hanging from tall trees",
+      "mood": "urgent",
+      "camera_shot": "wide dramatic action shot",
+      "characters": ["Leo the Lion"],
+      "scripts": {
+        "en": {
+          "script_type": "voiceover",
+          "narration_text": "A few days later, the lion got tangled in a strong rope net and roared loudly for help!",
+          "delivery_notes": "Urgent, exciting narrative beat"
+        },
+        "hi": {
+          "script_type": "voiceover",
+          "narration_text": "कुछ दिनों बाद शेर एक मज़बूत रस्सी के जाल में फँस गया और मदद के लिए ज़ोर से दहाड़ा!",
+          "delivery_notes": "Urgent, dramatic Hindi beat"
+        },
+        "es": {
+          "script_type": "voiceover",
+          "narration_text": "Días después, el león quedó atrapado en una fuerte red de cuerdas y rugió pidiendo ayuda.",
+          "delivery_notes": "Urgent, exciting Spanish beat"
+        }
+      },
+      "image_prompt": {
+        "prompt_text": "Dramatic comic-art illustration in a cooler shaded blue-green forest glade. Mighty Leo the Lion is tangled tightly inside a thick woven golden-brown rope net suspended just above the forest floor from sturdy tree branches. Leo stretches his head back with mouth open wide in a mighty echoing roar, worried expressive eyes, paws pushing against the knotted ropes. Scattered fallen leaves swirling in the air from his roar, dramatic shaft of afternoon light cutting through the canopy.",
+        "aspect_ratio": "4:3",
+        "style_tags": "suspense, dramatic lighting, rope net"
+      }
+    },
+    {
+      "scene_number": 7,
+      "title": "Tiny Teeth to the Rescue",
+      "narrative_beat": "Hearing Leo's roar, brave Milo hurries to the net and nibbles fiercely through the thick rope knots.",
+      "setting": "Close on the rope net in the forest glade",
+      "mood": "heroic",
+      "camera_shot": "heroic close-up action shot",
+      "characters": ["Leo the Lion", "Milo the Mouse"],
+      "scripts": {
+        "en": {
+          "script_type": "voiceover",
+          "narration_text": "Hearing his friend, the brave little mouse raced back and chewed through the thick ropes!",
+          "delivery_notes": "Heroic, energetic pacing"
+        },
+        "hi": {
+          "script_type": "voiceover",
+          "narration_text": "अपने दोस्त की आवाज़ सुनकर बहादुर चूहा दौड़ा आया और अपने तेज़ दाँतों से मोटी रस्सियाँ काट दीं!",
+          "delivery_notes": "Heroic, triumphant energy"
+        },
+        "es": {
+          "script_type": "voiceover",
+          "narration_text": "Al oír a su amigo, el valiente ratoncito corrió y mordió sin parar las gruesas cuerdas.",
+          "delivery_notes": "Heroic, energetic Spanish tone"
+        }
+      },
+      "image_prompt": {
+        "prompt_text": "Heroic close-up comic-art action scene of determined tiny Milo the Mouse perched boldly on a thick braided rope of the hunter's net, crimson neckerchief streaming slightly, eyes narrowed with brave focus as he chews vigorously right through a big rope knot with frayed fibers snapping apart. Behind the net ropes, Leo the Lion watches in amazed gratitude with wide hopeful golden eyes. Energetic sunlit rim light highlighting tiny hero Milo.",
+        "aspect_ratio": "4:3",
+        "style_tags": "heroic, dynamic close-up, rescue"
+      }
+    },
+    {
+      "scene_number": 8,
+      "title": "Best Friends Forever",
+      "narrative_beat": "The net opens, Leo steps free in the warm golden sunset, and Leo and tiny Milo celebrate as lifelong best friends.",
+      "setting": "Warm golden-hour forest hilltop overlooking the woods",
+      "mood": "heartwarming",
+      "camera_shot": "warm iconic hero portrait",
+      "characters": ["Leo the Lion", "Milo the Mouse"],
+      "scripts": {
+        "en": {
+          "script_type": "voiceover",
+          "narration_text": "Snap! The net fell open, and the mighty lion and tiny mouse became best friends forever.",
+          "delivery_notes": "Triumphant, heartwarming finale"
+        },
+        "hi": {
+          "script_type": "voiceover",
+          "narration_text": "जाल खुल गया और शक्तिशाली शेर और नन्हा चूहा हमेशा के लिए सबसे अच्छे दोस्त बन गए।",
+          "delivery_notes": "Heartwarming, cheerful finale"
+        },
+        "es": {
+          "script_type": "voiceover",
+          "narration_text": "¡La red se abrió y el poderoso león y el pequeño ratón fueron mejores amigos para siempre!",
+          "delivery_notes": "Heartwarming, triumphant finale"
+        }
+      },
+      "image_prompt": {
+        "prompt_text": "Heartwarming golden-hour finale comic-art illustration in a glowing forest clearing with the severed rope net lying harmlessly on the mossy ground behind them. Leo the Lion stands tall and proud, smiling gently with warm loving eyes as tiny Milo the Mouse in his bright crimson neckerchief sits happily perched right on Leo's golden shoulder, giving Leo's fluffy rust-orange mane a cheerful little hug. Warm sunset amber and peach sky peeking through lush emerald trees, magical fireflies and wildflowers glowing around them.",
+        "aspect_ratio": "4:3",
+        "style_tags": "heartwarming, golden hour, finale, cover-worthy"
+      }
+    }
+  ]
+}

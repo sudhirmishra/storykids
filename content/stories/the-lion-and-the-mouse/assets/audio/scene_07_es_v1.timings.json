@@ -1,0 +1,114 @@
+[
+  {
+    "index": 0,
+    "display": "Al",
+    "spoken": "Al",
+    "start_ms": 103,
+    "end_ms": 302
+  },
+  {
+    "index": 1,
+    "display": "oír",
+    "spoken": "oír",
+    "start_ms": 316,
+    "end_ms": 569
+  },
+  {
+    "index": 2,
+    "display": "a",
+    "spoken": "a",
+    "start_ms": 582,
+    "end_ms": 662
+  },
+  {
+    "index": 3,
+    "display": "su",
+    "spoken": "su",
+    "start_ms": 635,
+    "end_ms": 768
+  },
+  {
+    "index": 4,
+    "display": "amigo,",
+    "spoken": "amigo",
+    "start_ms": 781,
+    "end_ms": 1140
+  },
+  {
+    "index": 5,
+    "display": "el",
+    "spoken": "el",
+    "start_ms": 1486,
+    "end_ms": 1632
+  },
+  {
+    "index": 6,
+    "display": "valiente",
+    "spoken": "valiente",
+    "start_ms": 1646,
+    "end_ms": 2072
+  },
+  {
+    "index": 7,
+    "display": "ratoncito",
+    "spoken": "ratoncito",
+    "start_ms": 2085,
+    "end_ms": 2710
+  },
+  {
+    "index": 8,
+    "display": "corrió",
+    "spoken": "corrió",
+    "start_ms": 2723,
+    "end_ms": 3109
+  },
+  {
+    "index": 9,
+    "display": "y",
+    "spoken": "y",
+    "start_ms": 3122,
+    "end_ms": 3202
+  },
+  {
+    "index": 10,
+    "display": "mordió",
+    "spoken": "mordió",
+    "start_ms": 3215,
+    "end_ms": 3627
+  },
+  {
+    "index": 11,
+    "display": "sin",
+    "spoken": "sin",
+    "start_ms": 3640,
+    "end_ms": 3839
+  },
+  {
+    "index": 12,
+    "display": "parar",
+    "spoken": "parar",
+    "start_ms": 3853,
+    "end_ms": 4159
+  },
+  {
+    "index": 13,
+    "display": "las",
+    "spoken": "las",
+    "start_ms": 4172,
+    "end_ms": 4358
+  },
+  {
+    "index": 14,
+    "display": "gruesas",
+    "spoken": "gruesas",
+    "start_ms": 4372,
+    "end_ms": 4784
+  },
+  {
+    "index": 15,
+    "display": "cuerdas.",
+    "spoken": "cuerdas",
+    "start_ms": 4797,
+    "end_ms": 5435
+  }
+]

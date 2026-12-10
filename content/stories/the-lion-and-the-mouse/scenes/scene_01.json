@@ -1,0 +1,477 @@
+{
+  "id": 1,
+  "story_id": 1,
+  "scene_number": 1,
+  "title": "The Sleepy King",
+  "narrative_beat": "Establish the sunny forest clearing where Leo sleeps peacefully while tiny Milo peeks curiously from the grass.",
+  "setting": "Sunlit golden forest clearing beneath a grand shady oak tree",
+  "mood": "peaceful",
+  "camera_shot": "wide establishing shot",
+  "created_at": "2026-12-10T21:10:46+00:00",
+  "updated_at": "2026-12-10T21:10:46+00:00",
+  "characters": [
+    "Leo the Lion",
+    "Milo the Mouse"
+  ],
+  "scripts": {
+    "en": {
+      "id": 1,
+      "scene_id": 1,
+      "lang": "en",
+      "version": 1,
+      "script_type": "voiceover",
+      "narration_text": "Deep in a sunny forest, a mighty lion slept soundly under a shady green tree.",
+      "audio_script": "Deep in a sunny forest, a mighty lion slept soundly under a shady green tree.",
+      "delivery_notes": "Warm, gentle storybook opening",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:10:46+00:00"
+    },
+    "es": {
+      "id": 3,
+      "scene_id": 1,
+      "lang": "es",
+      "version": 1,
+      "script_type": "voiceover",
+      "narration_text": "En un bosque soleado, un gran león dormía profundamente bajo un árbol verde y fresco.",
+      "audio_script": "En un bosque soleado, un gran león dormía profundamente bajo un árbol verde y fresco.",
+      "delivery_notes": "Warm, gentle Spanish opening",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:10:46+00:00"
+    },
+    "hi": {
+      "id": 2,
+      "scene_id": 1,
+      "lang": "hi",
+      "version": 1,
+      "script_type": "voiceover",
+      "narration_text": "घने सुनहरे जंगल में एक शक्तिशाली शेर छायादार हरे पेड़ के नीचे गहरी नींद में सो रहा था।",
+      "audio_script": "घने सुनहरे जंगल में एक शक्तिशाली शेर छायादार हरे पेड़ के नीचे गहरी नींद में सो रहा था।",
+      "delivery_notes": "Warm, soothing Hindi narration",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:10:46+00:00"
+    }
+  },
+  "image_prompt": {
+    "id": 1,
+    "scene_id": 1,
+    "version": 1,
+    "prompt_text": "Wide establishing comic-art illustration of a peaceful sunlit forest clearing. Leo the Lion is curled up fast asleep on soft moss beneath the sprawling roots of a giant leafy oak tree, eyes gently closed with a cozy smile, dappled golden sunbeams glowing across his fluffy rust-orange mane. In the lower-right foreground, tiny Milo the Mouse wearing his bright crimson neckerchief peeks curiously out from behind blooming wildflowers and tall grass blades, looking toward the sleeping lion with wonder. Lush layered forest foliage, floating golden pollen motes, warm storybook colors.",
+    "negative_prompt": "text, words, letters, speech bubbles, captions, typography, watermark, signature, logo, frame border",
+    "aspect_ratio": "4:3",
+    "style_tags": "establishing, peaceful, sunlit forest, comic art",
+    "source_script_id": 1,
+    "is_active": 1,
+    "created_at": "2026-12-10T21:10:46+00:00"
+  },
+  "image": {
+    "id": 1,
+    "scene_id": 1,
+    "prompt_id": 1,
+    "version": 1,
+    "file_path": "assets/images/scene_01_v1.jpg",
+    "provider": "nano-banana",
+    "model": "nano-banana",
+    "width": 1152,
+    "height": 864,
+    "is_active": 1,
+    "created_at": "2026-12-10T21:11:40+00:00"
+  },
+  "audio": {
+    "en": {
+      "id": 1,
+      "scene_id": 1,
+      "lang": "en",
+      "script_id": 1,
+      "version": 1,
+      "voice": "en-US-AnaNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "file_path": "assets/audio/scene_01_en_v1.mp3",
+      "duration_ms": 6477,
+      "provider": "edge-tts",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:10:57+00:00",
+      "word_timings": [
+        {
+          "index": 0,
+          "display": "Deep",
+          "spoken": "Deep",
+          "start_ms": 103,
+          "end_ms": 435
+        },
+        {
+          "index": 1,
+          "display": "in",
+          "spoken": "in",
+          "start_ms": 449,
+          "end_ms": 595
+        },
+        {
+          "index": 2,
+          "display": "a",
+          "spoken": "a",
+          "start_ms": 608,
+          "end_ms": 688
+        },
+        {
+          "index": 3,
+          "display": "sunny",
+          "spoken": "sunny",
+          "start_ms": 688,
+          "end_ms": 1140
+        },
+        {
+          "index": 4,
+          "display": "forest,",
+          "spoken": "forest",
+          "start_ms": 1154,
+          "end_ms": 1832
+        },
+        {
+          "index": 5,
+          "display": "a",
+          "spoken": "a",
+          "start_ms": 2164,
+          "end_ms": 2244
+        },
+        {
+          "index": 6,
+          "display": "mighty",
+          "spoken": "mighty",
+          "start_ms": 2231,
+          "end_ms": 2657
+        },
+        {
+          "index": 7,
+          "display": "lion",
+          "spoken": "lion",
+          "start_ms": 2670,
+          "end_ms": 3175
+        },
+        {
+          "index": 8,
+          "display": "slept",
+          "spoken": "slept",
+          "start_ms": 3188,
+          "end_ms": 3667
+        },
+        {
+          "index": 9,
+          "display": "soundly",
+          "spoken": "soundly",
+          "start_ms": 3680,
+          "end_ms": 4332
+        },
+        {
+          "index": 10,
+          "display": "under",
+          "spoken": "under",
+          "start_ms": 4345,
+          "end_ms": 4691
+        },
+        {
+          "index": 11,
+          "display": "a",
+          "spoken": "a",
+          "start_ms": 4704,
+          "end_ms": 4784
+        },
+        {
+          "index": 12,
+          "display": "shady",
+          "spoken": "shady",
+          "start_ms": 4784,
+          "end_ms": 5249
+        },
+        {
+          "index": 13,
+          "display": "green",
+          "spoken": "green",
+          "start_ms": 5263,
+          "end_ms": 5662
+        },
+        {
+          "index": 14,
+          "display": "tree.",
+          "spoken": "tree",
+          "start_ms": 5675,
+          "end_ms": 6127
+        }
+      ]
+    },
+    "es": {
+      "id": 2,
+      "scene_id": 1,
+      "lang": "es",
+      "script_id": 3,
+      "version": 1,
+      "voice": "es-MX-DaliaNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "file_path": "assets/audio/scene_01_es_v1.mp3",
+      "duration_ms": 5759,
+      "provider": "edge-tts",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:10:58+00:00",
+      "word_timings": [
+        {
+          "index": 0,
+          "display": "En",
+          "spoken": "En",
+          "start_ms": 103,
+          "end_ms": 263
+        },
+        {
+          "index": 1,
+          "display": "un",
+          "spoken": "un",
+          "start_ms": 276,
+          "end_ms": 396
+        },
+        {
+          "index": 2,
+          "display": "bosque",
+          "spoken": "bosque",
+          "start_ms": 409,
+          "end_ms": 688
+        },
+        {
+          "index": 3,
+          "display": "soleado,",
+          "spoken": "soleado",
+          "start_ms": 702,
+          "end_ms": 1207
+        },
+        {
+          "index": 4,
+          "display": "un",
+          "spoken": "un",
+          "start_ms": 1566,
+          "end_ms": 1686
+        },
+        {
+          "index": 5,
+          "display": "gran",
+          "spoken": "gran",
+          "start_ms": 1699,
+          "end_ms": 1925
+        },
+        {
+          "index": 6,
+          "display": "león",
+          "spoken": "león",
+          "start_ms": 1938,
+          "end_ms": 2244
+        },
+        {
+          "index": 7,
+          "display": "dormía",
+          "spoken": "dormía",
+          "start_ms": 2257,
+          "end_ms": 2643
+        },
+        {
+          "index": 8,
+          "display": "profundamente",
+          "spoken": "profundamente",
+          "start_ms": 2656,
+          "end_ms": 3520
+        },
+        {
+          "index": 9,
+          "display": "bajo",
+          "spoken": "bajo",
+          "start_ms": 3534,
+          "end_ms": 3813
+        },
+        {
+          "index": 10,
+          "display": "un",
+          "spoken": "un",
+          "start_ms": 3827,
+          "end_ms": 4040
+        },
+        {
+          "index": 11,
+          "display": "árbol",
+          "spoken": "árbol",
+          "start_ms": 4053,
+          "end_ms": 4372
+        },
+        {
+          "index": 12,
+          "display": "verde",
+          "spoken": "verde",
+          "start_ms": 4385,
+          "end_ms": 4784
+        },
+        {
+          "index": 13,
+          "display": "y",
+          "spoken": "y",
+          "start_ms": 4797,
+          "end_ms": 4877
+        },
+        {
+          "index": 14,
+          "display": "fresco.",
+          "spoken": "fresco",
+          "start_ms": 4890,
+          "end_ms": 5409
+        }
+      ]
+    },
+    "hi": {
+      "id": 3,
+      "scene_id": 1,
+      "lang": "hi",
+      "script_id": 2,
+      "version": 1,
+      "voice": "hi-IN-SwaraNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "file_path": "assets/audio/scene_01_hi_v1.mp3",
+      "duration_ms": 7764,
+      "provider": "edge-tts",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:10:59+00:00",
+      "word_timings": [
+        {
+          "index": 0,
+          "display": "घने",
+          "spoken": "घने",
+          "start_ms": 100,
+          "end_ms": 565
+        },
+        {
+          "index": 1,
+          "display": "सुनहरे",
+          "spoken": "सुनहरे",
+          "start_ms": 579,
+          "end_ms": 1098
+        },
+        {
+          "index": 2,
+          "display": "जंगल",
+          "spoken": "जंगल",
+          "start_ms": 1111,
+          "end_ms": 1510
+        },
+        {
+          "index": 3,
+          "display": "में",
+          "spoken": "में",
+          "start_ms": 1523,
+          "end_ms": 1789
+        },
+        {
+          "index": 4,
+          "display": "एक",
+          "spoken": "एक",
+          "start_ms": 1802,
+          "end_ms": 2081
+        },
+        {
+          "index": 5,
+          "display": "शक्तिशाली",
+          "spoken": "शक्तिशाली",
+          "start_ms": 2095,
+          "end_ms": 2933
+        },
+        {
+          "index": 6,
+          "display": "शेर",
+          "spoken": "शेर",
+          "start_ms": 2946,
+          "end_ms": 3332
+        },
+        {
+          "index": 7,
+          "display": "छायादार",
+          "spoken": "छायादार",
+          "start_ms": 3345,
+          "end_ms": 4010
+        },
+        {
+          "index": 8,
+          "display": "हरे",
+          "spoken": "हरे",
+          "start_ms": 4023,
+          "end_ms": 4435
+        },
+        {
+          "index": 9,
+          "display": "पेड़",
+          "spoken": "पेड़",
+          "start_ms": 4448,
+          "end_ms": 4807
+        },
+        {
+          "index": 10,
+          "display": "के",
+          "spoken": "के",
+          "start_ms": 4821,
+          "end_ms": 4981
+        },
+        {
+          "index": 11,
+          "display": "नीचे",
+          "spoken": "नीचे",
+          "start_ms": 4994,
+          "end_ms": 5459
+        },
+        {
+          "index": 12,
+          "display": "गहरी",
+          "spoken": "गहरी",
+          "start_ms": 5472,
+          "end_ms": 5884
+        },
+        {
+          "index": 13,
+          "display": "नींद",
+          "spoken": "नींद",
+          "start_ms": 5898,
+          "end_ms": 6244
+        },
+        {
+          "index": 14,
+          "display": "में",
+          "spoken": "में",
+          "start_ms": 6257,
+          "end_ms": 6456
+        },
+        {
+          "index": 15,
+          "display": "सो",
+          "spoken": "सो",
+          "start_ms": 6470,
+          "end_ms": 6696
+        },
+        {
+          "index": 16,
+          "display": "रहा",
+          "spoken": "रहा",
+          "start_ms": 6709,
+          "end_ms": 7002
+        },
+        {
+          "index": 17,
+          "display": "था।",
+          "spoken": "था",
+          "start_ms": 7015,
+          "end_ms": 7414
+        }
+      ]
+    }
+  },
+  "readiness": {
+    "prompt": "current",
+    "image": "current",
+    "audio": {
+      "en": "current",
+      "es": "current",
+      "hi": "current"
+    }
+  }
+}

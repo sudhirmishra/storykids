@@ -1,0 +1,135 @@
+[
+  {
+    "index": 0,
+    "display": "कुछ",
+    "spoken": "कुछ",
+    "start_ms": 100,
+    "end_ms": 486
+  },
+  {
+    "index": 1,
+    "display": "दिनों",
+    "spoken": "दिनों",
+    "start_ms": 499,
+    "end_ms": 858
+  },
+  {
+    "index": 2,
+    "display": "बाद",
+    "spoken": "बाद",
+    "start_ms": 871,
+    "end_ms": 1203
+  },
+  {
+    "index": 3,
+    "display": "शेर",
+    "spoken": "शेर",
+    "start_ms": 1217,
+    "end_ms": 1589
+  },
+  {
+    "index": 4,
+    "display": "एक",
+    "spoken": "एक",
+    "start_ms": 1603,
+    "end_ms": 1842
+  },
+  {
+    "index": 5,
+    "display": "मज़बूत",
+    "spoken": "मज़बूत",
+    "start_ms": 1855,
+    "end_ms": 2453
+  },
+  {
+    "index": 6,
+    "display": "रस्सी",
+    "spoken": "रस्सी",
+    "start_ms": 2467,
+    "end_ms": 2893
+  },
+  {
+    "index": 7,
+    "display": "के",
+    "spoken": "के",
+    "start_ms": 2906,
+    "end_ms": 3105
+  },
+  {
+    "index": 8,
+    "display": "जाल",
+    "spoken": "जाल",
+    "start_ms": 3119,
+    "end_ms": 3425
+  },
+  {
+    "index": 9,
+    "display": "में",
+    "spoken": "में",
+    "start_ms": 3438,
+    "end_ms": 3664
+  },
+  {
+    "index": 10,
+    "display": "फँस",
+    "spoken": "फँस",
+    "start_ms": 3677,
+    "end_ms": 4103
+  },
+  {
+    "index": 11,
+    "display": "गया",
+    "spoken": "गया",
+    "start_ms": 4116,
+    "end_ms": 4475
+  },
+  {
+    "index": 12,
+    "display": "और",
+    "spoken": "और",
+    "start_ms": 4488,
+    "end_ms": 4727
+  },
+  {
+    "index": 13,
+    "display": "मदद",
+    "spoken": "मदद",
+    "start_ms": 4741,
+    "end_ms": 5100
+  },
+  {
+    "index": 14,
+    "display": "के",
+    "spoken": "के",
+    "start_ms": 5113,
+    "end_ms": 5246
+  },
+  {
+    "index": 15,
+    "display": "लिए",
+    "spoken": "लिए",
+    "start_ms": 5260,
+    "end_ms": 5566
+  },
+  {
+    "index": 16,
+    "display": "ज़ोर",
+    "spoken": "ज़ोर",
+    "start_ms": 5579,
+    "end_ms": 5925
+  },
+  {
+    "index": 17,
+    "display": "से",
+    "spoken": "से",
+    "start_ms": 5938,
+    "end_ms": 6124
+  },
+  {
+    "index": 18,
+    "display": "दहाड़ा!",
+    "spoken": "दहाड़ा",
+    "start_ms": 6137,
+    "end_ms": 6802
+  }
+]

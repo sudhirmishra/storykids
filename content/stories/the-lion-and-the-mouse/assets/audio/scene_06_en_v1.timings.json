@@ -1,0 +1,128 @@
+[
+  {
+    "index": 0,
+    "display": "A",
+    "spoken": "A",
+    "start_ms": 103,
+    "end_ms": 223
+  },
+  {
+    "index": 1,
+    "display": "few",
+    "spoken": "few",
+    "start_ms": 236,
+    "end_ms": 529
+  },
+  {
+    "index": 2,
+    "display": "days",
+    "spoken": "days",
+    "start_ms": 542,
+    "end_ms": 914
+  },
+  {
+    "index": 3,
+    "display": "later,",
+    "spoken": "later",
+    "start_ms": 928,
+    "end_ms": 1380
+  },
+  {
+    "index": 4,
+    "display": "the",
+    "spoken": "the",
+    "start_ms": 1672,
+    "end_ms": 1818
+  },
+  {
+    "index": 5,
+    "display": "lion",
+    "spoken": "lion",
+    "start_ms": 1832,
+    "end_ms": 2284
+  },
+  {
+    "index": 6,
+    "display": "got",
+    "spoken": "got",
+    "start_ms": 2297,
+    "end_ms": 2603
+  },
+  {
+    "index": 7,
+    "display": "tangled",
+    "spoken": "tangled",
+    "start_ms": 2616,
+    "end_ms": 3201
+  },
+  {
+    "index": 8,
+    "display": "in",
+    "spoken": "in",
+    "start_ms": 3215,
+    "end_ms": 3348
+  },
+  {
+    "index": 9,
+    "display": "a",
+    "spoken": "a",
+    "start_ms": 3361,
+    "end_ms": 3441
+  },
+  {
+    "index": 10,
+    "display": "strong",
+    "spoken": "strong",
+    "start_ms": 3441,
+    "end_ms": 3986
+  },
+  {
+    "index": 11,
+    "display": "rope",
+    "spoken": "rope",
+    "start_ms": 3999,
+    "end_ms": 4318
+  },
+  {
+    "index": 12,
+    "display": "net",
+    "spoken": "net",
+    "start_ms": 4332,
+    "end_ms": 4691
+  },
+  {
+    "index": 13,
+    "display": "and",
+    "spoken": "and",
+    "start_ms": 4704,
+    "end_ms": 4917
+  },
+  {
+    "index": 14,
+    "display": "roared",
+    "spoken": "roared",
+    "start_ms": 4930,
+    "end_ms": 5302
+  },
+  {
+    "index": 15,
+    "display": "loudly",
+    "spoken": "loudly",
+    "start_ms": 5316,
+    "end_ms": 5861
+  },
+  {
+    "index": 16,
+    "display": "for",
+    "spoken": "for",
+    "start_ms": 5874,
+    "end_ms": 6087
+  },
+  {
+    "index": 17,
+    "display": "help!",
+    "spoken": "help",
+    "start_ms": 6101,
+    "end_ms": 6527
+  }
+]

@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+cms/storykids.db-journal
+cms/storykids.db-wal
+cms/storykids.db-shm
+dist/

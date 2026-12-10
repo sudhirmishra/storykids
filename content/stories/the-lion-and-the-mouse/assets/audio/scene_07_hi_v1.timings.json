@@ -1,0 +1,128 @@
+[
+  {
+    "index": 0,
+    "display": "अपने",
+    "spoken": "अपने",
+    "start_ms": 100,
+    "end_ms": 565
+  },
+  {
+    "index": 1,
+    "display": "दोस्त",
+    "spoken": "दोस्त",
+    "start_ms": 579,
+    "end_ms": 991
+  },
+  {
+    "index": 2,
+    "display": "की",
+    "spoken": "की",
+    "start_ms": 1004,
+    "end_ms": 1257
+  },
+  {
+    "index": 3,
+    "display": "आवाज़",
+    "spoken": "आवाज़",
+    "start_ms": 1270,
+    "end_ms": 1722
+  },
+  {
+    "index": 4,
+    "display": "सुनकर",
+    "spoken": "सुनकर",
+    "start_ms": 1736,
+    "end_ms": 2175
+  },
+  {
+    "index": 5,
+    "display": "बहादुर",
+    "spoken": "बहादुर",
+    "start_ms": 2188,
+    "end_ms": 2720
+  },
+  {
+    "index": 6,
+    "display": "चूहा",
+    "spoken": "चूहा",
+    "start_ms": 2733,
+    "end_ms": 3119
+  },
+  {
+    "index": 7,
+    "display": "दौड़ा",
+    "spoken": "दौड़ा",
+    "start_ms": 3132,
+    "end_ms": 3597
+  },
+  {
+    "index": 8,
+    "display": "आया",
+    "spoken": "आया",
+    "start_ms": 3611,
+    "end_ms": 4023
+  },
+  {
+    "index": 9,
+    "display": "और",
+    "spoken": "और",
+    "start_ms": 4036,
+    "end_ms": 4289
+  },
+  {
+    "index": 10,
+    "display": "अपने",
+    "spoken": "अपने",
+    "start_ms": 4302,
+    "end_ms": 4674
+  },
+  {
+    "index": 11,
+    "display": "तेज़",
+    "spoken": "तेज़",
+    "start_ms": 4688,
+    "end_ms": 5047
+  },
+  {
+    "index": 12,
+    "display": "दाँतों",
+    "spoken": "दाँतों",
+    "start_ms": 5060,
+    "end_ms": 5512
+  },
+  {
+    "index": 13,
+    "display": "से",
+    "spoken": "से",
+    "start_ms": 5526,
+    "end_ms": 5699
+  },
+  {
+    "index": 14,
+    "display": "मोटी",
+    "spoken": "मोटी",
+    "start_ms": 5712,
+    "end_ms": 6138
+  },
+  {
+    "index": 15,
+    "display": "रस्सियाँ",
+    "spoken": "रस्सियाँ",
+    "start_ms": 6151,
+    "end_ms": 6670
+  },
+  {
+    "index": 16,
+    "display": "काट",
+    "spoken": "काट",
+    "start_ms": 6682,
+    "end_ms": 7001
+  },
+  {
+    "index": 17,
+    "display": "दीं!",
+    "spoken": "दीं",
+    "start_ms": 7015,
+    "end_ms": 7414
+  }
+]

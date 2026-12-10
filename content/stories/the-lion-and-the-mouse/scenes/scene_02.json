@@ -1,0 +1,477 @@
+{
+  "id": 2,
+  "story_id": 1,
+  "scene_number": 2,
+  "title": "The Ticklish Adventure",
+  "narrative_beat": "Playful Milo scampers across Leo's fuzzy paw and climbs right onto Leo's big nose, tickling his whiskers.",
+  "setting": "Close view beside the sleeping lion under the oak tree",
+  "mood": "playful",
+  "camera_shot": "medium close-up",
+  "created_at": "2026-12-10T21:10:46+00:00",
+  "updated_at": "2026-12-10T21:10:46+00:00",
+  "characters": [
+    "Leo the Lion",
+    "Milo the Mouse"
+  ],
+  "scripts": {
+    "en": {
+      "id": 4,
+      "scene_id": 2,
+      "lang": "en",
+      "version": 1,
+      "script_type": "voiceover",
+      "narration_text": "A playful little mouse scampered across his paw and tickled the lion's big fuzzy nose!",
+      "audio_script": "A playful little mouse scampered across his paw and tickled the lion's big fuzzy nose!",
+      "delivery_notes": "Bouncy, whimsical energy",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:10:46+00:00"
+    },
+    "es": {
+      "id": 6,
+      "scene_id": 2,
+      "lang": "es",
+      "version": 1,
+      "script_type": "voiceover",
+      "narration_text": "¡Un ratoncito juguetón corrió por su pata y le hizo cosquillas en la gran nariz peluda!",
+      "audio_script": "¡Un ratoncito juguetón corrió por su pata y le hizo cosquillas en la gran nariz peluda!",
+      "delivery_notes": "Playful, joyful tone",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:10:46+00:00"
+    },
+    "hi": {
+      "id": 5,
+      "scene_id": 2,
+      "lang": "hi",
+      "version": 1,
+      "script_type": "voiceover",
+      "narration_text": "एक नटखट नन्हा चूहा उसके पंजे पर दौड़ा और शेर की बड़ी नाक पर गुदगुदी करने लगा!",
+      "audio_script": "एक नटखट नन्हा चूहा उसके पंजे पर दौड़ा और शेर की बड़ी नाक पर गुदगुदी करने लगा!",
+      "delivery_notes": "Playful, light-hearted tone",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:10:46+00:00"
+    }
+  },
+  "image_prompt": {
+    "id": 2,
+    "scene_id": 2,
+    "version": 1,
+    "prompt_text": "Playful medium close-up comic-art scene of tiny Milo the Mouse in his crimson neckerchief joyfully tiptoeing right on top of sleeping Leo the Lion's broad cream-colored snout, with Milo's curving tail lightly brushing Leo's whiskers. Leo is still half-asleep, one eyebrow twitching and nose scrunching comically from the tickle while his eyes begin to peek open. Warm golden sunlight, emerald leaves and ferns framing the background, charming expressive humor.",
+    "negative_prompt": "text, words, letters, speech bubbles, captions, typography, watermark, signature, logo, frame border",
+    "aspect_ratio": "4:3",
+    "style_tags": "playful, close-up, comic timing",
+    "source_script_id": 4,
+    "is_active": 1,
+    "created_at": "2026-12-10T21:10:46+00:00"
+  },
+  "image": {
+    "id": 7,
+    "scene_id": 2,
+    "prompt_id": 2,
+    "version": 1,
+    "file_path": "assets/images/scene_02_v1.jpg",
+    "provider": "nano-banana",
+    "model": "nano-banana-3",
+    "width": 1152,
+    "height": 864,
+    "is_active": 1,
+    "created_at": "2026-12-10T21:14:16+00:00"
+  },
+  "audio": {
+    "en": {
+      "id": 4,
+      "scene_id": 2,
+      "lang": "en",
+      "script_id": 4,
+      "version": 1,
+      "voice": "en-US-AnaNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "file_path": "assets/audio/scene_02_en_v1.mp3",
+      "duration_ms": 6224,
+      "provider": "edge-tts",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:11:01+00:00",
+      "word_timings": [
+        {
+          "index": 0,
+          "display": "A",
+          "spoken": "A",
+          "start_ms": 103,
+          "end_ms": 209
+        },
+        {
+          "index": 1,
+          "display": "playful",
+          "spoken": "playful",
+          "start_ms": 223,
+          "end_ms": 795
+        },
+        {
+          "index": 2,
+          "display": "little",
+          "spoken": "little",
+          "start_ms": 808,
+          "end_ms": 1087
+        },
+        {
+          "index": 3,
+          "display": "mouse",
+          "spoken": "mouse",
+          "start_ms": 1101,
+          "end_ms": 1433
+        },
+        {
+          "index": 4,
+          "display": "scampered",
+          "spoken": "scampered",
+          "start_ms": 1446,
+          "end_ms": 2044
+        },
+        {
+          "index": 5,
+          "display": "across",
+          "spoken": "across",
+          "start_ms": 2058,
+          "end_ms": 2523
+        },
+        {
+          "index": 6,
+          "display": "his",
+          "spoken": "his",
+          "start_ms": 2537,
+          "end_ms": 2736
+        },
+        {
+          "index": 7,
+          "display": "paw",
+          "spoken": "paw",
+          "start_ms": 2749,
+          "end_ms": 3121
+        },
+        {
+          "index": 8,
+          "display": "and",
+          "spoken": "and",
+          "start_ms": 3135,
+          "end_ms": 3374
+        },
+        {
+          "index": 9,
+          "display": "tickled",
+          "spoken": "tickled",
+          "start_ms": 3388,
+          "end_ms": 3840
+        },
+        {
+          "index": 10,
+          "display": "the",
+          "spoken": "the",
+          "start_ms": 3853,
+          "end_ms": 3973
+        },
+        {
+          "index": 11,
+          "display": "lion's",
+          "spoken": "lion's",
+          "start_ms": 3986,
+          "end_ms": 4518
+        },
+        {
+          "index": 12,
+          "display": "big",
+          "spoken": "big",
+          "start_ms": 4531,
+          "end_ms": 4850
+        },
+        {
+          "index": 13,
+          "display": "fuzzy",
+          "spoken": "fuzzy",
+          "start_ms": 4864,
+          "end_ms": 5303
+        },
+        {
+          "index": 14,
+          "display": "nose!",
+          "spoken": "nose",
+          "start_ms": 5316,
+          "end_ms": 5874
+        }
+      ]
+    },
+    "es": {
+      "id": 5,
+      "scene_id": 2,
+      "lang": "es",
+      "script_id": 6,
+      "version": 1,
+      "voice": "es-MX-DaliaNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "file_path": "assets/audio/scene_02_es_v1.mp3",
+      "duration_ms": 5307,
+      "provider": "edge-tts",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:11:02+00:00",
+      "word_timings": [
+        {
+          "index": 0,
+          "display": "¡Un",
+          "spoken": "Un",
+          "start_ms": 103,
+          "end_ms": 236
+        },
+        {
+          "index": 1,
+          "display": "ratoncito",
+          "spoken": "ratoncito",
+          "start_ms": 249,
+          "end_ms": 834
+        },
+        {
+          "index": 2,
+          "display": "juguetón",
+          "spoken": "juguetón",
+          "start_ms": 848,
+          "end_ms": 1287
+        },
+        {
+          "index": 3,
+          "display": "corrió",
+          "spoken": "corrió",
+          "start_ms": 1300,
+          "end_ms": 1632
+        },
+        {
+          "index": 4,
+          "display": "por",
+          "spoken": "por",
+          "start_ms": 1646,
+          "end_ms": 1819
+        },
+        {
+          "index": 5,
+          "display": "su",
+          "spoken": "su",
+          "start_ms": 1832,
+          "end_ms": 1938
+        },
+        {
+          "index": 6,
+          "display": "pata",
+          "spoken": "pata",
+          "start_ms": 1952,
+          "end_ms": 2338
+        },
+        {
+          "index": 7,
+          "display": "y",
+          "spoken": "y",
+          "start_ms": 2351,
+          "end_ms": 2431
+        },
+        {
+          "index": 8,
+          "display": "le",
+          "spoken": "le",
+          "start_ms": 2430,
+          "end_ms": 2563
+        },
+        {
+          "index": 9,
+          "display": "hizo",
+          "spoken": "hizo",
+          "start_ms": 2577,
+          "end_ms": 2816
+        },
+        {
+          "index": 10,
+          "display": "cosquillas",
+          "spoken": "cosquillas",
+          "start_ms": 2829,
+          "end_ms": 3494
+        },
+        {
+          "index": 11,
+          "display": "en",
+          "spoken": "en",
+          "start_ms": 3507,
+          "end_ms": 3600
+        },
+        {
+          "index": 12,
+          "display": "la",
+          "spoken": "la",
+          "start_ms": 3614,
+          "end_ms": 3707
+        },
+        {
+          "index": 13,
+          "display": "gran",
+          "spoken": "gran",
+          "start_ms": 3720,
+          "end_ms": 4026
+        },
+        {
+          "index": 14,
+          "display": "nariz",
+          "spoken": "nariz",
+          "start_ms": 4039,
+          "end_ms": 4425
+        },
+        {
+          "index": 15,
+          "display": "peluda!",
+          "spoken": "peluda",
+          "start_ms": 4438,
+          "end_ms": 4957
+        }
+      ]
+    },
+    "hi": {
+      "id": 6,
+      "scene_id": 2,
+      "lang": "hi",
+      "script_id": 5,
+      "version": 1,
+      "voice": "hi-IN-SwaraNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "file_path": "assets/audio/scene_02_hi_v1.mp3",
+      "duration_ms": 6779,
+      "provider": "edge-tts",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:11:03+00:00",
+      "word_timings": [
+        {
+          "index": 0,
+          "display": "एक",
+          "spoken": "एक",
+          "start_ms": 100,
+          "end_ms": 432
+        },
+        {
+          "index": 1,
+          "display": "नटखट",
+          "spoken": "नटखट",
+          "start_ms": 446,
+          "end_ms": 978
+        },
+        {
+          "index": 2,
+          "display": "नन्हा",
+          "spoken": "नन्हा",
+          "start_ms": 991,
+          "end_ms": 1430
+        },
+        {
+          "index": 3,
+          "display": "चूहा",
+          "spoken": "चूहा",
+          "start_ms": 1443,
+          "end_ms": 1815
+        },
+        {
+          "index": 4,
+          "display": "उसके",
+          "spoken": "उसके",
+          "start_ms": 1829,
+          "end_ms": 2215
+        },
+        {
+          "index": 5,
+          "display": "पंजे",
+          "spoken": "पंजे",
+          "start_ms": 2228,
+          "end_ms": 2640
+        },
+        {
+          "index": 6,
+          "display": "पर",
+          "spoken": "पर",
+          "start_ms": 2653,
+          "end_ms": 2879
+        },
+        {
+          "index": 7,
+          "display": "दौड़ा",
+          "spoken": "दौड़ा",
+          "start_ms": 2893,
+          "end_ms": 3398
+        },
+        {
+          "index": 8,
+          "display": "और",
+          "spoken": "और",
+          "start_ms": 3411,
+          "end_ms": 3637
+        },
+        {
+          "index": 9,
+          "display": "शेर",
+          "spoken": "शेर",
+          "start_ms": 3651,
+          "end_ms": 4037
+        },
+        {
+          "index": 10,
+          "display": "की",
+          "spoken": "की",
+          "start_ms": 4049,
+          "end_ms": 4222
+        },
+        {
+          "index": 11,
+          "display": "बड़ी",
+          "spoken": "बड़ी",
+          "start_ms": 4236,
+          "end_ms": 4515
+        },
+        {
+          "index": 12,
+          "display": "नाक",
+          "spoken": "नाक",
+          "start_ms": 4528,
+          "end_ms": 4874
+        },
+        {
+          "index": 13,
+          "display": "पर",
+          "spoken": "पर",
+          "start_ms": 4887,
+          "end_ms": 5086
+        },
+        {
+          "index": 14,
+          "display": "गुदगुदी",
+          "spoken": "गुदगुदी",
+          "start_ms": 5100,
+          "end_ms": 5605
+        },
+        {
+          "index": 15,
+          "display": "करने",
+          "spoken": "करने",
+          "start_ms": 5619,
+          "end_ms": 5951
+        },
+        {
+          "index": 16,
+          "display": "लगा!",
+          "spoken": "लगा",
+          "start_ms": 5964,
+          "end_ms": 6429
+        }
+      ]
+    }
+  },
+  "readiness": {
+    "prompt": "current",
+    "image": "current",
+    "audio": {
+      "en": "current",
+      "es": "current",
+      "hi": "current"
+    }
+  }
+}

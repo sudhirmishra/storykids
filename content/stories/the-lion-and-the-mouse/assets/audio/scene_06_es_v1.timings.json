@@ -1,0 +1,114 @@
+[
+  {
+    "index": 0,
+    "display": "Días",
+    "spoken": "Días",
+    "start_ms": 103,
+    "end_ms": 449
+  },
+  {
+    "index": 1,
+    "display": "después,",
+    "spoken": "después",
+    "start_ms": 462,
+    "end_ms": 954
+  },
+  {
+    "index": 2,
+    "display": "el",
+    "spoken": "el",
+    "start_ms": 1300,
+    "end_ms": 1420
+  },
+  {
+    "index": 3,
+    "display": "león",
+    "spoken": "león",
+    "start_ms": 1433,
+    "end_ms": 1646
+  },
+  {
+    "index": 4,
+    "display": "quedó",
+    "spoken": "quedó",
+    "start_ms": 1659,
+    "end_ms": 1898
+  },
+  {
+    "index": 5,
+    "display": "atrapado",
+    "spoken": "atrapado",
+    "start_ms": 1912,
+    "end_ms": 2417
+  },
+  {
+    "index": 6,
+    "display": "en",
+    "spoken": "en",
+    "start_ms": 2430,
+    "end_ms": 2523
+  },
+  {
+    "index": 7,
+    "display": "una",
+    "spoken": "una",
+    "start_ms": 2537,
+    "end_ms": 2723
+  },
+  {
+    "index": 8,
+    "display": "fuerte",
+    "spoken": "fuerte",
+    "start_ms": 2736,
+    "end_ms": 3122
+  },
+  {
+    "index": 9,
+    "display": "red",
+    "spoken": "red",
+    "start_ms": 3135,
+    "end_ms": 3348
+  },
+  {
+    "index": 10,
+    "display": "de",
+    "spoken": "de",
+    "start_ms": 3361,
+    "end_ms": 3467
+  },
+  {
+    "index": 11,
+    "display": "cuerdas",
+    "spoken": "cuerdas",
+    "start_ms": 3481,
+    "end_ms": 4039
+  },
+  {
+    "index": 12,
+    "display": "y",
+    "spoken": "y",
+    "start_ms": 4053,
+    "end_ms": 4133
+  },
+  {
+    "index": 13,
+    "display": "rugió",
+    "spoken": "rugió",
+    "start_ms": 4146,
+    "end_ms": 4518
+  },
+  {
+    "index": 14,
+    "display": "pidiendo",
+    "spoken": "pidiendo",
+    "start_ms": 4531,
+    "end_ms": 5010
+  },
+  {
+    "index": 15,
+    "display": "ayuda.",
+    "spoken": "ayuda",
+    "start_ms": 5023,
+    "end_ms": 5435
+  }
+]

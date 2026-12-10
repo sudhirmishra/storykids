@@ -1,0 +1,121 @@
+[
+  {
+    "index": 0,
+    "display": "¡La",
+    "spoken": "La",
+    "start_ms": 103,
+    "end_ms": 276
+  },
+  {
+    "index": 1,
+    "display": "red",
+    "spoken": "red",
+    "start_ms": 289,
+    "end_ms": 515
+  },
+  {
+    "index": 2,
+    "display": "se",
+    "spoken": "se",
+    "start_ms": 529,
+    "end_ms": 649
+  },
+  {
+    "index": 3,
+    "display": "abrió",
+    "spoken": "abrió",
+    "start_ms": 662,
+    "end_ms": 941
+  },
+  {
+    "index": 4,
+    "display": "y",
+    "spoken": "y",
+    "start_ms": 954,
+    "end_ms": 1060
+  },
+  {
+    "index": 5,
+    "display": "el",
+    "spoken": "el",
+    "start_ms": 1074,
+    "end_ms": 1167
+  },
+  {
+    "index": 6,
+    "display": "poderoso",
+    "spoken": "poderoso",
+    "start_ms": 1180,
+    "end_ms": 1699
+  },
+  {
+    "index": 7,
+    "display": "león",
+    "spoken": "león",
+    "start_ms": 1712,
+    "end_ms": 2058
+  },
+  {
+    "index": 8,
+    "display": "y",
+    "spoken": "y",
+    "start_ms": 2071,
+    "end_ms": 2151
+  },
+  {
+    "index": 9,
+    "display": "el",
+    "spoken": "el",
+    "start_ms": 2124,
+    "end_ms": 2230
+  },
+  {
+    "index": 10,
+    "display": "pequeño",
+    "spoken": "pequeño",
+    "start_ms": 2244,
+    "end_ms": 2670
+  },
+  {
+    "index": 11,
+    "display": "ratón",
+    "spoken": "ratón",
+    "start_ms": 2683,
+    "end_ms": 3069
+  },
+  {
+    "index": 12,
+    "display": "fueron",
+    "spoken": "fueron",
+    "start_ms": 3082,
+    "end_ms": 3375
+  },
+  {
+    "index": 13,
+    "display": "mejores",
+    "spoken": "mejores",
+    "start_ms": 3388,
+    "end_ms": 3867
+  },
+  {
+    "index": 14,
+    "display": "amigos",
+    "spoken": "amigos",
+    "start_ms": 3880,
+    "end_ms": 4332
+  },
+  {
+    "index": 15,
+    "display": "para",
+    "spoken": "para",
+    "start_ms": 4345,
+    "end_ms": 4544
+  },
+  {
+    "index": 16,
+    "display": "siempre!",
+    "spoken": "siempre",
+    "start_ms": 4558,
+    "end_ms": 5037
+  }
+]

@@ -1,0 +1,114 @@
+[
+  {
+    "index": 0,
+    "display": "नन्हे",
+    "spoken": "नन्हे",
+    "start_ms": 100,
+    "end_ms": 672
+  },
+  {
+    "index": 1,
+    "display": "चूहे",
+    "spoken": "चूहे",
+    "start_ms": 685,
+    "end_ms": 1031
+  },
+  {
+    "index": 2,
+    "display": "ने",
+    "spoken": "ने",
+    "start_ms": 1044,
+    "end_ms": 1217
+  },
+  {
+    "index": 3,
+    "display": "विनती",
+    "spoken": "विनती",
+    "start_ms": 1230,
+    "end_ms": 1682
+  },
+  {
+    "index": 4,
+    "display": "की,",
+    "spoken": "की",
+    "start_ms": 1696,
+    "end_ms": 2068
+  },
+  {
+    "index": 5,
+    "display": "\"कृपया",
+    "spoken": "कृपया",
+    "start_ms": 2307,
+    "end_ms": 2772
+  },
+  {
+    "index": 6,
+    "display": "मुझे",
+    "spoken": "मुझे",
+    "start_ms": 2786,
+    "end_ms": 3132
+  },
+  {
+    "index": 7,
+    "display": "जाने",
+    "spoken": "जाने",
+    "start_ms": 3145,
+    "end_ms": 3504
+  },
+  {
+    "index": 8,
+    "display": "दो!",
+    "spoken": "दो",
+    "start_ms": 3518,
+    "end_ms": 3877
+  },
+  {
+    "index": 9,
+    "display": "एक",
+    "spoken": "एक",
+    "start_ms": 4797,
+    "end_ms": 5183
+  },
+  {
+    "index": 10,
+    "display": "दिन",
+    "spoken": "दिन",
+    "start_ms": 5196,
+    "end_ms": 5449
+  },
+  {
+    "index": 11,
+    "display": "मैं",
+    "spoken": "मैं",
+    "start_ms": 5462,
+    "end_ms": 5661
+  },
+  {
+    "index": 12,
+    "display": "भी",
+    "spoken": "भी",
+    "start_ms": 5675,
+    "end_ms": 5888
+  },
+  {
+    "index": 13,
+    "display": "तुम्हारी",
+    "spoken": "तुम्हारी",
+    "start_ms": 5901,
+    "end_ms": 6393
+  },
+  {
+    "index": 14,
+    "display": "मदद",
+    "spoken": "मदद",
+    "start_ms": 6406,
+    "end_ms": 6765
+  },
+  {
+    "index": 15,
+    "display": "करूँगा।\"",
+    "spoken": "करूँगा",
+    "start_ms": 6779,
+    "end_ms": 7457
+  }
+]

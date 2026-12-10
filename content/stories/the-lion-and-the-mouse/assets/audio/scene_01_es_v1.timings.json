@@ -1,0 +1,107 @@
+[
+  {
+    "index": 0,
+    "display": "En",
+    "spoken": "En",
+    "start_ms": 103,
+    "end_ms": 263
+  },
+  {
+    "index": 1,
+    "display": "un",
+    "spoken": "un",
+    "start_ms": 276,
+    "end_ms": 396
+  },
+  {
+    "index": 2,
+    "display": "bosque",
+    "spoken": "bosque",
+    "start_ms": 409,
+    "end_ms": 688
+  },
+  {
+    "index": 3,
+    "display": "soleado,",
+    "spoken": "soleado",
+    "start_ms": 702,
+    "end_ms": 1207
+  },
+  {
+    "index": 4,
+    "display": "un",
+    "spoken": "un",
+    "start_ms": 1566,
+    "end_ms": 1686
+  },
+  {
+    "index": 5,
+    "display": "gran",
+    "spoken": "gran",
+    "start_ms": 1699,
+    "end_ms": 1925
+  },
+  {
+    "index": 6,
+    "display": "león",
+    "spoken": "león",
+    "start_ms": 1938,
+    "end_ms": 2244
+  },
+  {
+    "index": 7,
+    "display": "dormía",
+    "spoken": "dormía",
+    "start_ms": 2257,
+    "end_ms": 2643
+  },
+  {
+    "index": 8,
+    "display": "profundamente",
+    "spoken": "profundamente",
+    "start_ms": 2656,
+    "end_ms": 3520
+  },
+  {
+    "index": 9,
+    "display": "bajo",
+    "spoken": "bajo",
+    "start_ms": 3534,
+    "end_ms": 3813
+  },
+  {
+    "index": 10,
+    "display": "un",
+    "spoken": "un",
+    "start_ms": 3827,
+    "end_ms": 4040
+  },
+  {
+    "index": 11,
+    "display": "árbol",
+    "spoken": "árbol",
+    "start_ms": 4053,
+    "end_ms": 4372
+  },
+  {
+    "index": 12,
+    "display": "verde",
+    "spoken": "verde",
+    "start_ms": 4385,
+    "end_ms": 4784
+  },
+  {
+    "index": 13,
+    "display": "y",
+    "spoken": "y",
+    "start_ms": 4797,
+    "end_ms": 4877
+  },
+  {
+    "index": 14,
+    "display": "fresco.",
+    "spoken": "fresco",
+    "start_ms": 4890,
+    "end_ms": 5409
+  }
+]

@@ -1,0 +1,114 @@
+[
+  {
+    "index": 0,
+    "display": "शेर",
+    "spoken": "शेर",
+    "start_ms": 100,
+    "end_ms": 605
+  },
+  {
+    "index": 1,
+    "display": "मुस्कुराकर",
+    "spoken": "मुस्कुराकर",
+    "start_ms": 619,
+    "end_ms": 1324
+  },
+  {
+    "index": 2,
+    "display": "हँस",
+    "spoken": "हँस",
+    "start_ms": 1337,
+    "end_ms": 1630
+  },
+  {
+    "index": 3,
+    "display": "पड़ा,",
+    "spoken": "पड़ा",
+    "start_ms": 1643,
+    "end_ms": 2082
+  },
+  {
+    "index": 4,
+    "display": "उसने",
+    "spoken": "उसने",
+    "start_ms": 2321,
+    "end_ms": 2786
+  },
+  {
+    "index": 5,
+    "display": "अपना",
+    "spoken": "अपना",
+    "start_ms": 2799,
+    "end_ms": 3185
+  },
+  {
+    "index": 6,
+    "display": "बड़ा",
+    "spoken": "बड़ा",
+    "start_ms": 3198,
+    "end_ms": 3517
+  },
+  {
+    "index": 7,
+    "display": "पंजा",
+    "spoken": "पंजा",
+    "start_ms": 3531,
+    "end_ms": 3943
+  },
+  {
+    "index": 8,
+    "display": "उठाया",
+    "spoken": "उठाया",
+    "start_ms": 3956,
+    "end_ms": 4581
+  },
+  {
+    "index": 9,
+    "display": "और",
+    "spoken": "और",
+    "start_ms": 4595,
+    "end_ms": 4834
+  },
+  {
+    "index": 10,
+    "display": "नन्हे",
+    "spoken": "नन्हे",
+    "start_ms": 4847,
+    "end_ms": 5312
+  },
+  {
+    "index": 11,
+    "display": "चूहे",
+    "spoken": "चूहे",
+    "start_ms": 5326,
+    "end_ms": 5658
+  },
+  {
+    "index": 12,
+    "display": "को",
+    "spoken": "को",
+    "start_ms": 5672,
+    "end_ms": 5898
+  },
+  {
+    "index": 13,
+    "display": "खुशी-खुशी",
+    "spoken": "खुशी-खुशी",
+    "start_ms": 5911,
+    "end_ms": 6696
+  },
+  {
+    "index": 14,
+    "display": "जाने",
+    "spoken": "जाने",
+    "start_ms": 6709,
+    "end_ms": 7015
+  },
+  {
+    "index": 15,
+    "display": "दिया।",
+    "spoken": "दिया",
+    "start_ms": 7028,
+    "end_ms": 7467
+  }
+]

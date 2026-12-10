@@ -1,0 +1,470 @@
+{
+  "id": 5,
+  "story_id": 1,
+  "scene_number": 5,
+  "title": "The Gentle Giant Laughs",
+  "narrative_beat": "Leo chuckles warmly at the idea of a tiny mouse helping him, lifts his paw, and lets joyful Milo scamper free.",
+  "setting": "Bright sunlit forest path with wildflowers",
+  "mood": "joyful",
+  "camera_shot": "medium warm two-shot",
+  "created_at": "2026-12-10T21:10:46+00:00",
+  "updated_at": "2026-12-10T21:10:46+00:00",
+  "characters": [
+    "Leo the Lion",
+    "Milo the Mouse"
+  ],
+  "scripts": {
+    "en": {
+      "id": 13,
+      "scene_id": 5,
+      "lang": "en",
+      "version": 1,
+      "script_type": "voiceover",
+      "narration_text": "The lion laughed warmly, lifted his big paw, and kindly let the happy little mouse go.",
+      "audio_script": "The lion laughed warmly, lifted his big paw, and kindly let the happy little mouse go.",
+      "delivery_notes": "Cheerful, warmhearted",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:10:46+00:00"
+    },
+    "es": {
+      "id": 15,
+      "scene_id": 5,
+      "lang": "es",
+      "version": 1,
+      "script_type": "voiceover",
+      "narration_text": "El león rió con ternura, levantó su gran pata y dejó libre al feliz ratoncito.",
+      "audio_script": "El león rió con ternura, levantó su gran pata y dejó libre al feliz ratoncito.",
+      "delivery_notes": "Warm, cheerful storytelling",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:10:46+00:00"
+    },
+    "hi": {
+      "id": 14,
+      "scene_id": 5,
+      "lang": "hi",
+      "version": 1,
+      "script_type": "voiceover",
+      "narration_text": "शेर मुस्कुराकर हँस पड़ा, उसने अपना बड़ा पंजा उठाया और नन्हे चूहे को खुशी-खुशी जाने दिया।",
+      "audio_script": "शेर मुस्कुराकर हँस पड़ा, उसने अपना बड़ा पंजा उठाया और नन्हे चूहे को खुशी-खुशी जाने दिया।",
+      "delivery_notes": "Warm, joyful storytelling",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:10:46+00:00"
+    }
+  },
+  "image_prompt": {
+    "id": 5,
+    "scene_id": 5,
+    "version": 1,
+    "prompt_text": "Joyful sunlit comic-art illustration of Leo the Lion sitting back with a hearty warm belly laugh, eyes crinkled happily and one giant paw raised kindly in a wave. On the mossy forest path, tiny Milo the Mouse in his red neckerchief leaps happily mid-hop, looking back over his shoulder with a grateful bright smile as yellow butterflies flutter nearby. Bright cheerful spring greens and golden sunlight.",
+    "negative_prompt": "text, words, letters, speech bubbles, captions, typography, watermark, signature, logo, frame border",
+    "aspect_ratio": "4:3",
+    "style_tags": "joyful, warm comedy, sunlit",
+    "source_script_id": 13,
+    "is_active": 1,
+    "created_at": "2026-12-10T21:10:46+00:00"
+  },
+  "image": {
+    "id": 8,
+    "scene_id": 5,
+    "prompt_id": 5,
+    "version": 2,
+    "file_path": "assets/images/scene_05_v2.jpg",
+    "provider": "nano-banana",
+    "model": "nano-banana-3",
+    "width": 1152,
+    "height": 864,
+    "is_active": 1,
+    "created_at": "2026-12-10T21:14:46+00:00"
+  },
+  "audio": {
+    "en": {
+      "id": 13,
+      "scene_id": 5,
+      "lang": "en",
+      "script_id": 13,
+      "version": 1,
+      "voice": "en-US-AnaNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "file_path": "assets/audio/scene_05_en_v1.mp3",
+      "duration_ms": 6810,
+      "provider": "edge-tts",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:11:14+00:00",
+      "word_timings": [
+        {
+          "index": 0,
+          "display": "The",
+          "spoken": "The",
+          "start_ms": 103,
+          "end_ms": 289
+        },
+        {
+          "index": 1,
+          "display": "lion",
+          "spoken": "lion",
+          "start_ms": 303,
+          "end_ms": 795
+        },
+        {
+          "index": 2,
+          "display": "laughed",
+          "spoken": "laughed",
+          "start_ms": 808,
+          "end_ms": 1194
+        },
+        {
+          "index": 3,
+          "display": "warmly,",
+          "spoken": "warmly",
+          "start_ms": 1207,
+          "end_ms": 1805
+        },
+        {
+          "index": 4,
+          "display": "lifted",
+          "spoken": "lifted",
+          "start_ms": 2098,
+          "end_ms": 2537
+        },
+        {
+          "index": 5,
+          "display": "his",
+          "spoken": "his",
+          "start_ms": 2550,
+          "end_ms": 2776
+        },
+        {
+          "index": 6,
+          "display": "big",
+          "spoken": "big",
+          "start_ms": 2789,
+          "end_ms": 3082
+        },
+        {
+          "index": 7,
+          "display": "paw,",
+          "spoken": "paw",
+          "start_ms": 3095,
+          "end_ms": 3454
+        },
+        {
+          "index": 8,
+          "display": "and",
+          "spoken": "and",
+          "start_ms": 3787,
+          "end_ms": 3973
+        },
+        {
+          "index": 9,
+          "display": "kindly",
+          "spoken": "kindly",
+          "start_ms": 3986,
+          "end_ms": 4531
+        },
+        {
+          "index": 10,
+          "display": "let",
+          "spoken": "let",
+          "start_ms": 4545,
+          "end_ms": 4798
+        },
+        {
+          "index": 11,
+          "display": "the",
+          "spoken": "the",
+          "start_ms": 4811,
+          "end_ms": 4904
+        },
+        {
+          "index": 12,
+          "display": "happy",
+          "spoken": "happy",
+          "start_ms": 4917,
+          "end_ms": 5343
+        },
+        {
+          "index": 13,
+          "display": "little",
+          "spoken": "little",
+          "start_ms": 5356,
+          "end_ms": 5675
+        },
+        {
+          "index": 14,
+          "display": "mouse",
+          "spoken": "mouse",
+          "start_ms": 5688,
+          "end_ms": 6087
+        },
+        {
+          "index": 15,
+          "display": "go.",
+          "spoken": "go",
+          "start_ms": 6101,
+          "end_ms": 6460
+        }
+      ]
+    },
+    "es": {
+      "id": 14,
+      "scene_id": 5,
+      "lang": "es",
+      "script_id": 15,
+      "version": 1,
+      "voice": "es-MX-DaliaNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "file_path": "assets/audio/scene_05_es_v1.mp3",
+      "duration_ms": 5387,
+      "provider": "edge-tts",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:11:16+00:00",
+      "word_timings": [
+        {
+          "index": 0,
+          "display": "El",
+          "spoken": "El",
+          "start_ms": 103,
+          "end_ms": 249
+        },
+        {
+          "index": 1,
+          "display": "león",
+          "spoken": "león",
+          "start_ms": 263,
+          "end_ms": 556
+        },
+        {
+          "index": 2,
+          "display": "rió",
+          "spoken": "rió",
+          "start_ms": 569,
+          "end_ms": 782
+        },
+        {
+          "index": 3,
+          "display": "con",
+          "spoken": "con",
+          "start_ms": 795,
+          "end_ms": 981
+        },
+        {
+          "index": 4,
+          "display": "ternura,",
+          "spoken": "ternura",
+          "start_ms": 994,
+          "end_ms": 1420
+        },
+        {
+          "index": 5,
+          "display": "levantó",
+          "spoken": "levantó",
+          "start_ms": 1792,
+          "end_ms": 2191
+        },
+        {
+          "index": 6,
+          "display": "su",
+          "spoken": "su",
+          "start_ms": 2204,
+          "end_ms": 2337
+        },
+        {
+          "index": 7,
+          "display": "gran",
+          "spoken": "gran",
+          "start_ms": 2351,
+          "end_ms": 2644
+        },
+        {
+          "index": 8,
+          "display": "pata",
+          "spoken": "pata",
+          "start_ms": 2656,
+          "end_ms": 3015
+        },
+        {
+          "index": 9,
+          "display": "y",
+          "spoken": "y",
+          "start_ms": 3029,
+          "end_ms": 3109
+        },
+        {
+          "index": 10,
+          "display": "dejó",
+          "spoken": "dejó",
+          "start_ms": 3108,
+          "end_ms": 3427
+        },
+        {
+          "index": 11,
+          "display": "libre",
+          "spoken": "libre",
+          "start_ms": 3441,
+          "end_ms": 3787
+        },
+        {
+          "index": 12,
+          "display": "al",
+          "spoken": "al",
+          "start_ms": 3800,
+          "end_ms": 3933
+        },
+        {
+          "index": 13,
+          "display": "feliz",
+          "spoken": "feliz",
+          "start_ms": 3946,
+          "end_ms": 4358
+        },
+        {
+          "index": 14,
+          "display": "ratoncito.",
+          "spoken": "ratoncito",
+          "start_ms": 4372,
+          "end_ms": 5037
+        }
+      ]
+    },
+    "hi": {
+      "id": 15,
+      "scene_id": 5,
+      "lang": "hi",
+      "script_id": 14,
+      "version": 1,
+      "voice": "hi-IN-SwaraNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "file_path": "assets/audio/scene_05_hi_v1.mp3",
+      "duration_ms": 7817,
+      "provider": "edge-tts",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:11:18+00:00",
+      "word_timings": [
+        {
+          "index": 0,
+          "display": "शेर",
+          "spoken": "शेर",
+          "start_ms": 100,
+          "end_ms": 605
+        },
+        {
+          "index": 1,
+          "display": "मुस्कुराकर",
+          "spoken": "मुस्कुराकर",
+          "start_ms": 619,
+          "end_ms": 1324
+        },
+        {
+          "index": 2,
+          "display": "हँस",
+          "spoken": "हँस",
+          "start_ms": 1337,
+          "end_ms": 1630
+        },
+        {
+          "index": 3,
+          "display": "पड़ा,",
+          "spoken": "पड़ा",
+          "start_ms": 1643,
+          "end_ms": 2082
+        },
+        {
+          "index": 4,
+          "display": "उसने",
+          "spoken": "उसने",
+          "start_ms": 2321,
+          "end_ms": 2786
+        },
+        {
+          "index": 5,
+          "display": "अपना",
+          "spoken": "अपना",
+          "start_ms": 2799,
+          "end_ms": 3185
+        },
+        {
+          "index": 6,
+          "display": "बड़ा",
+          "spoken": "बड़ा",
+          "start_ms": 3198,
+          "end_ms": 3517
+        },
+        {
+          "index": 7,
+          "display": "पंजा",
+          "spoken": "पंजा",
+          "start_ms": 3531,
+          "end_ms": 3943
+        },
+        {
+          "index": 8,
+          "display": "उठाया",
+          "spoken": "उठाया",
+          "start_ms": 3956,
+          "end_ms": 4581
+        },
+        {
+          "index": 9,
+          "display": "और",
+          "spoken": "और",
+          "start_ms": 4595,
+          "end_ms": 4834
+        },
+        {
+          "index": 10,
+          "display": "नन्हे",
+          "spoken": "नन्हे",
+          "start_ms": 4847,
+          "end_ms": 5312
+        },
+        {
+          "index": 11,
+          "display": "चूहे",
+          "spoken": "चूहे",
+          "start_ms": 5326,
+          "end_ms": 5658
+        },
+        {
+          "index": 12,
+          "display": "को",
+          "spoken": "को",
+          "start_ms": 5672,
+          "end_ms": 5898
+        },
+        {
+          "index": 13,
+          "display": "खुशी-खुशी",
+          "spoken": "खुशी-खुशी",
+          "start_ms": 5911,
+          "end_ms": 6696
+        },
+        {
+          "index": 14,
+          "display": "जाने",
+          "spoken": "जाने",
+          "start_ms": 6709,
+          "end_ms": 7015
+        },
+        {
+          "index": 15,
+          "display": "दिया।",
+          "spoken": "दिया",
+          "start_ms": 7028,
+          "end_ms": 7467
+        }
+      ]
+    }
+  },
+  "readiness": {
+    "prompt": "current",
+    "image": "current",
+    "audio": {
+      "en": "current",
+      "es": "current",
+      "hi": "current"
+    }
+  }
+}

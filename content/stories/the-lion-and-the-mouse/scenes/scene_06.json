@@ -1,0 +1,511 @@
+{
+  "id": 6,
+  "story_id": 1,
+  "scene_number": 6,
+  "title": "Trapped in the Hunter's Net",
+  "narrative_beat": "Days later, Leo gets tangled in a thick woven rope net in the forest and lets out a mighty roar for help.",
+  "setting": "Shady emerald forest glade with thick woven rope net hanging from tall trees",
+  "mood": "urgent",
+  "camera_shot": "wide dramatic action shot",
+  "created_at": "2026-12-10T21:10:46+00:00",
+  "updated_at": "2026-12-10T21:10:46+00:00",
+  "characters": [
+    "Leo the Lion"
+  ],
+  "scripts": {
+    "en": {
+      "id": 16,
+      "scene_id": 6,
+      "lang": "en",
+      "version": 1,
+      "script_type": "voiceover",
+      "narration_text": "A few days later, the lion got tangled in a strong rope net and roared loudly for help!",
+      "audio_script": "A few days later, the lion got tangled in a strong rope net and roared loudly for help!",
+      "delivery_notes": "Urgent, exciting narrative beat",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:10:46+00:00"
+    },
+    "es": {
+      "id": 18,
+      "scene_id": 6,
+      "lang": "es",
+      "version": 1,
+      "script_type": "voiceover",
+      "narration_text": "Días después, el león quedó atrapado en una fuerte red de cuerdas y rugió pidiendo ayuda.",
+      "audio_script": "Días después, el león quedó atrapado en una fuerte red de cuerdas y rugió pidiendo ayuda.",
+      "delivery_notes": "Urgent, exciting Spanish beat",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:10:46+00:00"
+    },
+    "hi": {
+      "id": 17,
+      "scene_id": 6,
+      "lang": "hi",
+      "version": 1,
+      "script_type": "voiceover",
+      "narration_text": "कुछ दिनों बाद शेर एक मज़बूत रस्सी के जाल में फँस गया और मदद के लिए ज़ोर से दहाड़ा!",
+      "audio_script": "कुछ दिनों बाद शेर एक मज़बूत रस्सी के जाल में फँस गया और मदद के लिए ज़ोर से दहाड़ा!",
+      "delivery_notes": "Urgent, dramatic Hindi beat",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:10:46+00:00"
+    }
+  },
+  "image_prompt": {
+    "id": 6,
+    "scene_id": 6,
+    "version": 1,
+    "prompt_text": "Dramatic comic-art illustration in a cooler shaded blue-green forest glade. Mighty Leo the Lion is tangled tightly inside a thick woven golden-brown rope net suspended just above the forest floor from sturdy tree branches. Leo stretches his head back with mouth open wide in a mighty echoing roar, worried expressive eyes, paws pushing against the knotted ropes. Scattered fallen leaves swirling in the air from his roar, dramatic shaft of afternoon light cutting through the canopy.",
+    "negative_prompt": "text, words, letters, speech bubbles, captions, typography, watermark, signature, logo, frame border",
+    "aspect_ratio": "4:3",
+    "style_tags": "suspense, dramatic lighting, rope net",
+    "source_script_id": 16,
+    "is_active": 1,
+    "created_at": "2026-12-10T21:10:46+00:00"
+  },
+  "image": {
+    "id": 3,
+    "scene_id": 6,
+    "prompt_id": 6,
+    "version": 1,
+    "file_path": "assets/images/scene_06_v1.jpg",
+    "provider": "nano-banana",
+    "model": "nano-banana-3",
+    "width": 1152,
+    "height": 864,
+    "is_active": 1,
+    "created_at": "2026-12-10T21:13:03+00:00"
+  },
+  "audio": {
+    "en": {
+      "id": 16,
+      "scene_id": 6,
+      "lang": "en",
+      "script_id": 16,
+      "version": 1,
+      "voice": "en-US-AnaNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "file_path": "assets/audio/scene_06_en_v1.mp3",
+      "duration_ms": 6877,
+      "provider": "edge-tts",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:11:20+00:00",
+      "word_timings": [
+        {
+          "index": 0,
+          "display": "A",
+          "spoken": "A",
+          "start_ms": 103,
+          "end_ms": 223
+        },
+        {
+          "index": 1,
+          "display": "few",
+          "spoken": "few",
+          "start_ms": 236,
+          "end_ms": 529
+        },
+        {
+          "index": 2,
+          "display": "days",
+          "spoken": "days",
+          "start_ms": 542,
+          "end_ms": 914
+        },
+        {
+          "index": 3,
+          "display": "later,",
+          "spoken": "later",
+          "start_ms": 928,
+          "end_ms": 1380
+        },
+        {
+          "index": 4,
+          "display": "the",
+          "spoken": "the",
+          "start_ms": 1672,
+          "end_ms": 1818
+        },
+        {
+          "index": 5,
+          "display": "lion",
+          "spoken": "lion",
+          "start_ms": 1832,
+          "end_ms": 2284
+        },
+        {
+          "index": 6,
+          "display": "got",
+          "spoken": "got",
+          "start_ms": 2297,
+          "end_ms": 2603
+        },
+        {
+          "index": 7,
+          "display": "tangled",
+          "spoken": "tangled",
+          "start_ms": 2616,
+          "end_ms": 3201
+        },
+        {
+          "index": 8,
+          "display": "in",
+          "spoken": "in",
+          "start_ms": 3215,
+          "end_ms": 3348
+        },
+        {
+          "index": 9,
+          "display": "a",
+          "spoken": "a",
+          "start_ms": 3361,
+          "end_ms": 3441
+        },
+        {
+          "index": 10,
+          "display": "strong",
+          "spoken": "strong",
+          "start_ms": 3441,
+          "end_ms": 3986
+        },
+        {
+          "index": 11,
+          "display": "rope",
+          "spoken": "rope",
+          "start_ms": 3999,
+          "end_ms": 4318
+        },
+        {
+          "index": 12,
+          "display": "net",
+          "spoken": "net",
+          "start_ms": 4332,
+          "end_ms": 4691
+        },
+        {
+          "index": 13,
+          "display": "and",
+          "spoken": "and",
+          "start_ms": 4704,
+          "end_ms": 4917
+        },
+        {
+          "index": 14,
+          "display": "roared",
+          "spoken": "roared",
+          "start_ms": 4930,
+          "end_ms": 5302
+        },
+        {
+          "index": 15,
+          "display": "loudly",
+          "spoken": "loudly",
+          "start_ms": 5316,
+          "end_ms": 5861
+        },
+        {
+          "index": 16,
+          "display": "for",
+          "spoken": "for",
+          "start_ms": 5874,
+          "end_ms": 6087
+        },
+        {
+          "index": 17,
+          "display": "help!",
+          "spoken": "help",
+          "start_ms": 6101,
+          "end_ms": 6527
+        }
+      ]
+    },
+    "es": {
+      "id": 17,
+      "scene_id": 6,
+      "lang": "es",
+      "script_id": 18,
+      "version": 1,
+      "voice": "es-MX-DaliaNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "file_path": "assets/audio/scene_06_es_v1.mp3",
+      "duration_ms": 5785,
+      "provider": "edge-tts",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:11:22+00:00",
+      "word_timings": [
+        {
+          "index": 0,
+          "display": "Días",
+          "spoken": "Días",
+          "start_ms": 103,
+          "end_ms": 449
+        },
+        {
+          "index": 1,
+          "display": "después,",
+          "spoken": "después",
+          "start_ms": 462,
+          "end_ms": 954
+        },
+        {
+          "index": 2,
+          "display": "el",
+          "spoken": "el",
+          "start_ms": 1300,
+          "end_ms": 1420
+        },
+        {
+          "index": 3,
+          "display": "león",
+          "spoken": "león",
+          "start_ms": 1433,
+          "end_ms": 1646
+        },
+        {
+          "index": 4,
+          "display": "quedó",
+          "spoken": "quedó",
+          "start_ms": 1659,
+          "end_ms": 1898
+        },
+        {
+          "index": 5,
+          "display": "atrapado",
+          "spoken": "atrapado",
+          "start_ms": 1912,
+          "end_ms": 2417
+        },
+        {
+          "index": 6,
+          "display": "en",
+          "spoken": "en",
+          "start_ms": 2430,
+          "end_ms": 2523
+        },
+        {
+          "index": 7,
+          "display": "una",
+          "spoken": "una",
+          "start_ms": 2537,
+          "end_ms": 2723
+        },
+        {
+          "index": 8,
+          "display": "fuerte",
+          "spoken": "fuerte",
+          "start_ms": 2736,
+          "end_ms": 3122
+        },
+        {
+          "index": 9,
+          "display": "red",
+          "spoken": "red",
+          "start_ms": 3135,
+          "end_ms": 3348
+        },
+        {
+          "index": 10,
+          "display": "de",
+          "spoken": "de",
+          "start_ms": 3361,
+          "end_ms": 3467
+        },
+        {
+          "index": 11,
+          "display": "cuerdas",
+          "spoken": "cuerdas",
+          "start_ms": 3481,
+          "end_ms": 4039
+        },
+        {
+          "index": 12,
+          "display": "y",
+          "spoken": "y",
+          "start_ms": 4053,
+          "end_ms": 4133
+        },
+        {
+          "index": 13,
+          "display": "rugió",
+          "spoken": "rugió",
+          "start_ms": 4146,
+          "end_ms": 4518
+        },
+        {
+          "index": 14,
+          "display": "pidiendo",
+          "spoken": "pidiendo",
+          "start_ms": 4531,
+          "end_ms": 5010
+        },
+        {
+          "index": 15,
+          "display": "ayuda.",
+          "spoken": "ayuda",
+          "start_ms": 5023,
+          "end_ms": 5435
+        }
+      ]
+    },
+    "hi": {
+      "id": 18,
+      "scene_id": 6,
+      "lang": "hi",
+      "script_id": 17,
+      "version": 1,
+      "voice": "hi-IN-SwaraNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "file_path": "assets/audio/scene_06_hi_v1.mp3",
+      "duration_ms": 7152,
+      "provider": "edge-tts",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:11:24+00:00",
+      "word_timings": [
+        {
+          "index": 0,
+          "display": "कुछ",
+          "spoken": "कुछ",
+          "start_ms": 100,
+          "end_ms": 486
+        },
+        {
+          "index": 1,
+          "display": "दिनों",
+          "spoken": "दिनों",
+          "start_ms": 499,
+          "end_ms": 858
+        },
+        {
+          "index": 2,
+          "display": "बाद",
+          "spoken": "बाद",
+          "start_ms": 871,
+          "end_ms": 1203
+        },
+        {
+          "index": 3,
+          "display": "शेर",
+          "spoken": "शेर",
+          "start_ms": 1217,
+          "end_ms": 1589
+        },
+        {
+          "index": 4,
+          "display": "एक",
+          "spoken": "एक",
+          "start_ms": 1603,
+          "end_ms": 1842
+        },
+        {
+          "index": 5,
+          "display": "मज़बूत",
+          "spoken": "मज़बूत",
+          "start_ms": 1855,
+          "end_ms": 2453
+        },
+        {
+          "index": 6,
+          "display": "रस्सी",
+          "spoken": "रस्सी",
+          "start_ms": 2467,
+          "end_ms": 2893
+        },
+        {
+          "index": 7,
+          "display": "के",
+          "spoken": "के",
+          "start_ms": 2906,
+          "end_ms": 3105
+        },
+        {
+          "index": 8,
+          "display": "जाल",
+          "spoken": "जाल",
+          "start_ms": 3119,
+          "end_ms": 3425
+        },
+        {
+          "index": 9,
+          "display": "में",
+          "spoken": "में",
+          "start_ms": 3438,
+          "end_ms": 3664
+        },
+        {
+          "index": 10,
+          "display": "फँस",
+          "spoken": "फँस",
+          "start_ms": 3677,
+          "end_ms": 4103
+        },
+        {
+          "index": 11,
+          "display": "गया",
+          "spoken": "गया",
+          "start_ms": 4116,
+          "end_ms": 4475
+        },
+        {
+          "index": 12,
+          "display": "और",
+          "spoken": "और",
+          "start_ms": 4488,
+          "end_ms": 4727
+        },
+        {
+          "index": 13,
+          "display": "मदद",
+          "spoken": "मदद",
+          "start_ms": 4741,
+          "end_ms": 5100
+        },
+        {
+          "index": 14,
+          "display": "के",
+          "spoken": "के",
+          "start_ms": 5113,
+          "end_ms": 5246
+        },
+        {
+          "index": 15,
+          "display": "लिए",
+          "spoken": "लिए",
+          "start_ms": 5260,
+          "end_ms": 5566
+        },
+        {
+          "index": 16,
+          "display": "ज़ोर",
+          "spoken": "ज़ोर",
+          "start_ms": 5579,
+          "end_ms": 5925
+        },
+        {
+          "index": 17,
+          "display": "से",
+          "spoken": "से",
+          "start_ms": 5938,
+          "end_ms": 6124
+        },
+        {
+          "index": 18,
+          "display": "दहाड़ा!",
+          "spoken": "दहाड़ा",
+          "start_ms": 6137,
+          "end_ms": 6802
+        }
+      ]
+    }
+  },
+  "readiness": {
+    "prompt": "current",
+    "image": "current",
+    "audio": {
+      "en": "current",
+      "es": "current",
+      "hi": "current"
+    }
+  }
+}

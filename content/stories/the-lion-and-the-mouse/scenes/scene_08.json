@@ -1,0 +1,491 @@
+{
+  "id": 8,
+  "story_id": 1,
+  "scene_number": 8,
+  "title": "Best Friends Forever",
+  "narrative_beat": "The net opens, Leo steps free in the warm golden sunset, and Leo and tiny Milo celebrate as lifelong best friends.",
+  "setting": "Warm golden-hour forest hilltop overlooking the woods",
+  "mood": "heartwarming",
+  "camera_shot": "warm iconic hero portrait",
+  "created_at": "2026-12-10T21:10:46+00:00",
+  "updated_at": "2026-12-10T21:10:46+00:00",
+  "characters": [
+    "Leo the Lion",
+    "Milo the Mouse"
+  ],
+  "scripts": {
+    "en": {
+      "id": 22,
+      "scene_id": 8,
+      "lang": "en",
+      "version": 1,
+      "script_type": "voiceover",
+      "narration_text": "Snap! The net fell open, and the mighty lion and tiny mouse became best friends forever.",
+      "audio_script": "Snap! The net fell open, and the mighty lion and tiny mouse became best friends forever.",
+      "delivery_notes": "Triumphant, heartwarming finale",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:10:46+00:00"
+    },
+    "es": {
+      "id": 24,
+      "scene_id": 8,
+      "lang": "es",
+      "version": 1,
+      "script_type": "voiceover",
+      "narration_text": "¡La red se abrió y el poderoso león y el pequeño ratón fueron mejores amigos para siempre!",
+      "audio_script": "¡La red se abrió y el poderoso león y el pequeño ratón fueron mejores amigos para siempre!",
+      "delivery_notes": "Heartwarming, triumphant finale",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:10:46+00:00"
+    },
+    "hi": {
+      "id": 23,
+      "scene_id": 8,
+      "lang": "hi",
+      "version": 1,
+      "script_type": "voiceover",
+      "narration_text": "जाल खुल गया और शक्तिशाली शेर और नन्हा चूहा हमेशा के लिए सबसे अच्छे दोस्त बन गए।",
+      "audio_script": "जाल खुल गया और शक्तिशाली शेर और नन्हा चूहा हमेशा के लिए सबसे अच्छे दोस्त बन गए।",
+      "delivery_notes": "Heartwarming, cheerful finale",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:10:46+00:00"
+    }
+  },
+  "image_prompt": {
+    "id": 8,
+    "scene_id": 8,
+    "version": 1,
+    "prompt_text": "Heartwarming golden-hour finale comic-art illustration in a glowing forest clearing with the severed rope net lying harmlessly on the mossy ground behind them. Leo the Lion stands tall and proud, smiling gently with warm loving eyes as tiny Milo the Mouse in his bright crimson neckerchief sits happily perched right on Leo's golden shoulder, giving Leo's fluffy rust-orange mane a cheerful little hug. Warm sunset amber and peach sky peeking through lush emerald trees, magical fireflies and wildflowers glowing around them.",
+    "negative_prompt": "text, words, letters, speech bubbles, captions, typography, watermark, signature, logo, frame border",
+    "aspect_ratio": "4:3",
+    "style_tags": "heartwarming, golden hour, finale, cover-worthy",
+    "source_script_id": 22,
+    "is_active": 1,
+    "created_at": "2026-12-10T21:10:46+00:00"
+  },
+  "image": {
+    "id": 9,
+    "scene_id": 8,
+    "prompt_id": 8,
+    "version": 1,
+    "file_path": "assets/images/scene_08_v1.jpg",
+    "provider": "nano-banana-sunset-temp",
+    "model": "nano-banana-3",
+    "width": 1152,
+    "height": 864,
+    "is_active": 1,
+    "created_at": "2026-12-10T21:14:46+00:00"
+  },
+  "audio": {
+    "en": {
+      "id": 22,
+      "scene_id": 8,
+      "lang": "en",
+      "script_id": 22,
+      "version": 1,
+      "voice": "en-US-AnaNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "file_path": "assets/audio/scene_08_en_v1.mp3",
+      "duration_ms": 8023,
+      "provider": "edge-tts",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:11:31+00:00",
+      "word_timings": [
+        {
+          "index": 0,
+          "display": "Snap!",
+          "spoken": "Snap",
+          "start_ms": 103,
+          "end_ms": 741
+        },
+        {
+          "index": 1,
+          "display": "The",
+          "spoken": "The",
+          "start_ms": 1662,
+          "end_ms": 1808
+        },
+        {
+          "index": 2,
+          "display": "net",
+          "spoken": "net",
+          "start_ms": 1822,
+          "end_ms": 2141
+        },
+        {
+          "index": 3,
+          "display": "fell",
+          "spoken": "fell",
+          "start_ms": 2154,
+          "end_ms": 2526
+        },
+        {
+          "index": 4,
+          "display": "open,",
+          "spoken": "open",
+          "start_ms": 2540,
+          "end_ms": 3005
+        },
+        {
+          "index": 5,
+          "display": "and",
+          "spoken": "and",
+          "start_ms": 3311,
+          "end_ms": 3444
+        },
+        {
+          "index": 6,
+          "display": "the",
+          "spoken": "the",
+          "start_ms": 3457,
+          "end_ms": 3550
+        },
+        {
+          "index": 7,
+          "display": "mighty",
+          "spoken": "mighty",
+          "start_ms": 3564,
+          "end_ms": 3976
+        },
+        {
+          "index": 8,
+          "display": "lion",
+          "spoken": "lion",
+          "start_ms": 3989,
+          "end_ms": 4547
+        },
+        {
+          "index": 9,
+          "display": "and",
+          "spoken": "and",
+          "start_ms": 4561,
+          "end_ms": 4747
+        },
+        {
+          "index": 10,
+          "display": "tiny",
+          "spoken": "tiny",
+          "start_ms": 4761,
+          "end_ms": 5187
+        },
+        {
+          "index": 11,
+          "display": "mouse",
+          "spoken": "mouse",
+          "start_ms": 5199,
+          "end_ms": 5638
+        },
+        {
+          "index": 12,
+          "display": "became",
+          "spoken": "became",
+          "start_ms": 5652,
+          "end_ms": 6131
+        },
+        {
+          "index": 13,
+          "display": "best",
+          "spoken": "best",
+          "start_ms": 6144,
+          "end_ms": 6543
+        },
+        {
+          "index": 14,
+          "display": "friends",
+          "spoken": "friends",
+          "start_ms": 6556,
+          "end_ms": 7008
+        },
+        {
+          "index": 15,
+          "display": "forever.",
+          "spoken": "forever",
+          "start_ms": 7021,
+          "end_ms": 7673
+        }
+      ]
+    },
+    "es": {
+      "id": 23,
+      "scene_id": 8,
+      "lang": "es",
+      "script_id": 24,
+      "version": 1,
+      "voice": "es-MX-DaliaNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "file_path": "assets/audio/scene_08_es_v1.mp3",
+      "duration_ms": 5387,
+      "provider": "edge-tts",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:11:32+00:00",
+      "word_timings": [
+        {
+          "index": 0,
+          "display": "¡La",
+          "spoken": "La",
+          "start_ms": 103,
+          "end_ms": 276
+        },
+        {
+          "index": 1,
+          "display": "red",
+          "spoken": "red",
+          "start_ms": 289,
+          "end_ms": 515
+        },
+        {
+          "index": 2,
+          "display": "se",
+          "spoken": "se",
+          "start_ms": 529,
+          "end_ms": 649
+        },
+        {
+          "index": 3,
+          "display": "abrió",
+          "spoken": "abrió",
+          "start_ms": 662,
+          "end_ms": 941
+        },
+        {
+          "index": 4,
+          "display": "y",
+          "spoken": "y",
+          "start_ms": 954,
+          "end_ms": 1060
+        },
+        {
+          "index": 5,
+          "display": "el",
+          "spoken": "el",
+          "start_ms": 1074,
+          "end_ms": 1167
+        },
+        {
+          "index": 6,
+          "display": "poderoso",
+          "spoken": "poderoso",
+          "start_ms": 1180,
+          "end_ms": 1699
+        },
+        {
+          "index": 7,
+          "display": "león",
+          "spoken": "león",
+          "start_ms": 1712,
+          "end_ms": 2058
+        },
+        {
+          "index": 8,
+          "display": "y",
+          "spoken": "y",
+          "start_ms": 2071,
+          "end_ms": 2151
+        },
+        {
+          "index": 9,
+          "display": "el",
+          "spoken": "el",
+          "start_ms": 2124,
+          "end_ms": 2230
+        },
+        {
+          "index": 10,
+          "display": "pequeño",
+          "spoken": "pequeño",
+          "start_ms": 2244,
+          "end_ms": 2670
+        },
+        {
+          "index": 11,
+          "display": "ratón",
+          "spoken": "ratón",
+          "start_ms": 2683,
+          "end_ms": 3069
+        },
+        {
+          "index": 12,
+          "display": "fueron",
+          "spoken": "fueron",
+          "start_ms": 3082,
+          "end_ms": 3375
+        },
+        {
+          "index": 13,
+          "display": "mejores",
+          "spoken": "mejores",
+          "start_ms": 3388,
+          "end_ms": 3867
+        },
+        {
+          "index": 14,
+          "display": "amigos",
+          "spoken": "amigos",
+          "start_ms": 3880,
+          "end_ms": 4332
+        },
+        {
+          "index": 15,
+          "display": "para",
+          "spoken": "para",
+          "start_ms": 4345,
+          "end_ms": 4544
+        },
+        {
+          "index": 16,
+          "display": "siempre!",
+          "spoken": "siempre",
+          "start_ms": 4558,
+          "end_ms": 5037
+        }
+      ]
+    },
+    "hi": {
+      "id": 24,
+      "scene_id": 8,
+      "lang": "hi",
+      "script_id": 23,
+      "version": 1,
+      "voice": "hi-IN-SwaraNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "file_path": "assets/audio/scene_08_hi_v1.mp3",
+      "duration_ms": 7564,
+      "provider": "edge-tts",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:11:33+00:00",
+      "word_timings": [
+        {
+          "index": 0,
+          "display": "जाल",
+          "spoken": "जाल",
+          "start_ms": 100,
+          "end_ms": 632
+        },
+        {
+          "index": 1,
+          "display": "खुल",
+          "spoken": "खुल",
+          "start_ms": 645,
+          "end_ms": 924
+        },
+        {
+          "index": 2,
+          "display": "गया",
+          "spoken": "गया",
+          "start_ms": 938,
+          "end_ms": 1284
+        },
+        {
+          "index": 3,
+          "display": "और",
+          "spoken": "और",
+          "start_ms": 1297,
+          "end_ms": 1523
+        },
+        {
+          "index": 4,
+          "display": "शक्तिशाली",
+          "spoken": "शक्तिशाली",
+          "start_ms": 1536,
+          "end_ms": 2387
+        },
+        {
+          "index": 5,
+          "display": "शेर",
+          "spoken": "शेर",
+          "start_ms": 2401,
+          "end_ms": 2800
+        },
+        {
+          "index": 6,
+          "display": "और",
+          "spoken": "और",
+          "start_ms": 2813,
+          "end_ms": 3079
+        },
+        {
+          "index": 7,
+          "display": "नन्हा",
+          "spoken": "नन्हा",
+          "start_ms": 3092,
+          "end_ms": 3584
+        },
+        {
+          "index": 8,
+          "display": "चूहा",
+          "spoken": "चूहा",
+          "start_ms": 3597,
+          "end_ms": 3996
+        },
+        {
+          "index": 9,
+          "display": "हमेशा",
+          "spoken": "हमेशा",
+          "start_ms": 4010,
+          "end_ms": 4648
+        },
+        {
+          "index": 10,
+          "display": "के",
+          "spoken": "के",
+          "start_ms": 4661,
+          "end_ms": 4807
+        },
+        {
+          "index": 11,
+          "display": "लिए",
+          "spoken": "लिए",
+          "start_ms": 4821,
+          "end_ms": 5127
+        },
+        {
+          "index": 12,
+          "display": "सबसे",
+          "spoken": "सबसे",
+          "start_ms": 5140,
+          "end_ms": 5738
+        },
+        {
+          "index": 13,
+          "display": "अच्छे",
+          "spoken": "अच्छे",
+          "start_ms": 5752,
+          "end_ms": 6151
+        },
+        {
+          "index": 14,
+          "display": "दोस्त",
+          "spoken": "दोस्त",
+          "start_ms": 6164,
+          "end_ms": 6590
+        },
+        {
+          "index": 15,
+          "display": "बन",
+          "spoken": "बन",
+          "start_ms": 6603,
+          "end_ms": 6829
+        },
+        {
+          "index": 16,
+          "display": "गए।",
+          "spoken": "गए",
+          "start_ms": 6842,
+          "end_ms": 7214
+        }
+      ]
+    }
+  },
+  "readiness": {
+    "prompt": "current",
+    "image": "current",
+    "audio": {
+      "en": "current",
+      "es": "current",
+      "hi": "current"
+    }
+  }
+}

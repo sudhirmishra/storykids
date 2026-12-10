@@ -1,0 +1,128 @@
+[
+  {
+    "index": 0,
+    "display": "घने",
+    "spoken": "घने",
+    "start_ms": 100,
+    "end_ms": 565
+  },
+  {
+    "index": 1,
+    "display": "सुनहरे",
+    "spoken": "सुनहरे",
+    "start_ms": 579,
+    "end_ms": 1098
+  },
+  {
+    "index": 2,
+    "display": "जंगल",
+    "spoken": "जंगल",
+    "start_ms": 1111,
+    "end_ms": 1510
+  },
+  {
+    "index": 3,
+    "display": "में",
+    "spoken": "में",
+    "start_ms": 1523,
+    "end_ms": 1789
+  },
+  {
+    "index": 4,
+    "display": "एक",
+    "spoken": "एक",
+    "start_ms": 1802,
+    "end_ms": 2081
+  },
+  {
+    "index": 5,
+    "display": "शक्तिशाली",
+    "spoken": "शक्तिशाली",
+    "start_ms": 2095,
+    "end_ms": 2933
+  },
+  {
+    "index": 6,
+    "display": "शेर",
+    "spoken": "शेर",
+    "start_ms": 2946,
+    "end_ms": 3332
+  },
+  {
+    "index": 7,
+    "display": "छायादार",
+    "spoken": "छायादार",
+    "start_ms": 3345,
+    "end_ms": 4010
+  },
+  {
+    "index": 8,
+    "display": "हरे",
+    "spoken": "हरे",
+    "start_ms": 4023,
+    "end_ms": 4435
+  },
+  {
+    "index": 9,
+    "display": "पेड़",
+    "spoken": "पेड़",
+    "start_ms": 4448,
+    "end_ms": 4807
+  },
+  {
+    "index": 10,
+    "display": "के",
+    "spoken": "के",
+    "start_ms": 4821,
+    "end_ms": 4981
+  },
+  {
+    "index": 11,
+    "display": "नीचे",
+    "spoken": "नीचे",
+    "start_ms": 4994,
+    "end_ms": 5459
+  },
+  {
+    "index": 12,
+    "display": "गहरी",
+    "spoken": "गहरी",
+    "start_ms": 5472,
+    "end_ms": 5884
+  },
+  {
+    "index": 13,
+    "display": "नींद",
+    "spoken": "नींद",
+    "start_ms": 5898,
+    "end_ms": 6244
+  },
+  {
+    "index": 14,
+    "display": "में",
+    "spoken": "में",
+    "start_ms": 6257,
+    "end_ms": 6456
+  },
+  {
+    "index": 15,
+    "display": "सो",
+    "spoken": "सो",
+    "start_ms": 6470,
+    "end_ms": 6696
+  },
+  {
+    "index": 16,
+    "display": "रहा",
+    "spoken": "रहा",
+    "start_ms": 6709,
+    "end_ms": 7002
+  },
+  {
+    "index": 17,
+    "display": "था।",
+    "spoken": "था",
+    "start_ms": 7015,
+    "end_ms": 7414
+  }
+]

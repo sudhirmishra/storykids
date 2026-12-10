@@ -1,0 +1,477 @@
+{
+  "id": 4,
+  "story_id": 1,
+  "scene_number": 4,
+  "title": "A Brave Little Promise",
+  "narrative_beat": "Milo clasps his little paws and politely asks Leo to spare him, promising to help him someday.",
+  "setting": "Mossy forest floor beneath the lion's shadow",
+  "mood": "heartfelt",
+  "camera_shot": "over-the-shoulder close-up on Milo",
+  "created_at": "2026-12-10T21:10:46+00:00",
+  "updated_at": "2026-12-10T21:10:46+00:00",
+  "characters": [
+    "Leo the Lion",
+    "Milo the Mouse"
+  ],
+  "scripts": {
+    "en": {
+      "id": 10,
+      "scene_id": 4,
+      "lang": "en",
+      "version": 1,
+      "script_type": "dialogue",
+      "narration_text": "\"Please let me go!\" squeaked the little mouse. \"One day, I promise I will help you too.\"",
+      "audio_script": "\"Please let me go!\" squeaked the little mouse. \"One day, I promise I will help you too.\"",
+      "delivery_notes": "Sincere, sweet pleading voice",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:10:46+00:00"
+    },
+    "es": {
+      "id": 12,
+      "scene_id": 4,
+      "lang": "es",
+      "version": 1,
+      "script_type": "dialogue",
+      "narration_text": "\"¡Por favor, déjame ir!\" pidió el ratoncito. \"Prometo que algún día yo también te ayudaré.\"",
+      "audio_script": "\"¡Por favor, déjame ir!\" pidió el ratoncito. \"Prometo que algún día yo también te ayudaré.\"",
+      "delivery_notes": "Warm, sincere pleading tone",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:10:46+00:00"
+    },
+    "hi": {
+      "id": 11,
+      "scene_id": 4,
+      "lang": "hi",
+      "version": 1,
+      "script_type": "dialogue",
+      "narration_text": "नन्हे चूहे ने विनती की, \"कृपया मुझे जाने दो! एक दिन मैं भी तुम्हारी मदद करूँगा।\"",
+      "audio_script": "नन्हे चूहे ने विनती की, \"कृपया मुझे जाने दो! एक दिन मैं भी तुम्हारी मदद करूँगा।\"",
+      "delivery_notes": "Sweet, polite pleading tone",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:10:46+00:00"
+    }
+  },
+  "image_prompt": {
+    "id": 4,
+    "scene_id": 4,
+    "version": 1,
+    "prompt_text": "Heartfelt comic-art close-up showing tiny Milo the Mouse standing bravely on his hind legs right in front of Leo the Lion's giant paw, clasping his tiny pink paws together in a sincere plea with big shining hopeful eyes, crimson neckerchief fluttering slightly. In the warm soft-focus left foreground, Leo the Lion's huge golden head tilts downward in surprise and curiosity, his expression softening. Soft warm shafts of light through forest leaves.",
+    "negative_prompt": "text, words, letters, speech bubbles, captions, typography, watermark, signature, logo, frame border",
+    "aspect_ratio": "4:3",
+    "style_tags": "emotional, close-up, warm light",
+    "source_script_id": 10,
+    "is_active": 1,
+    "created_at": "2026-12-10T21:10:46+00:00"
+  },
+  "image": {
+    "id": 2,
+    "scene_id": 4,
+    "prompt_id": 4,
+    "version": 1,
+    "file_path": "assets/images/scene_04_v1.jpg",
+    "provider": "nano-banana",
+    "model": "nano-banana-3",
+    "width": 1152,
+    "height": 864,
+    "is_active": 1,
+    "created_at": "2026-12-10T21:12:44+00:00"
+  },
+  "audio": {
+    "en": {
+      "id": 10,
+      "scene_id": 4,
+      "lang": "en",
+      "script_id": 10,
+      "version": 1,
+      "voice": "en-US-AnaNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "file_path": "assets/audio/scene_04_en_v1.mp3",
+      "duration_ms": 7278,
+      "provider": "edge-tts",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:11:09+00:00",
+      "word_timings": [
+        {
+          "index": 0,
+          "display": "\"Please",
+          "spoken": "Please",
+          "start_ms": 103,
+          "end_ms": 515
+        },
+        {
+          "index": 1,
+          "display": "let",
+          "spoken": "let",
+          "start_ms": 529,
+          "end_ms": 715
+        },
+        {
+          "index": 2,
+          "display": "me",
+          "spoken": "me",
+          "start_ms": 728,
+          "end_ms": 874
+        },
+        {
+          "index": 3,
+          "display": "go!\"",
+          "spoken": "go",
+          "start_ms": 888,
+          "end_ms": 1220
+        },
+        {
+          "index": 4,
+          "display": "squeaked",
+          "spoken": "squeaked",
+          "start_ms": 1486,
+          "end_ms": 2018
+        },
+        {
+          "index": 5,
+          "display": "the",
+          "spoken": "the",
+          "start_ms": 2031,
+          "end_ms": 2164
+        },
+        {
+          "index": 6,
+          "display": "little",
+          "spoken": "little",
+          "start_ms": 2178,
+          "end_ms": 2471
+        },
+        {
+          "index": 7,
+          "display": "mouse.",
+          "spoken": "mouse",
+          "start_ms": 2484,
+          "end_ms": 3003
+        },
+        {
+          "index": 8,
+          "display": "\"One",
+          "spoken": "One",
+          "start_ms": 3923,
+          "end_ms": 4269
+        },
+        {
+          "index": 9,
+          "display": "day,",
+          "spoken": "day",
+          "start_ms": 4282,
+          "end_ms": 4614
+        },
+        {
+          "index": 10,
+          "display": "I",
+          "spoken": "I",
+          "start_ms": 4947,
+          "end_ms": 5080
+        },
+        {
+          "index": 11,
+          "display": "promise",
+          "spoken": "promise",
+          "start_ms": 5093,
+          "end_ms": 5718
+        },
+        {
+          "index": 12,
+          "display": "I",
+          "spoken": "I",
+          "start_ms": 5731,
+          "end_ms": 5851
+        },
+        {
+          "index": 13,
+          "display": "will",
+          "spoken": "will",
+          "start_ms": 5864,
+          "end_ms": 6050
+        },
+        {
+          "index": 14,
+          "display": "help",
+          "spoken": "help",
+          "start_ms": 6064,
+          "end_ms": 6330
+        },
+        {
+          "index": 15,
+          "display": "you",
+          "spoken": "you",
+          "start_ms": 6343,
+          "end_ms": 6516
+        },
+        {
+          "index": 16,
+          "display": "too.\"",
+          "spoken": "too",
+          "start_ms": 6529,
+          "end_ms": 6928
+        }
+      ]
+    },
+    "es": {
+      "id": 11,
+      "scene_id": 4,
+      "lang": "es",
+      "script_id": 12,
+      "version": 1,
+      "voice": "es-MX-DaliaNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "file_path": "assets/audio/scene_04_es_v1.mp3",
+      "duration_ms": 7065,
+      "provider": "edge-tts",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:11:11+00:00",
+      "word_timings": [
+        {
+          "index": 0,
+          "display": "\"¡Por",
+          "spoken": "Por",
+          "start_ms": 103,
+          "end_ms": 263
+        },
+        {
+          "index": 1,
+          "display": "favor,",
+          "spoken": "favor",
+          "start_ms": 276,
+          "end_ms": 675
+        },
+        {
+          "index": 2,
+          "display": "déjame",
+          "spoken": "déjame",
+          "start_ms": 1007,
+          "end_ms": 1512
+        },
+        {
+          "index": 3,
+          "display": "ir!\"",
+          "spoken": "ir",
+          "start_ms": 1526,
+          "end_ms": 1779
+        },
+        {
+          "index": 4,
+          "display": "pidió",
+          "spoken": "pidió",
+          "start_ms": 2151,
+          "end_ms": 2510
+        },
+        {
+          "index": 5,
+          "display": "el",
+          "spoken": "el",
+          "start_ms": 2523,
+          "end_ms": 2643
+        },
+        {
+          "index": 6,
+          "display": "ratoncito.",
+          "spoken": "ratoncito",
+          "start_ms": 2656,
+          "end_ms": 3361
+        },
+        {
+          "index": 7,
+          "display": "\"Prometo",
+          "spoken": "Prometo",
+          "start_ms": 4282,
+          "end_ms": 4708
+        },
+        {
+          "index": 8,
+          "display": "que",
+          "spoken": "que",
+          "start_ms": 4721,
+          "end_ms": 4814
+        },
+        {
+          "index": 9,
+          "display": "algún",
+          "spoken": "algún",
+          "start_ms": 4827,
+          "end_ms": 5159
+        },
+        {
+          "index": 10,
+          "display": "día",
+          "spoken": "día",
+          "start_ms": 5173,
+          "end_ms": 5466
+        },
+        {
+          "index": 11,
+          "display": "yo",
+          "spoken": "yo",
+          "start_ms": 5479,
+          "end_ms": 5652
+        },
+        {
+          "index": 12,
+          "display": "también",
+          "spoken": "también",
+          "start_ms": 5665,
+          "end_ms": 6144
+        },
+        {
+          "index": 13,
+          "display": "te",
+          "spoken": "te",
+          "start_ms": 6157,
+          "end_ms": 6237
+        },
+        {
+          "index": 14,
+          "display": "ayudaré.\"",
+          "spoken": "ayudaré",
+          "start_ms": 6223,
+          "end_ms": 6715
+        }
+      ]
+    },
+    "hi": {
+      "id": 12,
+      "scene_id": 4,
+      "lang": "hi",
+      "script_id": 11,
+      "version": 1,
+      "voice": "hi-IN-SwaraNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "file_path": "assets/audio/scene_04_hi_v1.mp3",
+      "duration_ms": 7807,
+      "provider": "edge-tts",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:11:13+00:00",
+      "word_timings": [
+        {
+          "index": 0,
+          "display": "नन्हे",
+          "spoken": "नन्हे",
+          "start_ms": 100,
+          "end_ms": 672
+        },
+        {
+          "index": 1,
+          "display": "चूहे",
+          "spoken": "चूहे",
+          "start_ms": 685,
+          "end_ms": 1031
+        },
+        {
+          "index": 2,
+          "display": "ने",
+          "spoken": "ने",
+          "start_ms": 1044,
+          "end_ms": 1217
+        },
+        {
+          "index": 3,
+          "display": "विनती",
+          "spoken": "विनती",
+          "start_ms": 1230,
+          "end_ms": 1682
+        },
+        {
+          "index": 4,
+          "display": "की,",
+          "spoken": "की",
+          "start_ms": 1696,
+          "end_ms": 2068
+        },
+        {
+          "index": 5,
+          "display": "\"कृपया",
+          "spoken": "कृपया",
+          "start_ms": 2307,
+          "end_ms": 2772
+        },
+        {
+          "index": 6,
+          "display": "मुझे",
+          "spoken": "मुझे",
+          "start_ms": 2786,
+          "end_ms": 3132
+        },
+        {
+          "index": 7,
+          "display": "जाने",
+          "spoken": "जाने",
+          "start_ms": 3145,
+          "end_ms": 3504
+        },
+        {
+          "index": 8,
+          "display": "दो!",
+          "spoken": "दो",
+          "start_ms": 3518,
+          "end_ms": 3877
+        },
+        {
+          "index": 9,
+          "display": "एक",
+          "spoken": "एक",
+          "start_ms": 4797,
+          "end_ms": 5183
+        },
+        {
+          "index": 10,
+          "display": "दिन",
+          "spoken": "दिन",
+          "start_ms": 5196,
+          "end_ms": 5449
+        },
+        {
+          "index": 11,
+          "display": "मैं",
+          "spoken": "मैं",
+          "start_ms": 5462,
+          "end_ms": 5661
+        },
+        {
+          "index": 12,
+          "display": "भी",
+          "spoken": "भी",
+          "start_ms": 5675,
+          "end_ms": 5888
+        },
+        {
+          "index": 13,
+          "display": "तुम्हारी",
+          "spoken": "तुम्हारी",
+          "start_ms": 5901,
+          "end_ms": 6393
+        },
+        {
+          "index": 14,
+          "display": "मदद",
+          "spoken": "मदद",
+          "start_ms": 6406,
+          "end_ms": 6765
+        },
+        {
+          "index": 15,
+          "display": "करूँगा।\"",
+          "spoken": "करूँगा",
+          "start_ms": 6779,
+          "end_ms": 7457
+        }
+      ]
+    }
+  },
+  "readiness": {
+    "prompt": "current",
+    "image": "current",
+    "audio": {
+      "en": "current",
+      "es": "current",
+      "hi": "current"
+    }
+  }
+}

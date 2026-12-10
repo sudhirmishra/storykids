@@ -1,0 +1,107 @@
+[
+  {
+    "index": 0,
+    "display": "¡El",
+    "spoken": "El",
+    "start_ms": 103,
+    "end_ms": 236
+  },
+  {
+    "index": 1,
+    "display": "león",
+    "spoken": "león",
+    "start_ms": 249,
+    "end_ms": 475
+  },
+  {
+    "index": 2,
+    "display": "despertó",
+    "spoken": "despertó",
+    "start_ms": 489,
+    "end_ms": 941
+  },
+  {
+    "index": 3,
+    "display": "con",
+    "spoken": "con",
+    "start_ms": 954,
+    "end_ms": 1114
+  },
+  {
+    "index": 4,
+    "display": "un",
+    "spoken": "un",
+    "start_ms": 1127,
+    "end_ms": 1220
+  },
+  {
+    "index": 5,
+    "display": "gruñido",
+    "spoken": "gruñido",
+    "start_ms": 1234,
+    "end_ms": 1713
+  },
+  {
+    "index": 6,
+    "display": "y",
+    "spoken": "y",
+    "start_ms": 1726,
+    "end_ms": 1846
+  },
+  {
+    "index": 7,
+    "display": "atrapó",
+    "spoken": "atrapó",
+    "start_ms": 1858,
+    "end_ms": 2257
+  },
+  {
+    "index": 8,
+    "display": "al",
+    "spoken": "al",
+    "start_ms": 2271,
+    "end_ms": 2404
+  },
+  {
+    "index": 9,
+    "display": "pequeño",
+    "spoken": "pequeño",
+    "start_ms": 2417,
+    "end_ms": 2843
+  },
+  {
+    "index": 10,
+    "display": "ratón",
+    "spoken": "ratón",
+    "start_ms": 2856,
+    "end_ms": 3228
+  },
+  {
+    "index": 11,
+    "display": "bajo",
+    "spoken": "bajo",
+    "start_ms": 3242,
+    "end_ms": 3481
+  },
+  {
+    "index": 12,
+    "display": "su",
+    "spoken": "su",
+    "start_ms": 3494,
+    "end_ms": 3640
+  },
+  {
+    "index": 13,
+    "display": "enorme",
+    "spoken": "enorme",
+    "start_ms": 3654,
+    "end_ms": 4080
+  },
+  {
+    "index": 14,
+    "display": "pata!",
+    "spoken": "pata",
+    "start_ms": 4093,
+    "end_ms": 4492
+  }
+]

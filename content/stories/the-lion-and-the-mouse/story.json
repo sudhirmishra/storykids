@@ -1,0 +1,106 @@
+{
+  "id": 1,
+  "slug": "the-lion-and-the-mouse",
+  "default_lang": "en",
+  "age_group": "4-7",
+  "art_style_bible": "Vibrant hand-inked comic-art children's picture-book illustration, crisp dark-brown expressive ink linework, rich sunlit gouache and watercolor shading, soft golden dappled forest light, charming cartoon proportions, expressive eyes and body language, clean readable silhouettes, lush stylized greenery, strictly NO text, NO words, NO speech bubbles, NO comic panel borders.",
+  "cover_scene_number": 1,
+  "status": "published",
+  "created_at": "2026-12-10T21:10:46+00:00",
+  "updated_at": "2026-12-10T21:14:46+00:00",
+  "translations": {
+    "en": {
+      "id": 1,
+      "story_id": 1,
+      "lang": "en",
+      "title": "The Lion and the Mouse",
+      "subtitle": "A tiny friend with a giant heart",
+      "summary": "A mighty lion spares a playful little mouse—and discovers that even the smallest friend can be the greatest hero.",
+      "moral": "No act of kindness, no matter how small, is ever wasted.",
+      "narrator_voice": "en-US-AnaNeural",
+      "updated_at": "2026-12-10T21:10:46+00:00"
+    },
+    "es": {
+      "id": 3,
+      "story_id": 1,
+      "lang": "es",
+      "title": "El León y el Ratón",
+      "subtitle": "Un amigo pequeño con un gran corazón",
+      "summary": "Un poderoso león deja libre a un pequeño ratón y descubre que hasta el amigo más pequeño puede ser un gran héroe.",
+      "moral": "Ningún acto de bondad, por pequeño que sea, se pierde jamás.",
+      "narrator_voice": "es-MX-DaliaNeural",
+      "updated_at": "2026-12-10T21:10:46+00:00"
+    },
+    "hi": {
+      "id": 2,
+      "story_id": 1,
+      "lang": "hi",
+      "title": "शेर और चूहा",
+      "subtitle": "छोटा दोस्त, बड़ा दिल",
+      "summary": "एक शक्तिशाली शेर एक नन्हे चूहे को छोड़ देता है—और जानता है कि सबसे छोटा दोस्त भी सबसे बड़ा मददगार बन सकता है।",
+      "moral": "दया का कोई भी काम छोटा नहीं होता।",
+      "narrator_voice": "hi-IN-SwaraNeural",
+      "updated_at": "2026-12-10T21:10:46+00:00"
+    }
+  },
+  "characters": [
+    {
+      "id": 1,
+      "story_id": 1,
+      "name": "Leo the Lion",
+      "role": "Mighty yet kind-hearted lion",
+      "visual_description": "Large friendly cartoon lion with warm golden-amber fur, a fluffy scalloped rust-orange mane, cream-colored muzzle, expressive hazel-amber eyes, thick rounded eyebrows, big soft paws, and a tufted tail.",
+      "voice_style": "Deep, warm, playful rumble",
+      "created_at": "2026-12-10T21:10:46+00:00",
+      "updated_at": "2026-12-10T21:10:46+00:00"
+    },
+    {
+      "id": 2,
+      "story_id": 1,
+      "name": "Milo the Mouse",
+      "role": "Brave tiny field mouse",
+      "visual_description": "Tiny adorable cartoon gray field mouse (smaller than the lion's nose) with big round rosy-pink inner ears, bright sparkling dark eyes, delicate whiskers, a twitching pink nose, long curling tail, and a tiny bright crimson neckerchief tied around his neck.",
+      "voice_style": "Bright, cheerful, squeaky",
+      "created_at": "2026-12-10T21:10:46+00:00",
+      "updated_at": "2026-12-10T21:10:46+00:00"
+    }
+  ],
+  "master_scripts": {
+    "en": {
+      "id": 1,
+      "story_id": 1,
+      "lang": "en",
+      "version": 1,
+      "raw_text": "Deep in a sunny forest, a mighty lion named Leo napped under a shady tree. A playful little mouse named Milo scampered right across Leo's big fuzzy nose! Leo woke up and trapped Milo under his giant paw. Milo squeaked softly, 'Please let me go! One day I will help you too.' Leo chuckled at the tiny mouse and kindly set him free. A few days later, Leo got tangled in a hunter's thick rope net and roared for help. Hearing the roar, brave Milo raced back and chewed through the heavy ropes with his sharp little teeth. Snap! Leo leaped free, and the mighty lion and tiny mouse became best friends forever.",
+      "notes": "",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:10:46+00:00"
+    },
+    "es": {
+      "id": 3,
+      "story_id": 1,
+      "lang": "es",
+      "version": 1,
+      "raw_text": "En un bosque soleado, un gran león dormía bajo un árbol lleno de sombra. Un ratoncito juguetón corrió sin querer sobre la enorme nariz del león. El león despertó y atrapó al pequeño ratón bajo su gran pata. El ratoncito suplicó: '¡Por favor, déjame ir! Algún día yo también te ayudaré.' El león se rió con ternura y lo dejó libre. Días después, el león quedó atrapado en una red de cuerdas y rugió pidiendo ayuda. Al oírlo, el valiente ratón corrió y mordió las gruesas cuerdas con sus dientecitos afilados. ¡Crac! El león saltó libre, y desde ese día fueron los mejores amigos para siempre.",
+      "notes": "",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:10:46+00:00"
+    },
+    "hi": {
+      "id": 2,
+      "story_id": 1,
+      "lang": "hi",
+      "version": 1,
+      "raw_text": "घने सुनहरे जंगल में एक शक्तिशाली शेर छायादार पेड़ के नीचे सो रहा था। तभी एक नटखट नन्हा चूहा खेलते-खेलते शेर की बड़ी नाक पर चढ़ गया! शेर जाग गया और उसने अपने बड़े पंजे से चूहे को पकड़ लिया। नन्हे चूहे ने विनती की, 'कृपया मुझे छोड़ दो! एक दिन मैं भी तुम्हारी मदद करूँगा।' शेर को हँसी आ गई और उसने दया करके चूहे को जाने दिया। कुछ दिनों बाद शेर एक शिकारी के मोटे जाल में फँस गया और ज़ोर से दहाड़ा। दहाड़ सुनकर बहादुर चूहा दौड़ा आया और अपने तेज़ दाँतों से रस्सियाँ कुतर दीं। जाल टूट गया, शेर आज़ाद हो गया, और दोनों हमेशा के लिए पक्के दोस्त बन गए।",
+      "notes": "",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:10:46+00:00"
+    }
+  },
+  "languages": [
+    "en",
+    "es",
+    "hi"
+  ],
+  "scene_count": 8
+}

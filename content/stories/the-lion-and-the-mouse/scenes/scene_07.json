@@ -1,0 +1,484 @@
+{
+  "id": 7,
+  "story_id": 1,
+  "scene_number": 7,
+  "title": "Tiny Teeth to the Rescue",
+  "narrative_beat": "Hearing Leo's roar, brave Milo hurries to the net and nibbles fiercely through the thick rope knots.",
+  "setting": "Close on the rope net in the forest glade",
+  "mood": "heroic",
+  "camera_shot": "heroic close-up action shot",
+  "created_at": "2026-12-10T21:10:46+00:00",
+  "updated_at": "2026-12-10T21:10:46+00:00",
+  "characters": [
+    "Leo the Lion",
+    "Milo the Mouse"
+  ],
+  "scripts": {
+    "en": {
+      "id": 19,
+      "scene_id": 7,
+      "lang": "en",
+      "version": 1,
+      "script_type": "voiceover",
+      "narration_text": "Hearing his friend, the brave little mouse raced back and chewed through the thick ropes!",
+      "audio_script": "Hearing his friend, the brave little mouse raced back and chewed through the thick ropes!",
+      "delivery_notes": "Heroic, energetic pacing",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:10:46+00:00"
+    },
+    "es": {
+      "id": 21,
+      "scene_id": 7,
+      "lang": "es",
+      "version": 1,
+      "script_type": "voiceover",
+      "narration_text": "Al oír a su amigo, el valiente ratoncito corrió y mordió sin parar las gruesas cuerdas.",
+      "audio_script": "Al oír a su amigo, el valiente ratoncito corrió y mordió sin parar las gruesas cuerdas.",
+      "delivery_notes": "Heroic, energetic Spanish tone",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:10:46+00:00"
+    },
+    "hi": {
+      "id": 20,
+      "scene_id": 7,
+      "lang": "hi",
+      "version": 1,
+      "script_type": "voiceover",
+      "narration_text": "अपने दोस्त की आवाज़ सुनकर बहादुर चूहा दौड़ा आया और अपने तेज़ दाँतों से मोटी रस्सियाँ काट दीं!",
+      "audio_script": "अपने दोस्त की आवाज़ सुनकर बहादुर चूहा दौड़ा आया और अपने तेज़ दाँतों से मोटी रस्सियाँ काट दीं!",
+      "delivery_notes": "Heroic, triumphant energy",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:10:46+00:00"
+    }
+  },
+  "image_prompt": {
+    "id": 7,
+    "scene_id": 7,
+    "version": 1,
+    "prompt_text": "Heroic close-up comic-art action scene of determined tiny Milo the Mouse perched boldly on a thick braided rope of the hunter's net, crimson neckerchief streaming slightly, eyes narrowed with brave focus as he chews vigorously right through a big rope knot with frayed fibers snapping apart. Behind the net ropes, Leo the Lion watches in amazed gratitude with wide hopeful golden eyes. Energetic sunlit rim light highlighting tiny hero Milo.",
+    "negative_prompt": "text, words, letters, speech bubbles, captions, typography, watermark, signature, logo, frame border",
+    "aspect_ratio": "4:3",
+    "style_tags": "heroic, dynamic close-up, rescue",
+    "source_script_id": 19,
+    "is_active": 1,
+    "created_at": "2026-12-10T21:10:46+00:00"
+  },
+  "image": {
+    "id": 6,
+    "scene_id": 7,
+    "prompt_id": 7,
+    "version": 1,
+    "file_path": "assets/images/scene_07_v1.jpg",
+    "provider": "nano-banana",
+    "model": "nano-banana-3",
+    "width": 1152,
+    "height": 864,
+    "is_active": 1,
+    "created_at": "2026-12-10T21:13:46+00:00"
+  },
+  "audio": {
+    "en": {
+      "id": 19,
+      "scene_id": 7,
+      "lang": "en",
+      "script_id": 19,
+      "version": 1,
+      "voice": "en-US-AnaNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "file_path": "assets/audio/scene_07_en_v1.mp3",
+      "duration_ms": 5958,
+      "provider": "edge-tts",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:11:26+00:00",
+      "word_timings": [
+        {
+          "index": 0,
+          "display": "Hearing",
+          "spoken": "Hearing",
+          "start_ms": 103,
+          "end_ms": 555
+        },
+        {
+          "index": 1,
+          "display": "his",
+          "spoken": "his",
+          "start_ms": 569,
+          "end_ms": 795
+        },
+        {
+          "index": 2,
+          "display": "friend,",
+          "spoken": "friend",
+          "start_ms": 808,
+          "end_ms": 1287
+        },
+        {
+          "index": 3,
+          "display": "the",
+          "spoken": "the",
+          "start_ms": 1619,
+          "end_ms": 1752
+        },
+        {
+          "index": 4,
+          "display": "brave",
+          "spoken": "brave",
+          "start_ms": 1765,
+          "end_ms": 2204
+        },
+        {
+          "index": 5,
+          "display": "little",
+          "spoken": "little",
+          "start_ms": 2218,
+          "end_ms": 2524
+        },
+        {
+          "index": 6,
+          "display": "mouse",
+          "spoken": "mouse",
+          "start_ms": 2537,
+          "end_ms": 2936
+        },
+        {
+          "index": 7,
+          "display": "raced",
+          "spoken": "raced",
+          "start_ms": 2949,
+          "end_ms": 3335
+        },
+        {
+          "index": 8,
+          "display": "back",
+          "spoken": "back",
+          "start_ms": 3348,
+          "end_ms": 3694
+        },
+        {
+          "index": 9,
+          "display": "and",
+          "spoken": "and",
+          "start_ms": 3707,
+          "end_ms": 3880
+        },
+        {
+          "index": 10,
+          "display": "chewed",
+          "spoken": "chewed",
+          "start_ms": 3893,
+          "end_ms": 4279
+        },
+        {
+          "index": 11,
+          "display": "through",
+          "spoken": "through",
+          "start_ms": 4292,
+          "end_ms": 4531
+        },
+        {
+          "index": 12,
+          "display": "the",
+          "spoken": "the",
+          "start_ms": 4545,
+          "end_ms": 4665
+        },
+        {
+          "index": 13,
+          "display": "thick",
+          "spoken": "thick",
+          "start_ms": 4678,
+          "end_ms": 5010
+        },
+        {
+          "index": 14,
+          "display": "ropes!",
+          "spoken": "ropes",
+          "start_ms": 5023,
+          "end_ms": 5608
+        }
+      ]
+    },
+    "es": {
+      "id": 20,
+      "scene_id": 7,
+      "lang": "es",
+      "script_id": 21,
+      "version": 1,
+      "voice": "es-MX-DaliaNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "file_path": "assets/audio/scene_07_es_v1.mp3",
+      "duration_ms": 5785,
+      "provider": "edge-tts",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:11:27+00:00",
+      "word_timings": [
+        {
+          "index": 0,
+          "display": "Al",
+          "spoken": "Al",
+          "start_ms": 103,
+          "end_ms": 302
+        },
+        {
+          "index": 1,
+          "display": "oír",
+          "spoken": "oír",
+          "start_ms": 316,
+          "end_ms": 569
+        },
+        {
+          "index": 2,
+          "display": "a",
+          "spoken": "a",
+          "start_ms": 582,
+          "end_ms": 662
+        },
+        {
+          "index": 3,
+          "display": "su",
+          "spoken": "su",
+          "start_ms": 635,
+          "end_ms": 768
+        },
+        {
+          "index": 4,
+          "display": "amigo,",
+          "spoken": "amigo",
+          "start_ms": 781,
+          "end_ms": 1140
+        },
+        {
+          "index": 5,
+          "display": "el",
+          "spoken": "el",
+          "start_ms": 1486,
+          "end_ms": 1632
+        },
+        {
+          "index": 6,
+          "display": "valiente",
+          "spoken": "valiente",
+          "start_ms": 1646,
+          "end_ms": 2072
+        },
+        {
+          "index": 7,
+          "display": "ratoncito",
+          "spoken": "ratoncito",
+          "start_ms": 2085,
+          "end_ms": 2710
+        },
+        {
+          "index": 8,
+          "display": "corrió",
+          "spoken": "corrió",
+          "start_ms": 2723,
+          "end_ms": 3109
+        },
+        {
+          "index": 9,
+          "display": "y",
+          "spoken": "y",
+          "start_ms": 3122,
+          "end_ms": 3202
+        },
+        {
+          "index": 10,
+          "display": "mordió",
+          "spoken": "mordió",
+          "start_ms": 3215,
+          "end_ms": 3627
+        },
+        {
+          "index": 11,
+          "display": "sin",
+          "spoken": "sin",
+          "start_ms": 3640,
+          "end_ms": 3839
+        },
+        {
+          "index": 12,
+          "display": "parar",
+          "spoken": "parar",
+          "start_ms": 3853,
+          "end_ms": 4159
+        },
+        {
+          "index": 13,
+          "display": "las",
+          "spoken": "las",
+          "start_ms": 4172,
+          "end_ms": 4358
+        },
+        {
+          "index": 14,
+          "display": "gruesas",
+          "spoken": "gruesas",
+          "start_ms": 4372,
+          "end_ms": 4784
+        },
+        {
+          "index": 15,
+          "display": "cuerdas.",
+          "spoken": "cuerdas",
+          "start_ms": 4797,
+          "end_ms": 5435
+        }
+      ]
+    },
+    "hi": {
+      "id": 21,
+      "scene_id": 7,
+      "lang": "hi",
+      "script_id": 20,
+      "version": 1,
+      "voice": "hi-IN-SwaraNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "file_path": "assets/audio/scene_07_hi_v1.mp3",
+      "duration_ms": 7764,
+      "provider": "edge-tts",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:11:29+00:00",
+      "word_timings": [
+        {
+          "index": 0,
+          "display": "अपने",
+          "spoken": "अपने",
+          "start_ms": 100,
+          "end_ms": 565
+        },
+        {
+          "index": 1,
+          "display": "दोस्त",
+          "spoken": "दोस्त",
+          "start_ms": 579,
+          "end_ms": 991
+        },
+        {
+          "index": 2,
+          "display": "की",
+          "spoken": "की",
+          "start_ms": 1004,
+          "end_ms": 1257
+        },
+        {
+          "index": 3,
+          "display": "आवाज़",
+          "spoken": "आवाज़",
+          "start_ms": 1270,
+          "end_ms": 1722
+        },
+        {
+          "index": 4,
+          "display": "सुनकर",
+          "spoken": "सुनकर",
+          "start_ms": 1736,
+          "end_ms": 2175
+        },
+        {
+          "index": 5,
+          "display": "बहादुर",
+          "spoken": "बहादुर",
+          "start_ms": 2188,
+          "end_ms": 2720
+        },
+        {
+          "index": 6,
+          "display": "चूहा",
+          "spoken": "चूहा",
+          "start_ms": 2733,
+          "end_ms": 3119
+        },
+        {
+          "index": 7,
+          "display": "दौड़ा",
+          "spoken": "दौड़ा",
+          "start_ms": 3132,
+          "end_ms": 3597
+        },
+        {
+          "index": 8,
+          "display": "आया",
+          "spoken": "आया",
+          "start_ms": 3611,
+          "end_ms": 4023
+        },
+        {
+          "index": 9,
+          "display": "और",
+          "spoken": "और",
+          "start_ms": 4036,
+          "end_ms": 4289
+        },
+        {
+          "index": 10,
+          "display": "अपने",
+          "spoken": "अपने",
+          "start_ms": 4302,
+          "end_ms": 4674
+        },
+        {
+          "index": 11,
+          "display": "तेज़",
+          "spoken": "तेज़",
+          "start_ms": 4688,
+          "end_ms": 5047
+        },
+        {
+          "index": 12,
+          "display": "दाँतों",
+          "spoken": "दाँतों",
+          "start_ms": 5060,
+          "end_ms": 5512
+        },
+        {
+          "index": 13,
+          "display": "से",
+          "spoken": "से",
+          "start_ms": 5526,
+          "end_ms": 5699
+        },
+        {
+          "index": 14,
+          "display": "मोटी",
+          "spoken": "मोटी",
+          "start_ms": 5712,
+          "end_ms": 6138
+        },
+        {
+          "index": 15,
+          "display": "रस्सियाँ",
+          "spoken": "रस्सियाँ",
+          "start_ms": 6151,
+          "end_ms": 6670
+        },
+        {
+          "index": 16,
+          "display": "काट",
+          "spoken": "काट",
+          "start_ms": 6682,
+          "end_ms": 7001
+        },
+        {
+          "index": 17,
+          "display": "दीं!",
+          "spoken": "दीं",
+          "start_ms": 7015,
+          "end_ms": 7414
+        }
+      ]
+    }
+  },
+  "readiness": {
+    "prompt": "current",
+    "image": "current",
+    "audio": {
+      "en": "current",
+      "es": "current",
+      "hi": "current"
+    }
+  }
+}

@@ -1,0 +1,477 @@
+{
+  "id": 3,
+  "story_id": 1,
+  "scene_number": 3,
+  "title": "Caught by the Giant Paw",
+  "narrative_beat": "Leo wakes up startled and traps tiny trembling Milo under his giant paw.",
+  "setting": "Forest clearing under the oak tree, dramatic sunbeam",
+  "mood": "tense",
+  "camera_shot": "low-angle dynamic two-shot",
+  "created_at": "2026-12-10T21:10:46+00:00",
+  "updated_at": "2026-12-10T21:10:46+00:00",
+  "characters": [
+    "Leo the Lion",
+    "Milo the Mouse"
+  ],
+  "scripts": {
+    "en": {
+      "id": 7,
+      "scene_id": 3,
+      "lang": "en",
+      "version": 1,
+      "script_type": "voiceover",
+      "narration_text": "The lion woke up with a rumble and trapped the tiny mouse beneath his giant paw!",
+      "audio_script": "The lion woke up with a rumble and trapped the tiny mouse beneath his giant paw!",
+      "delivery_notes": "Dramatic but kid-safe suspense",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:10:46+00:00"
+    },
+    "es": {
+      "id": 9,
+      "scene_id": 3,
+      "lang": "es",
+      "version": 1,
+      "script_type": "voiceover",
+      "narration_text": "¡El león despertó con un gruñido y atrapó al pequeño ratón bajo su enorme pata!",
+      "audio_script": "¡El león despertó con un gruñido y atrapó al pequeño ratón bajo su enorme pata!",
+      "delivery_notes": "Dramatic kid-friendly suspense",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:10:46+00:00"
+    },
+    "hi": {
+      "id": 8,
+      "scene_id": 3,
+      "lang": "hi",
+      "version": 1,
+      "script_type": "voiceover",
+      "narration_text": "शेर गरजते हुए जाग गया और उसने नन्हे चूहे को अपने बड़े पंजे के नीचे पकड़ लिया!",
+      "audio_script": "शेर गरजते हुए जाग गया और उसने नन्हे चूहे को अपने बड़े पंजे के नीचे पकड़ लिया!",
+      "delivery_notes": "Exciting dramatic emphasis",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:10:46+00:00"
+    }
+  },
+  "image_prompt": {
+    "id": 3,
+    "scene_id": 3,
+    "version": 1,
+    "prompt_text": "Dynamic low-angle comic-art illustration showing huge Leo the Lion now awake and leaning forward with a startled, grumpy scowl and ruffled rust-orange mane. His massive golden paw gently pins tiny Milo the Mouse by the tail on the mossy ground. Tiny Milo in his red neckerchief looks up wide-eyed and startled, ears perked straight up, emphasizing the huge size contrast between the towering lion and tiny mouse. Dramatic warm forest backlight, floating dust puffs around the paw.",
+    "negative_prompt": "text, words, letters, speech bubbles, captions, typography, watermark, signature, logo, frame border",
+    "aspect_ratio": "4:3",
+    "style_tags": "dramatic, scale contrast, low-angle",
+    "source_script_id": 7,
+    "is_active": 1,
+    "created_at": "2026-12-10T21:10:46+00:00"
+  },
+  "image": {
+    "id": 5,
+    "scene_id": 3,
+    "prompt_id": 3,
+    "version": 1,
+    "file_path": "assets/images/scene_03_v1.jpg",
+    "provider": "nano-banana",
+    "model": "nano-banana-3",
+    "width": 1152,
+    "height": 864,
+    "is_active": 1,
+    "created_at": "2026-12-10T21:13:29+00:00"
+  },
+  "audio": {
+    "en": {
+      "id": 7,
+      "scene_id": 3,
+      "lang": "en",
+      "script_id": 7,
+      "version": 1,
+      "voice": "en-US-AnaNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "file_path": "assets/audio/scene_03_en_v1.mp3",
+      "duration_ms": 5826,
+      "provider": "edge-tts",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:11:05+00:00",
+      "word_timings": [
+        {
+          "index": 0,
+          "display": "The",
+          "spoken": "The",
+          "start_ms": 103,
+          "end_ms": 289
+        },
+        {
+          "index": 1,
+          "display": "lion",
+          "spoken": "lion",
+          "start_ms": 303,
+          "end_ms": 795
+        },
+        {
+          "index": 2,
+          "display": "woke",
+          "spoken": "woke",
+          "start_ms": 808,
+          "end_ms": 1087
+        },
+        {
+          "index": 3,
+          "display": "up",
+          "spoken": "up",
+          "start_ms": 1101,
+          "end_ms": 1340
+        },
+        {
+          "index": 4,
+          "display": "with",
+          "spoken": "with",
+          "start_ms": 1353,
+          "end_ms": 1526
+        },
+        {
+          "index": 5,
+          "display": "a",
+          "spoken": "a",
+          "start_ms": 1539,
+          "end_ms": 1619
+        },
+        {
+          "index": 6,
+          "display": "rumble",
+          "spoken": "rumble",
+          "start_ms": 1606,
+          "end_ms": 2218
+        },
+        {
+          "index": 7,
+          "display": "and",
+          "spoken": "and",
+          "start_ms": 2231,
+          "end_ms": 2377
+        },
+        {
+          "index": 8,
+          "display": "trapped",
+          "spoken": "trapped",
+          "start_ms": 2390,
+          "end_ms": 2855
+        },
+        {
+          "index": 9,
+          "display": "the",
+          "spoken": "the",
+          "start_ms": 2869,
+          "end_ms": 2975
+        },
+        {
+          "index": 10,
+          "display": "tiny",
+          "spoken": "tiny",
+          "start_ms": 2989,
+          "end_ms": 3415
+        },
+        {
+          "index": 11,
+          "display": "mouse",
+          "spoken": "mouse",
+          "start_ms": 3428,
+          "end_ms": 3854
+        },
+        {
+          "index": 12,
+          "display": "beneath",
+          "spoken": "beneath",
+          "start_ms": 3866,
+          "end_ms": 4292
+        },
+        {
+          "index": 13,
+          "display": "his",
+          "spoken": "his",
+          "start_ms": 4305,
+          "end_ms": 4544
+        },
+        {
+          "index": 14,
+          "display": "giant",
+          "spoken": "giant",
+          "start_ms": 4558,
+          "end_ms": 5077
+        },
+        {
+          "index": 15,
+          "display": "paw!",
+          "spoken": "paw",
+          "start_ms": 5090,
+          "end_ms": 5476
+        }
+      ]
+    },
+    "es": {
+      "id": 8,
+      "scene_id": 3,
+      "lang": "es",
+      "script_id": 9,
+      "version": 1,
+      "voice": "es-MX-DaliaNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "file_path": "assets/audio/scene_03_es_v1.mp3",
+      "duration_ms": 4842,
+      "provider": "edge-tts",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:11:06+00:00",
+      "word_timings": [
+        {
+          "index": 0,
+          "display": "¡El",
+          "spoken": "El",
+          "start_ms": 103,
+          "end_ms": 236
+        },
+        {
+          "index": 1,
+          "display": "león",
+          "spoken": "león",
+          "start_ms": 249,
+          "end_ms": 475
+        },
+        {
+          "index": 2,
+          "display": "despertó",
+          "spoken": "despertó",
+          "start_ms": 489,
+          "end_ms": 941
+        },
+        {
+          "index": 3,
+          "display": "con",
+          "spoken": "con",
+          "start_ms": 954,
+          "end_ms": 1114
+        },
+        {
+          "index": 4,
+          "display": "un",
+          "spoken": "un",
+          "start_ms": 1127,
+          "end_ms": 1220
+        },
+        {
+          "index": 5,
+          "display": "gruñido",
+          "spoken": "gruñido",
+          "start_ms": 1234,
+          "end_ms": 1713
+        },
+        {
+          "index": 6,
+          "display": "y",
+          "spoken": "y",
+          "start_ms": 1726,
+          "end_ms": 1846
+        },
+        {
+          "index": 7,
+          "display": "atrapó",
+          "spoken": "atrapó",
+          "start_ms": 1858,
+          "end_ms": 2257
+        },
+        {
+          "index": 8,
+          "display": "al",
+          "spoken": "al",
+          "start_ms": 2271,
+          "end_ms": 2404
+        },
+        {
+          "index": 9,
+          "display": "pequeño",
+          "spoken": "pequeño",
+          "start_ms": 2417,
+          "end_ms": 2843
+        },
+        {
+          "index": 10,
+          "display": "ratón",
+          "spoken": "ratón",
+          "start_ms": 2856,
+          "end_ms": 3228
+        },
+        {
+          "index": 11,
+          "display": "bajo",
+          "spoken": "bajo",
+          "start_ms": 3242,
+          "end_ms": 3481
+        },
+        {
+          "index": 12,
+          "display": "su",
+          "spoken": "su",
+          "start_ms": 3494,
+          "end_ms": 3640
+        },
+        {
+          "index": 13,
+          "display": "enorme",
+          "spoken": "enorme",
+          "start_ms": 3654,
+          "end_ms": 4080
+        },
+        {
+          "index": 14,
+          "display": "pata!",
+          "spoken": "pata",
+          "start_ms": 4093,
+          "end_ms": 4492
+        }
+      ]
+    },
+    "hi": {
+      "id": 9,
+      "scene_id": 3,
+      "lang": "hi",
+      "script_id": 8,
+      "version": 1,
+      "voice": "hi-IN-SwaraNeural",
+      "rate": "-6%",
+      "pitch": "+0Hz",
+      "file_path": "assets/audio/scene_03_hi_v1.mp3",
+      "duration_ms": 6913,
+      "provider": "edge-tts",
+      "is_active": 1,
+      "created_at": "2026-12-10T21:11:07+00:00",
+      "word_timings": [
+        {
+          "index": 0,
+          "display": "शेर",
+          "spoken": "शेर",
+          "start_ms": 100,
+          "end_ms": 632
+        },
+        {
+          "index": 1,
+          "display": "गरजते",
+          "spoken": "गरजते",
+          "start_ms": 645,
+          "end_ms": 1084
+        },
+        {
+          "index": 2,
+          "display": "हुए",
+          "spoken": "हुए",
+          "start_ms": 1097,
+          "end_ms": 1456
+        },
+        {
+          "index": 3,
+          "display": "जाग",
+          "spoken": "जाग",
+          "start_ms": 1470,
+          "end_ms": 1829
+        },
+        {
+          "index": 4,
+          "display": "गया",
+          "spoken": "गया",
+          "start_ms": 1842,
+          "end_ms": 2174
+        },
+        {
+          "index": 5,
+          "display": "और",
+          "spoken": "और",
+          "start_ms": 2188,
+          "end_ms": 2454
+        },
+        {
+          "index": 6,
+          "display": "उसने",
+          "spoken": "उसने",
+          "start_ms": 2467,
+          "end_ms": 2826
+        },
+        {
+          "index": 7,
+          "display": "नन्हे",
+          "spoken": "नन्हे",
+          "start_ms": 2839,
+          "end_ms": 3304
+        },
+        {
+          "index": 8,
+          "display": "चूहे",
+          "spoken": "चूहे",
+          "start_ms": 3318,
+          "end_ms": 3677
+        },
+        {
+          "index": 9,
+          "display": "को",
+          "spoken": "को",
+          "start_ms": 3690,
+          "end_ms": 3996
+        },
+        {
+          "index": 10,
+          "display": "अपने",
+          "spoken": "अपने",
+          "start_ms": 4010,
+          "end_ms": 4382
+        },
+        {
+          "index": 11,
+          "display": "बड़े",
+          "spoken": "बड़े",
+          "start_ms": 4395,
+          "end_ms": 4714
+        },
+        {
+          "index": 12,
+          "display": "पंजे",
+          "spoken": "पंजे",
+          "start_ms": 4728,
+          "end_ms": 5140
+        },
+        {
+          "index": 13,
+          "display": "के",
+          "spoken": "के",
+          "start_ms": 5153,
+          "end_ms": 5313
+        },
+        {
+          "index": 14,
+          "display": "नीचे",
+          "spoken": "नीचे",
+          "start_ms": 5326,
+          "end_ms": 5765
+        },
+        {
+          "index": 15,
+          "display": "पकड़",
+          "spoken": "पकड़",
+          "start_ms": 5778,
+          "end_ms": 6137
+        },
+        {
+          "index": 16,
+          "display": "लिया!",
+          "spoken": "लिया",
+          "start_ms": 6151,
+          "end_ms": 6563
+        }
+      ]
+    }
+  },
+  "readiness": {
+    "prompt": "current",
+    "image": "current",
+    "audio": {
+      "en": "current",
+      "es": "current",
+      "hi": "current"
+    }
+  }
+}

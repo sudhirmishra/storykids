@@ -1,0 +1,114 @@
+[
+  {
+    "index": 0,
+    "display": "¡Un",
+    "spoken": "Un",
+    "start_ms": 103,
+    "end_ms": 236
+  },
+  {
+    "index": 1,
+    "display": "ratoncito",
+    "spoken": "ratoncito",
+    "start_ms": 249,
+    "end_ms": 834
+  },
+  {
+    "index": 2,
+    "display": "juguetón",
+    "spoken": "juguetón",
+    "start_ms": 848,
+    "end_ms": 1287
+  },
+  {
+    "index": 3,
+    "display": "corrió",
+    "spoken": "corrió",
+    "start_ms": 1300,
+    "end_ms": 1632
+  },
+  {
+    "index": 4,
+    "display": "por",
+    "spoken": "por",
+    "start_ms": 1646,
+    "end_ms": 1819
+  },
+  {
+    "index": 5,
+    "display": "su",
+    "spoken": "su",
+    "start_ms": 1832,
+    "end_ms": 1938
+  },
+  {
+    "index": 6,
+    "display": "pata",
+    "spoken": "pata",
+    "start_ms": 1952,
+    "end_ms": 2338
+  },
+  {
+    "index": 7,
+    "display": "y",
+    "spoken": "y",
+    "start_ms": 2351,
+    "end_ms": 2431
+  },
+  {
+    "index": 8,
+    "display": "le",
+    "spoken": "le",
+    "start_ms": 2430,
+    "end_ms": 2563
+  },
+  {
+    "index": 9,
+    "display": "hizo",
+    "spoken": "hizo",
+    "start_ms": 2577,
+    "end_ms": 2816
+  },
+  {
+    "index": 10,
+    "display": "cosquillas",
+    "spoken": "cosquillas",
+    "start_ms": 2829,
+    "end_ms": 3494
+  },
+  {
+    "index": 11,
+    "display": "en",
+    "spoken": "en",
+    "start_ms": 3507,
+    "end_ms": 3600
+  },
+  {
+    "index": 12,
+    "display": "la",
+    "spoken": "la",
+    "start_ms": 3614,
+    "end_ms": 3707
+  },
+  {
+    "index": 13,
+    "display": "gran",
+    "spoken": "gran",
+    "start_ms": 3720,
+    "end_ms": 4026
+  },
+  {
+    "index": 14,
+    "display": "nariz",
+    "spoken": "nariz",
+    "start_ms": 4039,
+    "end_ms": 4425
+  },
+  {
+    "index": 15,
+    "display": "peluda!",
+    "spoken": "peluda",
+    "start_ms": 4438,
+    "end_ms": 4957
+  }
+]
