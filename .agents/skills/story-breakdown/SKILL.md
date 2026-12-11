@@ -15,7 +15,7 @@ Use this skill to transform a children's story idea, classic fable, or raw scrip
 
 1. **Picture-Book Pacing (Ages 4–7):** Split the story into **6 to 10 distinct visual beats** (scenes). Each scene must correspond to ONE clear, drawable visual moment.
 2. **Short, Read-Aloud Friendly Scripts:** Keep each scene's narration/dialogue to **1–3 punchy sentences (12–28 words)** so young readers can follow word-by-word karaoke highlighting and tap individual words comfortably on mobile screens.
-3. **Character Consistency Bible:** Define every recurring character with concrete, unmistakable visual traits (species, fur/coat color, eyes, size ratio, distinctive accessories or markings) so Nano Banana draws the exact same characters in every scene.
+3. **Character Consistency Bible & World Canon:** Always consult `content/world-bible.md` first! Reuse canonical real-forest settings, visual descriptions (fur/coat color, size ratio, signature accessories), good-habit traits, and per-language character names (`en`, `hi`, `es`, etc.) for any recurring animal. If introducing a new animal or forest, keep it consistent with the World Bible and update `content/world-bible.md`.
 4. **Art Style Bible:** Define a unified comic-art / children's picture-book look (palette, linework, lighting, texture) and explicitly forbid text inside illustrations.
 5. **Natural Multi-Language Adaptation:** Adapt (don't stiffly word-for-word translate) each scene script into all requested languages (default: `en`, `hi`, `es`) while keeping sentence structure rhythmic and kid-friendly.
 

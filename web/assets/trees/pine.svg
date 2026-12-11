@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640" role="img" aria-label="Himalayan Deodar Pine Tree of StoryKids">
+  <defs>
+    <radialGradient id="mountainGlow" cx="50%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0.92"/>
+      <stop offset="55%" stop-color="#fef3c7" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#fff9f0" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="pineBark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9e5a34"/>
+      <stop offset="50%" stop-color="#753d21"/>
+      <stop offset="100%" stop-color="#4e2613"/>
+    </linearGradient>
+
+    <linearGradient id="pineTierDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2e7d53"/>
+      <stop offset="100%" stop-color="#194d36"/>
+    </linearGradient>
+
+    <linearGradient id="pineTierMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#46a365"/>
+      <stop offset="100%" stop-color="#236642"/>
+    </linearGradient>
+
+    <linearGradient id="pineTierTop" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#84d168"/>
+      <stop offset="100%" stop-color="#358750"/>
+    </linearGradient>
+
+    <linearGradient id="alpineHill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8ac75a"/>
+      <stop offset="100%" stop-color="#417a36"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 1. CRISP MOUNTAIN SKY GLOW & SOFT PEAKS -->
+  <g id="sky-glow">
+    <ellipse cx="400" cy="276" rx="368" ry="264" fill="url(#mountainGlow)"/>
+    <!-- Soft misty Himalayan peaks in background -->
+    <g opacity="0.52" stroke="#9ec5db" stroke-width="2.5" stroke-linejoin="round">
+      <path d="M110,502 L222,356 L326,502 Z" fill="#cde6f5"/>
+      <path d="M474,502 L592,340 L702,502 Z" fill="#cde6f5"/>
+      <!-- Snowy peak caps -->
+      <path d="M222,356 L192,396 L212,390 L226,400 L248,392 Z" fill="#ffffff" stroke="none"/>
+      <path d="M592,340 L558,386 L582,378 L598,388 L622,382 Z" fill="#ffffff" stroke="none"/>
+    </g>
+  </g>
+
+  <!-- 2. FOREST MOSSY MOUND -->
+  <g id="ground">
+    <path d="M84,548 C184,502 292,492 400,492 C508,492 616,502 716,548 C728,554 724,570 708,574 C612,598 506,608 400,608 C294,608 188,598 92,574 C76,570 72,554 84,548 Z"
+          fill="url(#alpineHill)" stroke="#3e2618" stroke-width="4" stroke-linejoin="round"/>
+    <ellipse cx="400" cy="548" rx="188" ry="24" fill="#1b4222" opacity="0.36"/>
+  </g>
+
+  <!-- 3. STURDY WARM CINNAMON PINE TRUNK -->
+  <g id="trunk" stroke="#3e2618" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M342,552 C362,530 370,496 370,446 L430,446 C430,496 438,530 458,552 C434,560 416,554 400,544 C384,554 366,560 342,552 Z"
+          fill="url(#pineBark)"/>
+    <path d="M388,464 C388,492 384,518 376,538" fill="none" stroke="#452110" stroke-width="3" opacity="0.72"/>
+    <path d="M412,464 C412,492 416,518 424,538" fill="none" stroke="#452110" stroke-width="3" opacity="0.72"/>
+  </g>
+
+  <!-- 4. TIERED SCALLOPED EVERGREEN BOUGHS (BOTTOM TO TOP) -->
+  <g id="evergreen-tiers" stroke="#3e2618" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Tier 1 (Widest bottom bough skirt) -->
+    <path d="M400,296
+             C454,352 526,400 604,434
+             C586,466 544,474 510,456
+             C490,482 444,488 400,466
+             C356,488 310,482 290,456
+             C256,474 214,466 196,434
+             C274,400 346,352 400,296 Z"
+          fill="url(#pineTierDark)"/>
+
+    <!-- Tier 2 (Lower-mid bough) -->
+    <path d="M400,214
+             C448,270 510,318 574,350
+             C556,380 516,386 486,368
+             C468,392 432,396 400,378
+             C368,396 332,392 314,368
+             C284,386 244,380 226,350
+             C290,318 352,270 400,214 Z"
+          fill="url(#pineTierMid)"/>
+
+    <!-- Tier 3 (Upper-mid bough) -->
+    <path d="M400,136
+             C440,188 490,232 540,264
+             C522,292 486,296 462,280
+             C446,302 420,306 400,290
+             C380,306 354,302 338,280
+             C314,296 278,292 260,264
+             C310,232 360,188 400,136 Z"
+          fill="url(#pineTierMid)"/>
+
+    <!-- Tier 4 (Sunlit crown spire!) -->
+    <path d="M400,66
+             C430,112 466,154 504,184
+             C488,208 458,212 436,198
+             C424,214 410,218 400,206
+             C390,218 376,214 364,198
+             C342,212 312,208 296,184
+             C334,154 370,112 400,66 Z"
+          fill="url(#pineTierTop)"/>
+
+    <!-- Golden mountain sunlight streaks along left sunlit face -->
+    <g fill="#b9e970" stroke="none" opacity="0.58">
+      <path d="M396,86 C374,122 346,154 316,180 C342,188 364,180 384,162 Z"/>
+      <path d="M394,162 C362,198 326,232 284,260 C314,270 342,262 368,242 Z"/>
+      <path d="M392,244 C352,282 308,318 254,348 C288,358 322,350 356,326 Z"/>
+      <path d="M390,334 C344,372 292,406 226,434 C264,446 306,438 344,412 Z"/>
+    </g>
+  </g>
+
+  <!-- 5. STORYBOOK DETAILS: PINECONES & COZY FOREST TOADSTOOLS -->
+  <g id="details-and-critters" stroke="#3e2618" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Hanging warm brown pinecones -->
+    <g fill="#a16032" stroke-width="2.4">
+      <ellipse cx="308" cy="396" rx="8" ry="12" transform="rotate(10 308 396)"/>
+      <ellipse cx="496" cy="388" rx="8" ry="12" transform="rotate(-10 496 388)"/>
+      <ellipse cx="338" cy="306" rx="7" ry="10.5" transform="rotate(8 338 306)"/>
+      <ellipse cx="468" cy="298" rx="7" ry="10.5" transform="rotate(-8 468 298)"/>
+      <ellipse cx="258" cy="472" rx="8.5" ry="12.5" transform="rotate(12 258 472)"/>
+      <ellipse cx="542" cy="472" rx="8.5" ry="12.5" transform="rotate(-12 542 472)"/>
+    </g>
+
+    <!-- Cozy spotted storybook toadstools at tree roots -->
+    <g transform="translate(284, 548)">
+      <path d="M-8,12 C-8,-2 -6,-10 0,-10 C6,-10 8,-2 8,12 Z" fill="#fff5d6" stroke-width="2.8"/>
+      <path d="M-22,-4 C-22,-22 22,-22 22,-4 C12,0 -12,0 -22,-4 Z" fill="#ff6b6b" stroke-width="3"/>
+      <circle cx="-9" cy="-10" r="3" fill="#fff9f0" stroke="none"/>
+      <circle cx="4" cy="-14" r="3.5" fill="#fff9f0" stroke="none"/>
+      <circle cx="12" cy="-7" r="2.5" fill="#fff9f0" stroke="none"/>
+    </g>
+    <g transform="translate(318, 558) scale(0.72)">
+      <path d="M-8,12 C-8,-2 -6,-10 0,-10 C6,-10 8,-2 8,12 Z" fill="#fff5d6" stroke-width="2.8"/>
+      <path d="M-22,-4 C-22,-22 22,-22 22,-4 C12,0 -12,0 -22,-4 Z" fill="#ff9f1c" stroke-width="3"/>
+      <circle cx="-8" cy="-10" r="3" fill="#fff9f0" stroke="none"/>
+      <circle cx="7" cy="-12" r="3.2" fill="#fff9f0" stroke="none"/>
+    </g>
+    <g transform="translate(508, 550) scale(0.85)">
+      <path d="M-8,12 C-8,-2 -6,-10 0,-10 C6,-10 8,-2 8,12 Z" fill="#fff5d6" stroke-width="2.8"/>
+      <path d="M-22,-4 C-22,-22 22,-22 22,-4 C12,0 -12,0 -22,-4 Z" fill="#ff6b6b" stroke-width="3"/>
+      <circle cx="-7" cy="-11" r="3" fill="#fff9f0" stroke="none"/>
+      <circle cx="9" cy="-9" r="3" fill="#fff9f0" stroke="none"/>
+    </g>
+  </g>
+</svg>

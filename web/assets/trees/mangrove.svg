@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640" role="img" aria-label="Sundarbans Mangrove Tree of StoryKids">
+  <defs>
+    <!-- Soft tropical teal-gold glow -->
+    <radialGradient id="mangroveGlow" cx="50%" cy="40%" r="48%">
+      <stop offset="0%" stop-color="#d7f9f1" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#fef3c7" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#fff9f0" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Tidal creek water gradient -->
+    <linearGradient id="creekWater" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="35%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+
+    <!-- Mangrove bark gradient -->
+    <linearGradient id="mangroveBark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9e6d46"/>
+      <stop offset="48%" stop-color="#7c5032"/>
+      <stop offset="100%" stop-color="#53331e"/>
+    </linearGradient>
+
+    <!-- Rich glossy mangrove foliage -->
+    <linearGradient id="mangroveBack" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1f6b4b"/>
+      <stop offset="100%" stop-color="#124532"/>
+    </linearGradient>
+    <linearGradient id="mangroveMid" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#34b378"/>
+      <stop offset="55%" stop-color="#1f8a5b"/>
+      <stop offset="100%" stop-color="#146342"/>
+    </linearGradient>
+    <linearGradient id="mangroveSun" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a7e96e"/>
+      <stop offset="100%" stop-color="#48c47a"/>
+    </linearGradient>
+
+    <radialGradient id="firefly" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff9c4" stop-opacity="1"/>
+      <stop offset="45%" stop-color="#fde047" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#ff9f1c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- 1. SOFT SKY & MIST GLOW -->
+  <g id="sky-glow">
+    <ellipse cx="400" cy="270" rx="368" ry="260" fill="url(#mangroveGlow)"/>
+    <g fill="#fffdf7" stroke="#dbece6" stroke-width="2.5" opacity="0.88">
+      <path d="M98,116 C98,101 112,91 128,94 C136,80 156,79 168,90 C182,87 195,97 194,111 C203,115 205,125 198,131 L112,131 C102,131 98,124 98,116 Z"/>
+      <path d="M604,124 C604,111 616,102 630,104 C638,91 657,90 668,101 C681,98 693,108 692,121 C699,125 700,134 693,139 L616,139 C608,139 604,132 604,124 Z"/>
+    </g>
+  </g>
+
+  <!-- 2. SUNDARBANS EMERALD TIDAL CREEK & MUDDY BANK -->
+  <g id="water-and-bank">
+    <!-- Tidal creek pool -->
+    <path d="M74,536 C168,494 282,482 400,484 C520,486 634,498 728,538 C742,544 738,564 720,570 C624,600 512,612 400,612 C288,612 176,600 82,570 C64,564 60,544 74,536 Z"
+          fill="url(#creekWater)" stroke="#3e2618" stroke-width="4.2" stroke-linejoin="round"/>
+    <!-- Soft grassy bank lip at back of water -->
+    <path d="M124,508 C220,480 314,474 404,474 C494,474 584,482 676,508 C652,516 544,510 400,510 C258,510 152,516 124,508 Z"
+          fill="#62a844" stroke="#3e2618" stroke-width="3.5" stroke-linejoin="round"/>
+    <!-- Shimmering water reflection bands -->
+    <g fill="#99f6e4" opacity="0.45">
+      <ellipse cx="235" cy="542" rx="54" ry="7"/>
+      <ellipse cx="568" cy="552" rx="60" ry="8"/>
+      <ellipse cx="404" cy="580" rx="88" ry="8"/>
+    </g>
+    <!-- Water reflection shadow under roots -->
+    <ellipse cx="400" cy="534" rx="196" ry="24" fill="#0b4f4a" opacity="0.38"/>
+  </g>
+
+  <!-- 3. BACK SHADOW CANOPY -->
+  <g id="back-canopy" stroke="#3e2618" stroke-width="4.5" stroke-linejoin="round">
+    <path d="M168,308 C126,294 116,240 150,210 C158,158 212,126 266,140 C296,94 366,78 418,98 C472,76 542,98 566,148 C620,138 672,174 666,226 C696,252 686,304 640,316 C612,346 558,354 516,336 C474,356 416,356 376,340 C334,358 278,354 240,332 C202,346 178,332 168,308 Z"
+          fill="url(#mangroveBack)"/>
+  </g>
+
+  <!-- 4. ICONIC ARCHING MANGROVE STILT ROOTS & TRUNK -->
+  <g id="trunk-and-stilt-roots" stroke="#3e2618" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Back arching stilt roots dipping into water -->
+    <g fill="none" stroke="#53331e" stroke-width="14">
+      <path d="M352,410 C292,422 252,464 238,534"/>
+      <path d="M376,426 C336,448 314,484 306,542"/>
+      <path d="M432,426 C472,448 494,484 502,542"/>
+      <path d="M454,408 C514,422 552,464 566,534"/>
+    </g>
+    <g fill="none" stroke="#3e2618" stroke-width="4">
+      <path d="M348,404 C286,418 246,462 232,534"/>
+      <path d="M356,416 C298,428 260,468 244,534"/>
+      <path d="M458,404 C518,418 558,462 572,534"/>
+      <path d="M450,416 C508,428 544,468 560,534"/>
+    </g>
+
+    <!-- Main sculpted mangrove trunk & upper branches -->
+    <path d="M356,446
+             C364,402 358,360 332,330
+             C298,298 250,290 212,268
+             C230,256 262,262 298,278
+             C328,290 352,302 370,314
+             C368,274 362,238 350,206
+             C372,208 388,236 398,272
+             C416,238 434,210 454,198
+             C464,224 456,262 444,296
+             C474,284 514,274 558,266
+             C586,262 608,268 622,282
+             C586,298 542,306 498,328
+             C466,346 446,386 446,444
+             C428,452 378,454 356,446 Z"
+          fill="url(#mangroveBark)" stroke-width="5"/>
+
+    <!-- Foreground dramatic arching prop roots (the Sundarbans signature!) -->
+    <g stroke-width="4.5" fill="url(#mangroveBark)">
+      <!-- Far left arch -->
+      <path d="M366,408 C294,402 224,436 184,532 L202,534 C240,454 298,424 366,426 Z"/>
+      <!-- Mid left arch -->
+      <path d="M376,424 C324,442 282,482 266,548 L284,550 C300,492 336,458 382,440 Z"/>
+      <!-- Center-left pillar root -->
+      <path d="M388,434 C368,472 358,508 352,556 L370,556 C376,512 384,478 400,442 Z"/>
+      <!-- Center-right pillar root -->
+      <path d="M412,434 C432,472 442,508 448,556 L430,556 C424,512 416,478 402,442 Z"/>
+      <!-- Mid right arch -->
+      <path d="M426,424 C478,442 520,482 536,548 L518,550 C502,492 466,458 420,440 Z"/>
+      <!-- Far right arch -->
+      <path d="M436,408 C508,402 578,436 618,532 L600,534 C562,454 504,424 436,426 Z"/>
+    </g>
+
+    <!-- Soft water ripple rings around each submerged root tip -->
+    <g fill="none" stroke="#ccfbf1" stroke-width="2.6" opacity="0.85">
+      <ellipse cx="193" cy="534" rx="18" ry="5"/>
+      <ellipse cx="275" cy="550" rx="19" ry="5.5"/>
+      <ellipse cx="361" cy="557" rx="18" ry="5"/>
+      <ellipse cx="439" cy="557" rx="18" ry="5"/>
+      <ellipse cx="527" cy="550" rx="19" ry="5.5"/>
+      <ellipse cx="609" cy="534" rx="18" ry="5"/>
+    </g>
+  </g>
+
+  <!-- 5. LUSH GLOSSY MANGROVE CANOPY -->
+  <g id="mid-canopy" stroke="#3e2618" stroke-width="4.5" stroke-linejoin="round">
+    <!-- Left foliage cloud -->
+    <path d="M148,272 C116,256 116,204 150,186 C158,144 206,120 248,138 C276,118 320,132 332,168 C360,180 368,224 344,254 C334,288 290,306 254,292 C226,312 178,306 162,284 C154,282 150,278 148,272 Z"
+          fill="url(#mangroveMid)"/>
+    <!-- Right foliage cloud -->
+    <path d="M478,260 C458,226 470,178 506,166 C524,130 572,118 604,142 C644,132 684,164 680,206 C706,226 700,274 664,288 C646,314 600,320 568,298 C536,314 490,298 478,260 Z"
+          fill="url(#mangroveMid)"/>
+    <!-- Central dome canopy -->
+    <path d="M254,226 C226,202 228,154 262,134 C272,88 324,62 370,82 C402,52 462,56 488,92 C536,78 580,114 576,160 C606,184 598,234 560,252 C540,286 492,296 456,278 C426,298 378,298 348,278 C312,294 268,276 254,226 Z"
+          fill="url(#mangroveMid)"/>
+    <!-- Foreground cozy leaf clusters -->
+    <path d="M300,284 C284,264 292,232 318,226 C334,206 368,208 384,228 C404,226 420,248 412,272 C406,296 376,308 352,296 C330,306 308,298 300,284 Z"
+          fill="url(#mangroveSun)"/>
+  </g>
+
+  <!-- 6. SUNLIT HIGHLIGHTS -->
+  <g id="sunlit-highlights">
+    <path d="M282,138 C292,102 332,82 368,98 C394,72 444,76 464,108 C498,98 532,124 528,156 C492,140 452,142 422,158 C390,138 344,136 308,152 Z"
+          fill="url(#mangroveSun)" opacity="0.88"/>
+    <path d="M164,190 C172,158 206,140 238,154 C258,142 288,150 296,174 C268,168 238,174 214,188 Z"
+          fill="url(#mangroveSun)" opacity="0.75"/>
+    <path d="M524,172 C538,144 574,136 598,154 C628,146 656,168 656,196 C628,184 600,182 574,194 Z"
+          fill="url(#mangroveSun)" opacity="0.75"/>
+  </g>
+
+  <!-- 7. SUNDARBANS DETAILS: KINGFISHER, LOTUS PAD, FIREFLIES -->
+  <g id="details-and-critters">
+    <!-- Floating lily pad & pink lotus flower on water -->
+    <g transform="translate(158, 566)">
+      <path d="M-32,0 C-32,-11 -16,-17 4,-16 C22,-15 34,-8 34,2 C34,11 18,16 -2,16 C-18,16 -28,11 -31,5 L-6,2 Z"
+            fill="#48bb52" stroke="#3e2618" stroke-width="2.8" stroke-linejoin="round"/>
+      <!-- Pink lotus bloom -->
+      <path d="M0,-4 C-10,-18 -4,-28 0,-22 C4,-28 10,-18 0,-4 Z" fill="#ff85a1" stroke="#3e2618" stroke-width="2.2"/>
+      <path d="M-2,-3 C-18,-10 -20,-20 -8,-16 Z" fill="#ffb3c6" stroke="#3e2618" stroke-width="2.2"/>
+      <path d="M2,-3 C18,-10 20,-20 8,-16 Z" fill="#ffb3c6" stroke="#3e2618" stroke-width="2.2"/>
+      <circle cx="0" cy="-7" r="3" fill="#fde047"/>
+    </g>
+
+    <!-- Bright blue & orange Sundarbans Kingfisher perched on right arch root -->
+    <g id="kingfisher" transform="translate(556, 444)">
+      <path d="M-12,10 L-24,18 L-18,6 Z" fill="#0369a1" stroke="#3e2618" stroke-width="2.3" stroke-linejoin="round"/>
+      <ellipse cx="0" cy="6" rx="13" ry="11" fill="#0ea5e9" stroke="#3e2618" stroke-width="2.6"/>
+      <path d="M-5,10 C0,17 11,16 12,8 C6,10 0,9 -5,10 Z" fill="#ff8a24"/>
+      <path d="M-8,4 C-2,-2 7,0 8,8 C2,10 -5,9 -8,4 Z" fill="#0284c7" stroke="#3e2618" stroke-width="2"/>
+      <!-- Long signature kingfisher beak -->
+      <path d="M12,1 L29,4 L12,7 Z" fill="#3e2618" stroke="#3e2618" stroke-width="1.8" stroke-linejoin="round"/>
+      <circle cx="6" cy="2" r="2.2" fill="#222634"/>
+      <circle cx="6.8" cy="1.2" r="0.8" fill="#ffffff"/>
+    </g>
+
+    <!-- Glowing Sundarbans fireflies -->
+    <g>
+      <circle cx="170" cy="368" r="16" fill="url(#firefly)"/>
+      <circle cx="170" cy="368" r="3.2" fill="#fffef0"/>
+      <circle cx="642" cy="348" r="15" fill="url(#firefly)"/>
+      <circle cx="642" cy="348" r="3" fill="#fffef0"/>
+      <circle cx="322" cy="388" r="13" fill="url(#firefly)"/>
+      <circle cx="322" cy="388" r="2.6" fill="#fffef0"/>
+      <circle cx="480" cy="382" r="14" fill="url(#firefly)"/>
+      <circle cx="480" cy="382" r="2.8" fill="#fffef0"/>
+    </g>
+  </g>
+</svg>

@@ -14,7 +14,7 @@ Use this skill to craft cohesive, expressive, **strictly text-free** comic-art p
 
 1. **Zero Text Policy (Mandatory):** Never ask for speech bubbles, sound-effect words ("ROAR!", "SNAP!"), signs, titles, or comic borders. Always reinforce in the prompt: *"No text, no words, no letters, no speech bubbles, no borders."*
 2. **Comic-Art Picture-Book Look:** Describe crisp expressive ink outlines, vibrant storybook gouache/watercolor fills, warm rim lighting, readable silhouettes, and exaggerated kid-friendly facial expressions.
-3. **Strict Character Consistency:** Reference the exact visual traits from `story.json` -> `characters` (colors, proportions, mane shape, whiskers, size contrast) in every scene where those characters appear.
+3. **Strict Character & World Consistency:** Reference the exact visual traits from `story.json` -> `characters`, `content/world-bible.md`, and the ready-to-use tables in `content/prompt-sheets.md` (colors, proportions, mane shape, signature accessories, forest lighting/palette) in every scene where those characters appear.
 4. **Cinematic Variety:** Vary camera angles across consecutive scenes (`wide establishing shot`, `low-angle heroic shot`, `close-up reaction`, `over-the-shoulder`, `dynamic diagonal action shot`) so flipping scenes feels like reading a great graphic novel.
 5. **4:3 Landscape Framing:** Compose subjects comfortably inside a `4:3` frame with clean focal points that read clearly even on a small phone screen.
 
