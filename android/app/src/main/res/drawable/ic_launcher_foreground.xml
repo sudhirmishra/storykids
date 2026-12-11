@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Warm rising sun above an open storybook -->
+    <path
+        android:fillColor="#FDE047"
+        android:pathData="M54,28 A13,13 0 1,1 53.99,28 Z" />
+    <!-- Left open book page -->
+    <path
+        android:fillColor="#FFF9F0"
+        android:pathData="M24,49 C34,45 45,47 54,53 L54,78 C45,73 34,72 24,75 Z" />
+    <!-- Right open book page -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M84,49 C74,45 63,47 54,53 L54,78 C63,73 74,72 84,75 Z" />
+    <!-- Center book spine accent -->
+    <path
+        android:fillColor="#14B8A6"
+        android:pathData="M52.5,52 L55.5,52 L55.5,79 L52.5,79 Z" />
+</vector>

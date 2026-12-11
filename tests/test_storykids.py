@@ -212,6 +212,28 @@ class TestStoryKidsCMS(unittest.TestCase):
             server.shutdown()
             server.server_close()
 
+    def test_sync_android_assets(self) -> None:
+        import importlib.util
+
+        script_path = Path(__file__).resolve().parent.parent / "scripts" / "sync-android-assets.py"
+        spec = importlib.util.spec_from_file_location("sync_android_assets", script_path)
+        assert spec and spec.loader
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_path = Path(tmp)
+            missing_dist = tmp_path / "missing_dist"
+            with self.assertRaises(FileNotFoundError):
+                mod.sync_android_assets(missing_dist, tmp_path / "out_assets")
+
+            out_assets = tmp_path / "android_assets"
+            summary = mod.sync_android_assets(DEFAULT_DIST_DIR, out_assets)
+            self.assertGreaterEqual(summary["stories"], 2)
+            self.assertTrue((out_assets / "data" / "catalog.json").is_file())
+            self.assertTrue((out_assets / "data" / "stories" / "the-lion-and-the-mouse.json").is_file())
+            self.assertGreater(summary["asset_files"], 10)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -7,3 +7,16 @@ cms/storykids.db-journal
 cms/storykids.db-wal
 cms/storykids.db-shm
 dist/
+
+# Android build & generated synced assets
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+android/*.iml
+android/*.jks
+android/*.p12
+android/*.keystore
+android/app/src/main/assets/data/
+android/app/src/main/assets/assets/

@@ -1,0 +1,219 @@
+name: Build & Release Android APK
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "android/**"
+      - "cms/**"
+      - "content/**"
+      - "scripts/sync-android-assets.py"
+      - ".github/workflows/android-release.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: "android-release-${{ github.ref }}"
+  cancel-in-progress: false
+
+jobs:
+  build-android-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code (SHA-256 compatible)
+        run: |
+          git init --object-format=sha256
+          git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          git fetch --depth 1 origin "${{ github.ref }}"
+          git checkout FETCH_HEAD
+
+      - name: Compute UTC Date-Time Release Version
+        id: version
+        run: |
+          UTC_STAMP="$(date -u +%Y.%m.%d-%H%M%S)"
+          EPOCH_SEC="$(date -u +%s)"
+          VERSION_CODE="$(( EPOCH_SEC - 1700000000 ))"
+          if [[ "${VERSION_CODE}" -lt 1 ]]; then
+            VERSION_CODE=1
+          fi
+
+          if [[ "${GITHUB_REF_TYPE}" == "tag" ]]; then
+            RELEASE_TAG="${GITHUB_REF_NAME}"
+          else
+            RELEASE_TAG="v${UTC_STAMP}"
+          fi
+
+          VERSION_NAME="${RELEASE_TAG#v}"
+
+          {
+            echo "release_tag=${RELEASE_TAG}"
+            echo "version_name=${VERSION_NAME}"
+            echo "version_code=${VERSION_CODE}"
+            echo "utc_stamp=${UTC_STAMP}"
+          } >> "${GITHUB_OUTPUT}"
+
+          echo "Release Tag : ${RELEASE_TAG}"
+          echo "Version Name: ${VERSION_NAME}"
+          echo "Version Code: ${VERSION_CODE}"
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build StoryKids CMS Output & Sync Android Assets
+        run: |
+          pip install Pillow
+          python -m cms build
+          python -m unittest discover -s tests -v
+          python scripts/sync-android-assets.py
+
+      - name: Setup Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.11.1"
+
+      - name: Prepare APK Signing Keystore
+        id: signing
+        env:
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          KEYSTORE_PATH="${RUNNER_TEMP}/storykids-release.p12"
+          if [[ -n "${ANDROID_KEYSTORE_BASE64}" && -n "${ANDROID_KEYSTORE_PASSWORD}" && -n "${ANDROID_KEY_ALIAS}" && -n "${ANDROID_KEY_PASSWORD}" ]]; then
+            printf '%s' "${ANDROID_KEYSTORE_BASE64}" | base64 --decode > "${KEYSTORE_PATH}"
+            echo "keystore_file=${KEYSTORE_PATH}" >> "${GITHUB_OUTPUT}"
+            echo "signing_mode=release-keystore" >> "${GITHUB_OUTPUT}"
+            echo "Using configured release keystore from GitHub Secrets."
+          else
+            FALLBACK_PASS="storykids-ci-signing-key"
+            keytool -genkeypair \
+              -v \
+              -storetype PKCS12 \
+              -keystore "${KEYSTORE_PATH}" \
+              -storepass "${FALLBACK_PASS}" \
+              -keypass "${FALLBACK_PASS}" \
+              -alias "storykids" \
+              -keyalg RSA \
+              -keysize 2048 \
+              -validity 10000 \
+              -dname "CN=StoryKids CI, OU=Mobile, O=StoryKids, L=Internet, S=NA, C=US" >/dev/null 2>&1
+            echo "keystore_file=${KEYSTORE_PATH}" >> "${GITHUB_OUTPUT}"
+            echo "signing_mode=ci-fallback" >> "${GITHUB_OUTPUT}"
+            echo "ANDROID_KEYSTORE_* secrets not configured; generated fallback PKCS12 signing key for installable APK."
+          fi
+
+      - name: Run Android Unit Tests
+        run: gradle -p android testDebugUnitTest --stacktrace
+
+      - name: Build Signed Release APK
+        env:
+          SIGNING_MODE: ${{ steps.signing.outputs.signing_mode }}
+          KEYSTORE_FILE: ${{ steps.signing.outputs.keystore_file }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+          VERSION_NAME: ${{ steps.version.outputs.version_name }}
+          VERSION_CODE: ${{ steps.version.outputs.version_code }}
+        run: |
+          if [[ "${SIGNING_MODE}" == "release-keystore" ]]; then
+            KS_PASS="${ANDROID_KEYSTORE_PASSWORD}"
+            K_ALIAS="${ANDROID_KEY_ALIAS}"
+            K_PASS="${ANDROID_KEY_PASSWORD}"
+          else
+            KS_PASS="storykids-ci-signing-key"
+            K_ALIAS="storykids"
+            K_PASS="storykids-ci-signing-key"
+          fi
+
+          gradle -p android assembleRelease --stacktrace \
+            "-PstorykidsVersionName=${VERSION_NAME}" \
+            "-PstorykidsVersionCode=${VERSION_CODE}" \
+            "-PstorykidsKeystoreFile=${KEYSTORE_FILE}" \
+            "-PstorykidsKeystorePassword=${KS_PASS}" \
+            "-PstorykidsKeyAlias=${K_ALIAS}" \
+            "-PstorykidsKeyPassword=${K_PASS}"
+
+      - name: Package & Verify Release APK
+        env:
+          RELEASE_TAG: ${{ steps.version.outputs.release_tag }}
+        run: |
+          SRC_APK="android/app/build/outputs/apk/release/app-release.apk"
+          if [[ ! -f "${SRC_APK}" ]]; then
+            echo "Expected release APK not found at ${SRC_APK}" >&2
+            exit 1
+          fi
+
+          mkdir -p release-artifacts
+          OUT_APK="release-artifacts/storykids-${RELEASE_TAG}.apk"
+          cp "${SRC_APK}" "${OUT_APK}"
+
+          APKSIGNER="$(find "${ANDROID_HOME}/build-tools" -name apksigner | sort -V | tail -n 1 || true)"
+          if [[ -n "${APKSIGNER}" ]]; then
+            "${APKSIGNER}" verify --print-certs "${OUT_APK}"
+          fi
+
+          (cd release-artifacts && sha256sum "storykids-${RELEASE_TAG}.apk" > "storykids-${RELEASE_TAG}.apk.sha256")
+          ls -lh release-artifacts/
+
+      - name: Upload APK Workflow Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: storykids-android-${{ steps.version.outputs.release_tag }}
+          path: release-artifacts/*
+          if-no-files-found: error
+
+      - name: Publish GitHub Release
+        if: github.event_name == 'workflow_dispatch' || github.ref_type == 'tag'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RELEASE_TAG: ${{ steps.version.outputs.release_tag }}
+          VERSION_NAME: ${{ steps.version.outputs.version_name }}
+          VERSION_CODE: ${{ steps.version.outputs.version_code }}
+          SIGNING_MODE: ${{ steps.signing.outputs.signing_mode }}
+        run: |
+          APK_FILE="release-artifacts/storykids-${RELEASE_TAG}.apk"
+          SHA_FILE="release-artifacts/storykids-${RELEASE_TAG}.apk.sha256"
+
+          SIGNING_NOTE="Signed with project release keystore."
+          if [[ "${SIGNING_MODE}" != "release-keystore" ]]; then
+            SIGNING_NOTE="Signed with CI fallback keystore (uninstall any prior build signed with a different key before installing, or configure \`ANDROID_KEYSTORE_*\` secrets for seamless upgrades)."
+          fi
+
+          NOTES="$(cat <<EOF
+          ## StoryKids Native Android Release (${RELEASE_TAG})
+
+          - **Version Name:** \`${VERSION_NAME}\`
+          - **Version Code:** \`${VERSION_CODE}\`
+          - **Commit:** \`${GITHUB_SHA::12}\`
+          - **Signing:** ${SIGNING_NOTE}
+
+          ### Included Stories
+          All published StoryKids picture books (artwork, multi-language captions, and offline narration audio) are bundled inside the APK.
+          EOF
+          )"
+
+          if gh release view "${RELEASE_TAG}" >/dev/null 2>&1; then
+            gh release upload "${RELEASE_TAG}" "${APK_FILE}" "${SHA_FILE}" --clobber
+          elif [[ "${GITHUB_REF_TYPE}" == "tag" ]]; then
+            gh release create "${RELEASE_TAG}" "${APK_FILE}" "${SHA_FILE}" \
+              --title "StoryKids ${RELEASE_TAG}" \
+              --notes "${NOTES}"
+          else
+            gh release create "${RELEASE_TAG}" "${APK_FILE}" "${SHA_FILE}" \
+              --target "${GITHUB_REF_NAME}" \
+              --title "StoryKids ${RELEASE_TAG}" \
+              --notes "${NOTES}"
+          fi
