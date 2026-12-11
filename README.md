@@ -1,6 +1,6 @@
 # StoryKids — Interactive Multi-Language Picture Books
 
-**Live Website:** [https://sudhirmishra.github.io/storykids/](https://sudhirmishra.github.io/storykids/) · **Repository:** [github.com/sudhirmishra/storykids](https://github.com/sudhirmishra/storykids) · **Deployments:** [GitHub Actions](https://github.com/sudhirmishra/storykids/actions)
+**Live Website:** [https://sudhirmishra.github.io/storykids/](https://sudhirmishra.github.io/storykids/) · **Android APKs:** [GitHub Releases](https://github.com/sudhirmishra/storykids/releases) · **Repository:** [github.com/sudhirmishra/storykids](https://github.com/sudhirmishra/storykids) · **Deployments:** [GitHub Actions](https://github.com/sudhirmishra/storykids/actions)
 
 StoryKids is a mobile-first, SlateKids-inspired interactive children's storybook platform backed by a versioned **Story CMS** (SQLite + Git-friendly JSON) and reusable **Antigravity Skills** for breaking down stories, generating text-free comic-art illustrations via **Nano Banana**, synthesizing multi-language narration with exact word-level timestamps, and compiling a deployable static website.
 
@@ -8,6 +8,16 @@ StoryKids is a mobile-first, SlateKids-inspired interactive children's storybook
 
 - **[The Lion and the Mouse](https://sudhirmishra.github.io/storykids/)** — Ages 4–7 · English, Hindi, Spanish · 8 scenes with Nano Banana comic-art illustrations & tap-a-word audio.
 - **[The Tortoise and the Hare](https://sudhirmishra.github.io/storykids/)** — Ages 4–7 · English, Hindi, Spanish · 8 scenes with Nano Banana comic-art illustrations & tap-a-word audio.
+
+## Android APK Releases
+
+Download the standalone, offline-capable native Android APK directly on your phone (see [Native Android App & APK Releases](#native-android-app--apk-releases) for build & release workflow details):
+
+<!-- ANDROID_APK_RELEASES_START -->
+| Release | Released (UTC) | APK Download | Checksum | Size | Stories Included |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| [`v2026.12.11-070627`](https://github.com/sudhirmishra/storykids/releases/tag/v2026.12.11-070627) *(latest)* | 2026-12-11 07:06:27 | [storykids-v2026.12.11-070627.apk](https://github.com/sudhirmishra/storykids/releases/download/v2026.12.11-070627/storykids-v2026.12.11-070627.apk) | [.sha256](https://github.com/sudhirmishra/storykids/releases/download/v2026.12.11-070627/storykids-v2026.12.11-070627.apk.sha256) | 19.6 MB | The Lion and the Mouse, The Tortoise and the Hare (`en`, `hi`, `es`) |
+<!-- ANDROID_APK_RELEASES_END -->
 
 ## Features
 
