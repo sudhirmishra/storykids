@@ -156,8 +156,48 @@ GEMINI_API_KEY=... .venv/bin/python -m cms image generate the-lion-and-the-mouse
 ```text
 storykids/
 ├── .agents/skills/          # 5 reusable Antigravity workspace skills
+├── android/                 # Native Kotlin + Jetpack Compose + Media3 Android app
 ├── cms/                     # SQLite + JSON Story CMS, CLI, TTS, Nano Banana adapter, Builder, Studio
 ├── content/stories/         # Human-readable JSON snapshots + versioned images & audio assets
+├── scripts/                 # Helper scripts (GitHub Pages setup, Android asset sync, release tagging)
 ├── web/                     # Mobile-first static reader frontend source
 └── dist/                    # Compiled static website (deploy to GitHub Pages / Netlify / Vercel / S3)
 ```
+
+## Native Android App & APK Releases
+
+StoryKids ships a standalone, offline-capable native Android app (`android/`, built with **Kotlin**, **Jetpack Compose**, **Coil**, and **AndroidX Media3**) that bundles the CMS-compiled `dist/data/` and `dist/assets/` directly inside the APK.
+
+### Triggering a GitHub APK Release
+
+The [Build & Release Android APK](.github/workflows/android-release.yml) workflow produces a signed `storykids-<release_tag>.apk` (plus `.sha256` checksum) as a GitHub Release artifact using a UTC date-time release number up to seconds (`vYYYY.MM.DD-HHMMSS`):
+
+```bash
+# 1. Create and push a UTC timestamp tag (e.g. v2026.12.11-143025)
+./scripts/tag-release.sh
+
+# Or preview the tag first without pushing
+./scripts/tag-release.sh --dry-run
+```
+
+You can also trigger the workflow manually from **GitHub Actions -> Build & Release Android APK -> Run workflow**, which automatically generates a `vYYYY.MM.DD-HHMMSS` UTC tag and GitHub Release.
+
+### Building Locally
+
+```bash
+# 1. Build CMS static output and sync stories/media into android/app/src/main/assets/
+.venv/bin/python -m cms build
+.venv/bin/python scripts/sync-android-assets.py
+
+# 2. Run Android unit tests and assemble APK (requires JDK 17 + Android SDK + Gradle 8.11.1)
+gradle -p android testDebugUnitTest assembleRelease
+```
+
+### Optional Persistent Release Signing Secrets
+
+Out of the box, the GitHub Actions workflow generates a fallback PKCS12 signing key so every release APK is immediately installable on Android devices. For seamless in-place upgrades across releases (or Play Store distribution), configure these repository secrets in GitHub Settings:
+
+- `ANDROID_KEYSTORE_BASE64` — base64-encoded `.jks` or `.p12` keystore
+- `ANDROID_KEYSTORE_PASSWORD` — keystore password
+- `ANDROID_KEY_ALIAS` — signing key alias
+- `ANDROID_KEY_PASSWORD` — signing key password
