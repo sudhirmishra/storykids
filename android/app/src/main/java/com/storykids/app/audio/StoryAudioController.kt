@@ -3,6 +3,7 @@ package com.storykids.app.audio
 import android.content.Context
 import android.net.Uri
 import android.speech.tts.TextToSpeech
+import android.speech.tts.UtteranceProgressListener
 import androidx.media3.common.AudioAttributes
 import androidx.media3.common.C
 import androidx.media3.common.MediaItem
@@ -11,6 +12,7 @@ import androidx.media3.common.Player
 import androidx.media3.exoplayer.ExoPlayer
 import com.storykids.app.data.WordTiming
 import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.isActive
@@ -82,7 +84,7 @@ class StoryAudioController(
 
     private val wordListener = object : Player.Listener {
         override fun onPlaybackStateChanged(playbackState: Int) {
-            if (playbackState == Player.STATE_ENDED || playbackState == Player.STATE_IDLE) {
+            if (playbackState == Player.STATE_ENDED) {
                 onWordClipFinished()
             }
         }
@@ -93,6 +95,24 @@ class StoryAudioController(
         wordPlayer.addListener(wordListener)
         tts = TextToSpeech(appContext) { status ->
             ttsReady = (status == TextToSpeech.SUCCESS)
+            if (ttsReady) {
+                tts?.setOnUtteranceProgressListener(object : UtteranceProgressListener() {
+                    override fun onStart(utteranceId: String?) = Unit
+
+                    override fun onDone(utteranceId: String?) {
+                        scope.launch(Dispatchers.Main) { onWordClipFinished() }
+                    }
+
+                    @Deprecated("Deprecated in Java")
+                    override fun onError(utteranceId: String?) {
+                        scope.launch(Dispatchers.Main) { onWordClipFinished() }
+                    }
+
+                    override fun onError(utteranceId: String?, errorCode: Int) {
+                        scope.launch(Dispatchers.Main) { onWordClipFinished() }
+                    }
+                })
+            }
         }
     }
 
@@ -265,8 +285,8 @@ class StoryAudioController(
     }
 
     private fun localeForLang(langCode: String): Locale = when (langCode.lowercase()) {
-        "hi" -> Locale("hi", "IN")
-        "es" -> Locale("es", "MX")
+        "hi" -> Locale.forLanguageTag("hi-IN")
+        "es" -> Locale.forLanguageTag("es-MX")
         "fr" -> Locale.FRANCE
         "de" -> Locale.GERMANY
         else -> Locale.US

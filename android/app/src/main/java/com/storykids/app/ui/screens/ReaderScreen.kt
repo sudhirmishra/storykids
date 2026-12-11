@@ -11,7 +11,6 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -20,7 +19,6 @@ import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
-import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.pager.HorizontalPager
 import androidx.compose.foundation.pager.rememberPagerState
 import androidx.compose.foundation.rememberScrollState
@@ -206,7 +204,6 @@ fun ReaderScreen(
             SceneArtCard(
                 scene = scenes[pageIdx],
                 scenePosition = pageIdx,
-                totalScenes = scenes.size,
                 isPlaying = uiState.isPlaying && pageIdx == uiState.sceneIndex,
                 ui = ui,
                 onPrev = onPrevScene,
@@ -361,7 +358,6 @@ fun ReaderScreen(
 private fun SceneArtCard(
     scene: Scene,
     scenePosition: Int,
-    totalScenes: Int,
     isPlaying: Boolean,
     ui: UiStrings,
     onPrev: () -> Unit,
@@ -478,22 +474,20 @@ private fun SceneArtCard(
                 }
             }
 
-            if (scenePosition < totalScenes) {
-                IconButton(
-                    onClick = onNext,
-                    modifier = Modifier
-                        .align(Alignment.CenterEnd)
-                        .padding(6.dp)
-                        .size(34.dp)
-                        .clip(CircleShape)
-                        .background(Color.Black.copy(alpha = 0.28f)),
-                ) {
-                    Icon(
-                        imageVector = Icons.AutoMirrored.Rounded.KeyboardArrowRight,
-                        contentDescription = "Next",
-                        tint = Color.White,
-                    )
-                }
+            IconButton(
+                onClick = onNext,
+                modifier = Modifier
+                    .align(Alignment.CenterEnd)
+                    .padding(6.dp)
+                    .size(34.dp)
+                    .clip(CircleShape)
+                    .background(Color.Black.copy(alpha = 0.28f)),
+            ) {
+                Icon(
+                    imageVector = Icons.AutoMirrored.Rounded.KeyboardArrowRight,
+                    contentDescription = "Next",
+                    tint = Color.White,
+                )
             }
         }
     }
