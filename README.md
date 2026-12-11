@@ -7,7 +7,7 @@ StoryKids is a mobile-first, SlateKids-inspired interactive children's storybook
 ## Published Stories
 
 - **[The Lion and the Mouse](https://sudhirmishra.github.io/storykids/)** — Ages 4–7 · English, Hindi, Spanish · 8 scenes with Nano Banana comic-art illustrations & tap-a-word audio.
-- **[The Tortoise and the Hare](https://sudhirmishra.github.io/storykids/)** — Ages 4–7 · English, Hindi, Spanish · 8 scenes published with storyboard illustration prompts & tap-a-word audio.
+- **[The Tortoise and the Hare](https://sudhirmishra.github.io/storykids/)** — Ages 4–7 · English, Hindi, Spanish · 8 scenes with Nano Banana comic-art illustrations & tap-a-word audio.
 
 ## Features
 

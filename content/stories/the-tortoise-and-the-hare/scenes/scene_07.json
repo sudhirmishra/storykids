@@ -63,7 +63,19 @@
     "is_active": 1,
     "created_at": "2026-12-10T21:44:35+00:00"
   },
-  "image": null,
+  "image": {
+    "id": 16,
+    "scene_id": 15,
+    "prompt_id": 15,
+    "version": 1,
+    "file_path": "assets/images/scene_07_v1.jpg",
+    "provider": "nano-banana",
+    "model": "nano-banana",
+    "width": 1152,
+    "height": 864,
+    "is_active": 1,
+    "created_at": "2026-12-11T04:21:00+00:00"
+  },
   "audio": {
     "en": {
       "id": 43,
@@ -532,7 +544,7 @@
   },
   "readiness": {
     "prompt": "current",
-    "image": "missing",
+    "image": "current",
     "audio": {
       "en": "current",
       "es": "current",

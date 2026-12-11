@@ -164,17 +164,17 @@ class TestStoryKidsCMS(unittest.TestCase):
                     self.assertGreaterEqual(w["start_ms"], 0)
                     self.assertGreater(w["end_ms"], w["start_ms"])
 
-        # Verify The Tortoise and the Hare (published with prompts and/or images + all 3 audio langs)
+        # Verify The Tortoise and the Hare (all 8 scene images + prompts + 3 audio langs)
         tth_slug = "the-tortoise-and-the-hare"
         tth_json = json.loads((dist / "data" / "stories" / f"{tth_slug}.json").read_text(encoding="utf-8"))
         self.assertEqual(tth_json["scene_count"], 8)
         self.assertEqual(len(tth_json["scenes"]), 8)
-        self.assertTrue(tth_json.get("cover_image") or tth_json.get("cover_prompt"))
+        self.assertIsNotNone(tth_json.get("cover_image"))
         for sc in tth_json["scenes"]:
-            self.assertTrue(
-                sc.get("image") or (sc.get("image_prompt") and sc["image_prompt"].get("prompt_text")),
-                f"Scene {sc['scene_number']} missing both image and image_prompt",
-            )
+            self.assertIsNotNone(sc.get("image"), f"Tortoise & Hare Scene {sc['scene_number']} missing image")
+            tth_img_path = dist / sc["image"]["url"]
+            self.assertTrue(tth_img_path.exists() and tth_img_path.stat().st_size > 10_000)
+            self.assertTrue(sc.get("image_prompt") and sc["image_prompt"].get("prompt_text"))
             for lang in ("en", "hi", "es"):
                 lc = sc["content"][lang]
                 aud_path = dist / lc["audio_url"]
@@ -200,6 +200,7 @@ class TestStoryKidsCMS(unittest.TestCase):
                 f"/{story_json['scenes'][0]['content']['en']['audio_url']}",
                 f"/{story_json['scenes'][0]['content']['hi']['audio_url']}",
                 f"/{story_json['scenes'][0]['content']['es']['audio_url']}",
+                f"/{tth_json['scenes'][0]['image']['url']}",
                 f"/{tth_json['scenes'][0]['content']['en']['audio_url']}",
                 f"/{tth_json['scenes'][0]['content']['hi']['audio_url']}",
                 f"/{tth_json['scenes'][0]['content']['es']['audio_url']}",
