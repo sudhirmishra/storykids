@@ -1,0 +1,106 @@
+{
+  "app_name": "StoryKids",
+  "tagline": "Tap, listen, and read magical stories in every language",
+  "stories": [
+    {
+      "slug": "the-tortoise-and-the-hare",
+      "default_lang": "en",
+      "age_group": "4-7",
+      "status": "published",
+      "languages": [
+        {
+          "code": "en",
+          "label": "English",
+          "native": "English",
+          "short": "EN"
+        },
+        {
+          "code": "es",
+          "label": "Spanish",
+          "native": "Español",
+          "short": "ES"
+        },
+        {
+          "code": "hi",
+          "label": "Hindi",
+          "native": "हिन्दी",
+          "short": "हिं"
+        }
+      ],
+      "translations": {
+        "en": {
+          "title": "The Tortoise and the Hare",
+          "subtitle": "Slow and steady wins the race",
+          "summary": "Speedy Harry the Hare challenges gentle Toby the Tortoise to a big meadow race—and learns a joyful lesson about never giving up.",
+          "moral": "Slow and steady wins the race."
+        },
+        "es": {
+          "title": "La Tortuga y la Liebre",
+          "subtitle": "Despacio y constante se gana la carrera",
+          "summary": "La veloz liebre Harry reta a la tranquila tortuga Toby a una gran carrera en el prado y aprende que la constancia siempre triunfa.",
+          "moral": "Despacio y constante se gana la carrera."
+        },
+        "hi": {
+          "title": "कछुआ और खरगोश",
+          "subtitle": "धीरे और लगातार चलने वाला ही जीतता है",
+          "summary": "तेज़ दौड़ने वाला हैरी खरगोश शांत टोबी कछुए के साथ दौड़ लगाता है—और सीखता है कि लगातार मेहनत करने से ही जीत मिलती है।",
+          "moral": "धीरे और लगातार चलने वाला ही जीतता है।"
+        }
+      },
+      "cover_image": "assets/the-tortoise-and-the-hare/images/scene_08_v1.webp",
+      "cover_prompt": "Heartwarming golden-hour finale comic-art illustration beneath the glowing green canopy of a grand weeping willow tree. In the center foreground, triumphant Toby the Tortoise wearing his bright royal-blue baseball cap beams with pure joy, arms raised happily as a plain bright-red silk finish ribbon parts and flutters gracefully around his olive-green shell. Right beside him, slightly winded Harry the Hare wearing his bright emerald-green neck bandana smiles warmly with good sportsmanship, clapping his paws enthusiastically for his friend. Cute cheering woodland friends—a happy squirrel, a little red fox cub, and fluttering songbirds—celebrate amid floating flower petals and golden sunset sunbeams. Warm amber, emerald, and sky-blue storybook palette, iconic cover-worthy composition. Strictly no text, no words, no letters, no speech bubbles, no borders.",
+      "scene_count": 8,
+      "data_url": "data/stories/the-tortoise-and-the-hare.json"
+    },
+    {
+      "slug": "the-lion-and-the-mouse",
+      "default_lang": "en",
+      "age_group": "4-7",
+      "status": "published",
+      "languages": [
+        {
+          "code": "en",
+          "label": "English",
+          "native": "English",
+          "short": "EN"
+        },
+        {
+          "code": "es",
+          "label": "Spanish",
+          "native": "Español",
+          "short": "ES"
+        },
+        {
+          "code": "hi",
+          "label": "Hindi",
+          "native": "हिन्दी",
+          "short": "हिं"
+        }
+      ],
+      "translations": {
+        "en": {
+          "title": "The Lion and the Mouse",
+          "subtitle": "A tiny friend with a giant heart",
+          "summary": "A mighty lion spares a playful little mouse—and discovers that even the smallest friend can be the greatest hero.",
+          "moral": "No act of kindness, no matter how small, is ever wasted."
+        },
+        "es": {
+          "title": "El León y el Ratón",
+          "subtitle": "Un amigo pequeño con un gran corazón",
+          "summary": "Un poderoso león deja libre a un pequeño ratón y descubre que hasta el amigo más pequeño puede ser un gran héroe.",
+          "moral": "Ningún acto de bondad, por pequeño que sea, se pierde jamás."
+        },
+        "hi": {
+          "title": "शेर और चूहा",
+          "subtitle": "छोटा दोस्त, बड़ा दिल",
+          "summary": "एक शक्तिशाली शेर एक नन्हे चूहे को छोड़ देता है—और जानता है कि सबसे छोटा दोस्त भी सबसे बड़ा मददगार बन सकता है।",
+          "moral": "दया का कोई भी काम छोटा नहीं होता।"
+        }
+      },
+      "cover_image": "assets/the-lion-and-the-mouse/images/scene_01_v1.webp",
+      "cover_prompt": "Wide establishing comic-art illustration of a peaceful sunlit forest clearing. Leo the Lion is curled up fast asleep on soft moss beneath the sprawling roots of a giant leafy oak tree, eyes gently closed with a cozy smile, dappled golden sunbeams glowing across his fluffy rust-orange mane. In the lower-right foreground, tiny Milo the Mouse wearing his bright crimson neckerchief peeks curiously out from behind blooming wildflowers and tall grass blades, looking toward the sleeping lion with wonder. Lush layered forest foliage, floating golden pollen motes, warm storybook colors.",
+      "scene_count": 8,
+      "data_url": "data/stories/the-lion-and-the-mouse.json"
+    }
+  ]
+}

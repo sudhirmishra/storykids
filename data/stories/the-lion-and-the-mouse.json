@@ -1,0 +1,3456 @@
+{
+  "slug": "the-lion-and-the-mouse",
+  "default_lang": "en",
+  "age_group": "4-7",
+  "status": "published",
+  "languages": [
+    {
+      "code": "en",
+      "label": "English",
+      "native": "English",
+      "short": "EN"
+    },
+    {
+      "code": "es",
+      "label": "Spanish",
+      "native": "Español",
+      "short": "ES"
+    },
+    {
+      "code": "hi",
+      "label": "Hindi",
+      "native": "हिन्दी",
+      "short": "हिं"
+    }
+  ],
+  "translations": {
+    "en": {
+      "title": "The Lion and the Mouse",
+      "subtitle": "A tiny friend with a giant heart",
+      "summary": "A mighty lion spares a playful little mouse—and discovers that even the smallest friend can be the greatest hero.",
+      "moral": "No act of kindness, no matter how small, is ever wasted."
+    },
+    "es": {
+      "title": "El León y el Ratón",
+      "subtitle": "Un amigo pequeño con un gran corazón",
+      "summary": "Un poderoso león deja libre a un pequeño ratón y descubre que hasta el amigo más pequeño puede ser un gran héroe.",
+      "moral": "Ningún acto de bondad, por pequeño que sea, se pierde jamás."
+    },
+    "hi": {
+      "title": "शेर और चूहा",
+      "subtitle": "छोटा दोस्त, बड़ा दिल",
+      "summary": "एक शक्तिशाली शेर एक नन्हे चूहे को छोड़ देता है—और जानता है कि सबसे छोटा दोस्त भी सबसे बड़ा मददगार बन सकता है।",
+      "moral": "दया का कोई भी काम छोटा नहीं होता।"
+    }
+  },
+  "cover_image": "assets/the-lion-and-the-mouse/images/scene_01_v1.webp",
+  "cover_prompt": "Wide establishing comic-art illustration of a peaceful sunlit forest clearing. Leo the Lion is curled up fast asleep on soft moss beneath the sprawling roots of a giant leafy oak tree, eyes gently closed with a cozy smile, dappled golden sunbeams glowing across his fluffy rust-orange mane. In the lower-right foreground, tiny Milo the Mouse wearing his bright crimson neckerchief peeks curiously out from behind blooming wildflowers and tall grass blades, looking toward the sleeping lion with wonder. Lush layered forest foliage, floating golden pollen motes, warm storybook colors.",
+  "scene_count": 8,
+  "scenes": [
+    {
+      "scene_number": 1,
+      "title": "The Sleepy King",
+      "mood": "peaceful",
+      "setting": "Sunlit golden forest clearing beneath a grand shady oak tree",
+      "image": {
+        "url": "assets/the-lion-and-the-mouse/images/scene_01_v1.webp",
+        "width": 1152,
+        "height": 864,
+        "version": 1,
+        "alt": "The Sleepy King"
+      },
+      "image_prompt": {
+        "prompt_text": "Wide establishing comic-art illustration of a peaceful sunlit forest clearing. Leo the Lion is curled up fast asleep on soft moss beneath the sprawling roots of a giant leafy oak tree, eyes gently closed with a cozy smile, dappled golden sunbeams glowing across his fluffy rust-orange mane. In the lower-right foreground, tiny Milo the Mouse wearing his bright crimson neckerchief peeks curiously out from behind blooming wildflowers and tall grass blades, looking toward the sleeping lion with wonder. Lush layered forest foliage, floating golden pollen motes, warm storybook colors.",
+        "aspect_ratio": "4:3",
+        "style_tags": "establishing, peaceful, sunlit forest, comic art",
+        "version": 1
+      },
+      "content": {
+        "en": {
+          "narration_text": "Deep in a sunny forest, a mighty lion slept soundly under a shady green tree.",
+          "script_type": "voiceover",
+          "script_version": 1,
+          "audio_url": "assets/the-lion-and-the-mouse/audio/scene_01_en_v1.mp3",
+          "duration_ms": 6477,
+          "voice": "en-US-AnaNeural",
+          "words": [
+            {
+              "index": 0,
+              "display": "Deep",
+              "spoken": "Deep",
+              "start_ms": 103,
+              "end_ms": 435
+            },
+            {
+              "index": 1,
+              "display": "in",
+              "spoken": "in",
+              "start_ms": 449,
+              "end_ms": 595
+            },
+            {
+              "index": 2,
+              "display": "a",
+              "spoken": "a",
+              "start_ms": 608,
+              "end_ms": 688
+            },
+            {
+              "index": 3,
+              "display": "sunny",
+              "spoken": "sunny",
+              "start_ms": 688,
+              "end_ms": 1140
+            },
+            {
+              "index": 4,
+              "display": "forest,",
+              "spoken": "forest",
+              "start_ms": 1154,
+              "end_ms": 1832
+            },
+            {
+              "index": 5,
+              "display": "a",
+              "spoken": "a",
+              "start_ms": 2164,
+              "end_ms": 2244
+            },
+            {
+              "index": 6,
+              "display": "mighty",
+              "spoken": "mighty",
+              "start_ms": 2231,
+              "end_ms": 2657
+            },
+            {
+              "index": 7,
+              "display": "lion",
+              "spoken": "lion",
+              "start_ms": 2670,
+              "end_ms": 3175
+            },
+            {
+              "index": 8,
+              "display": "slept",
+              "spoken": "slept",
+              "start_ms": 3188,
+              "end_ms": 3667
+            },
+            {
+              "index": 9,
+              "display": "soundly",
+              "spoken": "soundly",
+              "start_ms": 3680,
+              "end_ms": 4332
+            },
+            {
+              "index": 10,
+              "display": "under",
+              "spoken": "under",
+              "start_ms": 4345,
+              "end_ms": 4691
+            },
+            {
+              "index": 11,
+              "display": "a",
+              "spoken": "a",
+              "start_ms": 4704,
+              "end_ms": 4784
+            },
+            {
+              "index": 12,
+              "display": "shady",
+              "spoken": "shady",
+              "start_ms": 4784,
+              "end_ms": 5249
+            },
+            {
+              "index": 13,
+              "display": "green",
+              "spoken": "green",
+              "start_ms": 5263,
+              "end_ms": 5662
+            },
+            {
+              "index": 14,
+              "display": "tree.",
+              "spoken": "tree",
+              "start_ms": 5675,
+              "end_ms": 6127
+            }
+          ]
+        },
+        "es": {
+          "narration_text": "En un bosque soleado, un gran león dormía profundamente bajo un árbol verde y fresco.",
+          "script_type": "voiceover",
+          "script_version": 1,
+          "audio_url": "assets/the-lion-and-the-mouse/audio/scene_01_es_v1.mp3",
+          "duration_ms": 5759,
+          "voice": "es-MX-DaliaNeural",
+          "words": [
+            {
+              "index": 0,
+              "display": "En",
+              "spoken": "En",
+              "start_ms": 103,
+              "end_ms": 263
+            },
+            {
+              "index": 1,
+              "display": "un",
+              "spoken": "un",
+              "start_ms": 276,
+              "end_ms": 396
+            },
+            {
+              "index": 2,
+              "display": "bosque",
+              "spoken": "bosque",
+              "start_ms": 409,
+              "end_ms": 688
+            },
+            {
+              "index": 3,
+              "display": "soleado,",
+              "spoken": "soleado",
+              "start_ms": 702,
+              "end_ms": 1207
+            },
+            {
+              "index": 4,
+              "display": "un",
+              "spoken": "un",
+              "start_ms": 1566,
+              "end_ms": 1686
+            },
+            {
+              "index": 5,
+              "display": "gran",
+              "spoken": "gran",
+              "start_ms": 1699,
+              "end_ms": 1925
+            },
+            {
+              "index": 6,
+              "display": "león",
+              "spoken": "león",
+              "start_ms": 1938,
+              "end_ms": 2244
+            },
+            {
+              "index": 7,
+              "display": "dormía",
+              "spoken": "dormía",
+              "start_ms": 2257,
+              "end_ms": 2643
+            },
+            {
+              "index": 8,
+              "display": "profundamente",
+              "spoken": "profundamente",
+              "start_ms": 2656,
+              "end_ms": 3520
+            },
+            {
+              "index": 9,
+              "display": "bajo",
+              "spoken": "bajo",
+              "start_ms": 3534,
+              "end_ms": 3813
+            },
+            {
+              "index": 10,
+              "display": "un",
+              "spoken": "un",
+              "start_ms": 3827,
+              "end_ms": 4040
+            },
+            {
+              "index": 11,
+              "display": "árbol",
+              "spoken": "árbol",
+              "start_ms": 4053,
+              "end_ms": 4372
+            },
+            {
+              "index": 12,
+              "display": "verde",
+              "spoken": "verde",
+              "start_ms": 4385,
+              "end_ms": 4784
+            },
+            {
+              "index": 13,
+              "display": "y",
+              "spoken": "y",
+              "start_ms": 4797,
+              "end_ms": 4877
+            },
+            {
+              "index": 14,
+              "display": "fresco.",
+              "spoken": "fresco",
+              "start_ms": 4890,
+              "end_ms": 5409
+            }
+          ]
+        },
+        "hi": {
+          "narration_text": "घने सुनहरे जंगल में एक शक्तिशाली शेर छायादार हरे पेड़ के नीचे गहरी नींद में सो रहा था।",
+          "script_type": "voiceover",
+          "script_version": 1,
+          "audio_url": "assets/the-lion-and-the-mouse/audio/scene_01_hi_v1.mp3",
+          "duration_ms": 7764,
+          "voice": "hi-IN-SwaraNeural",
+          "words": [
+            {
+              "index": 0,
+              "display": "घने",
+              "spoken": "घने",
+              "start_ms": 100,
+              "end_ms": 565
+            },
+            {
+              "index": 1,
+              "display": "सुनहरे",
+              "spoken": "सुनहरे",
+              "start_ms": 579,
+              "end_ms": 1098
+            },
+            {
+              "index": 2,
+              "display": "जंगल",
+              "spoken": "जंगल",
+              "start_ms": 1111,
+              "end_ms": 1510
+            },
+            {
+              "index": 3,
+              "display": "में",
+              "spoken": "में",
+              "start_ms": 1523,
+              "end_ms": 1789
+            },
+            {
+              "index": 4,
+              "display": "एक",
+              "spoken": "एक",
+              "start_ms": 1802,
+              "end_ms": 2081
+            },
+            {
+              "index": 5,
+              "display": "शक्तिशाली",
+              "spoken": "शक्तिशाली",
+              "start_ms": 2095,
+              "end_ms": 2933
+            },
+            {
+              "index": 6,
+              "display": "शेर",
+              "spoken": "शेर",
+              "start_ms": 2946,
+              "end_ms": 3332
+            },
+            {
+              "index": 7,
+              "display": "छायादार",
+              "spoken": "छायादार",
+              "start_ms": 3345,
+              "end_ms": 4010
+            },
+            {
+              "index": 8,
+              "display": "हरे",
+              "spoken": "हरे",
+              "start_ms": 4023,
+              "end_ms": 4435
+            },
+            {
+              "index": 9,
+              "display": "पेड़",
+              "spoken": "पेड़",
+              "start_ms": 4448,
+              "end_ms": 4807
+            },
+            {
+              "index": 10,
+              "display": "के",
+              "spoken": "के",
+              "start_ms": 4821,
+              "end_ms": 4981
+            },
+            {
+              "index": 11,
+              "display": "नीचे",
+              "spoken": "नीचे",
+              "start_ms": 4994,
+              "end_ms": 5459
+            },
+            {
+              "index": 12,
+              "display": "गहरी",
+              "spoken": "गहरी",
+              "start_ms": 5472,
+              "end_ms": 5884
+            },
+            {
+              "index": 13,
+              "display": "नींद",
+              "spoken": "नींद",
+              "start_ms": 5898,
+              "end_ms": 6244
+            },
+            {
+              "index": 14,
+              "display": "में",
+              "spoken": "में",
+              "start_ms": 6257,
+              "end_ms": 6456
+            },
+            {
+              "index": 15,
+              "display": "सो",
+              "spoken": "सो",
+              "start_ms": 6470,
+              "end_ms": 6696
+            },
+            {
+              "index": 16,
+              "display": "रहा",
+              "spoken": "रहा",
+              "start_ms": 6709,
+              "end_ms": 7002
+            },
+            {
+              "index": 17,
+              "display": "था।",
+              "spoken": "था",
+              "start_ms": 7015,
+              "end_ms": 7414
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scene_number": 2,
+      "title": "The Ticklish Adventure",
+      "mood": "playful",
+      "setting": "Close view beside the sleeping lion under the oak tree",
+      "image": {
+        "url": "assets/the-lion-and-the-mouse/images/scene_02_v1.webp",
+        "width": 1152,
+        "height": 864,
+        "version": 1,
+        "alt": "The Ticklish Adventure"
+      },
+      "image_prompt": {
+        "prompt_text": "Playful medium close-up comic-art scene of tiny Milo the Mouse in his crimson neckerchief joyfully tiptoeing right on top of sleeping Leo the Lion's broad cream-colored snout, with Milo's curving tail lightly brushing Leo's whiskers. Leo is still half-asleep, one eyebrow twitching and nose scrunching comically from the tickle while his eyes begin to peek open. Warm golden sunlight, emerald leaves and ferns framing the background, charming expressive humor.",
+        "aspect_ratio": "4:3",
+        "style_tags": "playful, close-up, comic timing",
+        "version": 1
+      },
+      "content": {
+        "en": {
+          "narration_text": "A playful little mouse scampered across his paw and tickled the lion's big fuzzy nose!",
+          "script_type": "voiceover",
+          "script_version": 1,
+          "audio_url": "assets/the-lion-and-the-mouse/audio/scene_02_en_v1.mp3",
+          "duration_ms": 6224,
+          "voice": "en-US-AnaNeural",
+          "words": [
+            {
+              "index": 0,
+              "display": "A",
+              "spoken": "A",
+              "start_ms": 103,
+              "end_ms": 209
+            },
+            {
+              "index": 1,
+              "display": "playful",
+              "spoken": "playful",
+              "start_ms": 223,
+              "end_ms": 795
+            },
+            {
+              "index": 2,
+              "display": "little",
+              "spoken": "little",
+              "start_ms": 808,
+              "end_ms": 1087
+            },
+            {
+              "index": 3,
+              "display": "mouse",
+              "spoken": "mouse",
+              "start_ms": 1101,
+              "end_ms": 1433
+            },
+            {
+              "index": 4,
+              "display": "scampered",
+              "spoken": "scampered",
+              "start_ms": 1446,
+              "end_ms": 2044
+            },
+            {
+              "index": 5,
+              "display": "across",
+              "spoken": "across",
+              "start_ms": 2058,
+              "end_ms": 2523
+            },
+            {
+              "index": 6,
+              "display": "his",
+              "spoken": "his",
+              "start_ms": 2537,
+              "end_ms": 2736
+            },
+            {
+              "index": 7,
+              "display": "paw",
+              "spoken": "paw",
+              "start_ms": 2749,
+              "end_ms": 3121
+            },
+            {
+              "index": 8,
+              "display": "and",
+              "spoken": "and",
+              "start_ms": 3135,
+              "end_ms": 3374
+            },
+            {
+              "index": 9,
+              "display": "tickled",
+              "spoken": "tickled",
+              "start_ms": 3388,
+              "end_ms": 3840
+            },
+            {
+              "index": 10,
+              "display": "the",
+              "spoken": "the",
+              "start_ms": 3853,
+              "end_ms": 3973
+            },
+            {
+              "index": 11,
+              "display": "lion's",
+              "spoken": "lion's",
+              "start_ms": 3986,
+              "end_ms": 4518
+            },
+            {
+              "index": 12,
+              "display": "big",
+              "spoken": "big",
+              "start_ms": 4531,
+              "end_ms": 4850
+            },
+            {
+              "index": 13,
+              "display": "fuzzy",
+              "spoken": "fuzzy",
+              "start_ms": 4864,
+              "end_ms": 5303
+            },
+            {
+              "index": 14,
+              "display": "nose!",
+              "spoken": "nose",
+              "start_ms": 5316,
+              "end_ms": 5874
+            }
+          ]
+        },
+        "es": {
+          "narration_text": "¡Un ratoncito juguetón corrió por su pata y le hizo cosquillas en la gran nariz peluda!",
+          "script_type": "voiceover",
+          "script_version": 1,
+          "audio_url": "assets/the-lion-and-the-mouse/audio/scene_02_es_v1.mp3",
+          "duration_ms": 5307,
+          "voice": "es-MX-DaliaNeural",
+          "words": [
+            {
+              "index": 0,
+              "display": "¡Un",
+              "spoken": "Un",
+              "start_ms": 103,
+              "end_ms": 236
+            },
+            {
+              "index": 1,
+              "display": "ratoncito",
+              "spoken": "ratoncito",
+              "start_ms": 249,
+              "end_ms": 834
+            },
+            {
+              "index": 2,
+              "display": "juguetón",
+              "spoken": "juguetón",
+              "start_ms": 848,
+              "end_ms": 1287
+            },
+            {
+              "index": 3,
+              "display": "corrió",
+              "spoken": "corrió",
+              "start_ms": 1300,
+              "end_ms": 1632
+            },
+            {
+              "index": 4,
+              "display": "por",
+              "spoken": "por",
+              "start_ms": 1646,
+              "end_ms": 1819
+            },
+            {
+              "index": 5,
+              "display": "su",
+              "spoken": "su",
+              "start_ms": 1832,
+              "end_ms": 1938
+            },
+            {
+              "index": 6,
+              "display": "pata",
+              "spoken": "pata",
+              "start_ms": 1952,
+              "end_ms": 2338
+            },
+            {
+              "index": 7,
+              "display": "y",
+              "spoken": "y",
+              "start_ms": 2351,
+              "end_ms": 2431
+            },
+            {
+              "index": 8,
+              "display": "le",
+              "spoken": "le",
+              "start_ms": 2430,
+              "end_ms": 2563
+            },
+            {
+              "index": 9,
+              "display": "hizo",
+              "spoken": "hizo",
+              "start_ms": 2577,
+              "end_ms": 2816
+            },
+            {
+              "index": 10,
+              "display": "cosquillas",
+              "spoken": "cosquillas",
+              "start_ms": 2829,
+              "end_ms": 3494
+            },
+            {
+              "index": 11,
+              "display": "en",
+              "spoken": "en",
+              "start_ms": 3507,
+              "end_ms": 3600
+            },
+            {
+              "index": 12,
+              "display": "la",
+              "spoken": "la",
+              "start_ms": 3614,
+              "end_ms": 3707
+            },
+            {
+              "index": 13,
+              "display": "gran",
+              "spoken": "gran",
+              "start_ms": 3720,
+              "end_ms": 4026
+            },
+            {
+              "index": 14,
+              "display": "nariz",
+              "spoken": "nariz",
+              "start_ms": 4039,
+              "end_ms": 4425
+            },
+            {
+              "index": 15,
+              "display": "peluda!",
+              "spoken": "peluda",
+              "start_ms": 4438,
+              "end_ms": 4957
+            }
+          ]
+        },
+        "hi": {
+          "narration_text": "एक नटखट नन्हा चूहा उसके पंजे पर दौड़ा और शेर की बड़ी नाक पर गुदगुदी करने लगा!",
+          "script_type": "voiceover",
+          "script_version": 1,
+          "audio_url": "assets/the-lion-and-the-mouse/audio/scene_02_hi_v1.mp3",
+          "duration_ms": 6779,
+          "voice": "hi-IN-SwaraNeural",
+          "words": [
+            {
+              "index": 0,
+              "display": "एक",
+              "spoken": "एक",
+              "start_ms": 100,
+              "end_ms": 432
+            },
+            {
+              "index": 1,
+              "display": "नटखट",
+              "spoken": "नटखट",
+              "start_ms": 446,
+              "end_ms": 978
+            },
+            {
+              "index": 2,
+              "display": "नन्हा",
+              "spoken": "नन्हा",
+              "start_ms": 991,
+              "end_ms": 1430
+            },
+            {
+              "index": 3,
+              "display": "चूहा",
+              "spoken": "चूहा",
+              "start_ms": 1443,
+              "end_ms": 1815
+            },
+            {
+              "index": 4,
+              "display": "उसके",
+              "spoken": "उसके",
+              "start_ms": 1829,
+              "end_ms": 2215
+            },
+            {
+              "index": 5,
+              "display": "पंजे",
+              "spoken": "पंजे",
+              "start_ms": 2228,
+              "end_ms": 2640
+            },
+            {
+              "index": 6,
+              "display": "पर",
+              "spoken": "पर",
+              "start_ms": 2653,
+              "end_ms": 2879
+            },
+            {
+              "index": 7,
+              "display": "दौड़ा",
+              "spoken": "दौड़ा",
+              "start_ms": 2893,
+              "end_ms": 3398
+            },
+            {
+              "index": 8,
+              "display": "और",
+              "spoken": "और",
+              "start_ms": 3411,
+              "end_ms": 3637
+            },
+            {
+              "index": 9,
+              "display": "शेर",
+              "spoken": "शेर",
+              "start_ms": 3651,
+              "end_ms": 4037
+            },
+            {
+              "index": 10,
+              "display": "की",
+              "spoken": "की",
+              "start_ms": 4049,
+              "end_ms": 4222
+            },
+            {
+              "index": 11,
+              "display": "बड़ी",
+              "spoken": "बड़ी",
+              "start_ms": 4236,
+              "end_ms": 4515
+            },
+            {
+              "index": 12,
+              "display": "नाक",
+              "spoken": "नाक",
+              "start_ms": 4528,
+              "end_ms": 4874
+            },
+            {
+              "index": 13,
+              "display": "पर",
+              "spoken": "पर",
+              "start_ms": 4887,
+              "end_ms": 5086
+            },
+            {
+              "index": 14,
+              "display": "गुदगुदी",
+              "spoken": "गुदगुदी",
+              "start_ms": 5100,
+              "end_ms": 5605
+            },
+            {
+              "index": 15,
+              "display": "करने",
+              "spoken": "करने",
+              "start_ms": 5619,
+              "end_ms": 5951
+            },
+            {
+              "index": 16,
+              "display": "लगा!",
+              "spoken": "लगा",
+              "start_ms": 5964,
+              "end_ms": 6429
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scene_number": 3,
+      "title": "Caught by the Giant Paw",
+      "mood": "tense",
+      "setting": "Forest clearing under the oak tree, dramatic sunbeam",
+      "image": {
+        "url": "assets/the-lion-and-the-mouse/images/scene_03_v1.webp",
+        "width": 1152,
+        "height": 864,
+        "version": 1,
+        "alt": "Caught by the Giant Paw"
+      },
+      "image_prompt": {
+        "prompt_text": "Dynamic low-angle comic-art illustration showing huge Leo the Lion now awake and leaning forward with a startled, grumpy scowl and ruffled rust-orange mane. His massive golden paw gently pins tiny Milo the Mouse by the tail on the mossy ground. Tiny Milo in his red neckerchief looks up wide-eyed and startled, ears perked straight up, emphasizing the huge size contrast between the towering lion and tiny mouse. Dramatic warm forest backlight, floating dust puffs around the paw.",
+        "aspect_ratio": "4:3",
+        "style_tags": "dramatic, scale contrast, low-angle",
+        "version": 1
+      },
+      "content": {
+        "en": {
+          "narration_text": "The lion woke up with a rumble and trapped the tiny mouse beneath his giant paw!",
+          "script_type": "voiceover",
+          "script_version": 1,
+          "audio_url": "assets/the-lion-and-the-mouse/audio/scene_03_en_v1.mp3",
+          "duration_ms": 5826,
+          "voice": "en-US-AnaNeural",
+          "words": [
+            {
+              "index": 0,
+              "display": "The",
+              "spoken": "The",
+              "start_ms": 103,
+              "end_ms": 289
+            },
+            {
+              "index": 1,
+              "display": "lion",
+              "spoken": "lion",
+              "start_ms": 303,
+              "end_ms": 795
+            },
+            {
+              "index": 2,
+              "display": "woke",
+              "spoken": "woke",
+              "start_ms": 808,
+              "end_ms": 1087
+            },
+            {
+              "index": 3,
+              "display": "up",
+              "spoken": "up",
+              "start_ms": 1101,
+              "end_ms": 1340
+            },
+            {
+              "index": 4,
+              "display": "with",
+              "spoken": "with",
+              "start_ms": 1353,
+              "end_ms": 1526
+            },
+            {
+              "index": 5,
+              "display": "a",
+              "spoken": "a",
+              "start_ms": 1539,
+              "end_ms": 1619
+            },
+            {
+              "index": 6,
+              "display": "rumble",
+              "spoken": "rumble",
+              "start_ms": 1606,
+              "end_ms": 2218
+            },
+            {
+              "index": 7,
+              "display": "and",
+              "spoken": "and",
+              "start_ms": 2231,
+              "end_ms": 2377
+            },
+            {
+              "index": 8,
+              "display": "trapped",
+              "spoken": "trapped",
+              "start_ms": 2390,
+              "end_ms": 2855
+            },
+            {
+              "index": 9,
+              "display": "the",
+              "spoken": "the",
+              "start_ms": 2869,
+              "end_ms": 2975
+            },
+            {
+              "index": 10,
+              "display": "tiny",
+              "spoken": "tiny",
+              "start_ms": 2989,
+              "end_ms": 3415
+            },
+            {
+              "index": 11,
+              "display": "mouse",
+              "spoken": "mouse",
+              "start_ms": 3428,
+              "end_ms": 3854
+            },
+            {
+              "index": 12,
+              "display": "beneath",
+              "spoken": "beneath",
+              "start_ms": 3866,
+              "end_ms": 4292
+            },
+            {
+              "index": 13,
+              "display": "his",
+              "spoken": "his",
+              "start_ms": 4305,
+              "end_ms": 4544
+            },
+            {
+              "index": 14,
+              "display": "giant",
+              "spoken": "giant",
+              "start_ms": 4558,
+              "end_ms": 5077
+            },
+            {
+              "index": 15,
+              "display": "paw!",
+              "spoken": "paw",
+              "start_ms": 5090,
+              "end_ms": 5476
+            }
+          ]
+        },
+        "es": {
+          "narration_text": "¡El león despertó con un gruñido y atrapó al pequeño ratón bajo su enorme pata!",
+          "script_type": "voiceover",
+          "script_version": 1,
+          "audio_url": "assets/the-lion-and-the-mouse/audio/scene_03_es_v1.mp3",
+          "duration_ms": 4842,
+          "voice": "es-MX-DaliaNeural",
+          "words": [
+            {
+              "index": 0,
+              "display": "¡El",
+              "spoken": "El",
+              "start_ms": 103,
+              "end_ms": 236
+            },
+            {
+              "index": 1,
+              "display": "león",
+              "spoken": "león",
+              "start_ms": 249,
+              "end_ms": 475
+            },
+            {
+              "index": 2,
+              "display": "despertó",
+              "spoken": "despertó",
+              "start_ms": 489,
+              "end_ms": 941
+            },
+            {
+              "index": 3,
+              "display": "con",
+              "spoken": "con",
+              "start_ms": 954,
+              "end_ms": 1114
+            },
+            {
+              "index": 4,
+              "display": "un",
+              "spoken": "un",
+              "start_ms": 1127,
+              "end_ms": 1220
+            },
+            {
+              "index": 5,
+              "display": "gruñido",
+              "spoken": "gruñido",
+              "start_ms": 1234,
+              "end_ms": 1713
+            },
+            {
+              "index": 6,
+              "display": "y",
+              "spoken": "y",
+              "start_ms": 1726,
+              "end_ms": 1846
+            },
+            {
+              "index": 7,
+              "display": "atrapó",
+              "spoken": "atrapó",
+              "start_ms": 1858,
+              "end_ms": 2257
+            },
+            {
+              "index": 8,
+              "display": "al",
+              "spoken": "al",
+              "start_ms": 2271,
+              "end_ms": 2404
+            },
+            {
+              "index": 9,
+              "display": "pequeño",
+              "spoken": "pequeño",
+              "start_ms": 2417,
+              "end_ms": 2843
+            },
+            {
+              "index": 10,
+              "display": "ratón",
+              "spoken": "ratón",
+              "start_ms": 2856,
+              "end_ms": 3228
+            },
+            {
+              "index": 11,
+              "display": "bajo",
+              "spoken": "bajo",
+              "start_ms": 3242,
+              "end_ms": 3481
+            },
+            {
+              "index": 12,
+              "display": "su",
+              "spoken": "su",
+              "start_ms": 3494,
+              "end_ms": 3640
+            },
+            {
+              "index": 13,
+              "display": "enorme",
+              "spoken": "enorme",
+              "start_ms": 3654,
+              "end_ms": 4080
+            },
+            {
+              "index": 14,
+              "display": "pata!",
+              "spoken": "pata",
+              "start_ms": 4093,
+              "end_ms": 4492
+            }
+          ]
+        },
+        "hi": {
+          "narration_text": "शेर गरजते हुए जाग गया और उसने नन्हे चूहे को अपने बड़े पंजे के नीचे पकड़ लिया!",
+          "script_type": "voiceover",
+          "script_version": 1,
+          "audio_url": "assets/the-lion-and-the-mouse/audio/scene_03_hi_v1.mp3",
+          "duration_ms": 6913,
+          "voice": "hi-IN-SwaraNeural",
+          "words": [
+            {
+              "index": 0,
+              "display": "शेर",
+              "spoken": "शेर",
+              "start_ms": 100,
+              "end_ms": 632
+            },
+            {
+              "index": 1,
+              "display": "गरजते",
+              "spoken": "गरजते",
+              "start_ms": 645,
+              "end_ms": 1084
+            },
+            {
+              "index": 2,
+              "display": "हुए",
+              "spoken": "हुए",
+              "start_ms": 1097,
+              "end_ms": 1456
+            },
+            {
+              "index": 3,
+              "display": "जाग",
+              "spoken": "जाग",
+              "start_ms": 1470,
+              "end_ms": 1829
+            },
+            {
+              "index": 4,
+              "display": "गया",
+              "spoken": "गया",
+              "start_ms": 1842,
+              "end_ms": 2174
+            },
+            {
+              "index": 5,
+              "display": "और",
+              "spoken": "और",
+              "start_ms": 2188,
+              "end_ms": 2454
+            },
+            {
+              "index": 6,
+              "display": "उसने",
+              "spoken": "उसने",
+              "start_ms": 2467,
+              "end_ms": 2826
+            },
+            {
+              "index": 7,
+              "display": "नन्हे",
+              "spoken": "नन्हे",
+              "start_ms": 2839,
+              "end_ms": 3304
+            },
+            {
+              "index": 8,
+              "display": "चूहे",
+              "spoken": "चूहे",
+              "start_ms": 3318,
+              "end_ms": 3677
+            },
+            {
+              "index": 9,
+              "display": "को",
+              "spoken": "को",
+              "start_ms": 3690,
+              "end_ms": 3996
+            },
+            {
+              "index": 10,
+              "display": "अपने",
+              "spoken": "अपने",
+              "start_ms": 4010,
+              "end_ms": 4382
+            },
+            {
+              "index": 11,
+              "display": "बड़े",
+              "spoken": "बड़े",
+              "start_ms": 4395,
+              "end_ms": 4714
+            },
+            {
+              "index": 12,
+              "display": "पंजे",
+              "spoken": "पंजे",
+              "start_ms": 4728,
+              "end_ms": 5140
+            },
+            {
+              "index": 13,
+              "display": "के",
+              "spoken": "के",
+              "start_ms": 5153,
+              "end_ms": 5313
+            },
+            {
+              "index": 14,
+              "display": "नीचे",
+              "spoken": "नीचे",
+              "start_ms": 5326,
+              "end_ms": 5765
+            },
+            {
+              "index": 15,
+              "display": "पकड़",
+              "spoken": "पकड़",
+              "start_ms": 5778,
+              "end_ms": 6137
+            },
+            {
+              "index": 16,
+              "display": "लिया!",
+              "spoken": "लिया",
+              "start_ms": 6151,
+              "end_ms": 6563
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scene_number": 4,
+      "title": "A Brave Little Promise",
+      "mood": "heartfelt",
+      "setting": "Mossy forest floor beneath the lion's shadow",
+      "image": {
+        "url": "assets/the-lion-and-the-mouse/images/scene_04_v1.webp",
+        "width": 1152,
+        "height": 864,
+        "version": 1,
+        "alt": "A Brave Little Promise"
+      },
+      "image_prompt": {
+        "prompt_text": "Heartfelt comic-art close-up showing tiny Milo the Mouse standing bravely on his hind legs right in front of Leo the Lion's giant paw, clasping his tiny pink paws together in a sincere plea with big shining hopeful eyes, crimson neckerchief fluttering slightly. In the warm soft-focus left foreground, Leo the Lion's huge golden head tilts downward in surprise and curiosity, his expression softening. Soft warm shafts of light through forest leaves.",
+        "aspect_ratio": "4:3",
+        "style_tags": "emotional, close-up, warm light",
+        "version": 1
+      },
+      "content": {
+        "en": {
+          "narration_text": "\"Please let me go!\" squeaked the little mouse. \"One day, I promise I will help you too.\"",
+          "script_type": "dialogue",
+          "script_version": 1,
+          "audio_url": "assets/the-lion-and-the-mouse/audio/scene_04_en_v1.mp3",
+          "duration_ms": 7278,
+          "voice": "en-US-AnaNeural",
+          "words": [
+            {
+              "index": 0,
+              "display": "\"Please",
+              "spoken": "Please",
+              "start_ms": 103,
+              "end_ms": 515
+            },
+            {
+              "index": 1,
+              "display": "let",
+              "spoken": "let",
+              "start_ms": 529,
+              "end_ms": 715
+            },
+            {
+              "index": 2,
+              "display": "me",
+              "spoken": "me",
+              "start_ms": 728,
+              "end_ms": 874
+            },
+            {
+              "index": 3,
+              "display": "go!\"",
+              "spoken": "go",
+              "start_ms": 888,
+              "end_ms": 1220
+            },
+            {
+              "index": 4,
+              "display": "squeaked",
+              "spoken": "squeaked",
+              "start_ms": 1486,
+              "end_ms": 2018
+            },
+            {
+              "index": 5,
+              "display": "the",
+              "spoken": "the",
+              "start_ms": 2031,
+              "end_ms": 2164
+            },
+            {
+              "index": 6,
+              "display": "little",
+              "spoken": "little",
+              "start_ms": 2178,
+              "end_ms": 2471
+            },
+            {
+              "index": 7,
+              "display": "mouse.",
+              "spoken": "mouse",
+              "start_ms": 2484,
+              "end_ms": 3003
+            },
+            {
+              "index": 8,
+              "display": "\"One",
+              "spoken": "One",
+              "start_ms": 3923,
+              "end_ms": 4269
+            },
+            {
+              "index": 9,
+              "display": "day,",
+              "spoken": "day",
+              "start_ms": 4282,
+              "end_ms": 4614
+            },
+            {
+              "index": 10,
+              "display": "I",
+              "spoken": "I",
+              "start_ms": 4947,
+              "end_ms": 5080
+            },
+            {
+              "index": 11,
+              "display": "promise",
+              "spoken": "promise",
+              "start_ms": 5093,
+              "end_ms": 5718
+            },
+            {
+              "index": 12,
+              "display": "I",
+              "spoken": "I",
+              "start_ms": 5731,
+              "end_ms": 5851
+            },
+            {
+              "index": 13,
+              "display": "will",
+              "spoken": "will",
+              "start_ms": 5864,
+              "end_ms": 6050
+            },
+            {
+              "index": 14,
+              "display": "help",
+              "spoken": "help",
+              "start_ms": 6064,
+              "end_ms": 6330
+            },
+            {
+              "index": 15,
+              "display": "you",
+              "spoken": "you",
+              "start_ms": 6343,
+              "end_ms": 6516
+            },
+            {
+              "index": 16,
+              "display": "too.\"",
+              "spoken": "too",
+              "start_ms": 6529,
+              "end_ms": 6928
+            }
+          ]
+        },
+        "es": {
+          "narration_text": "\"¡Por favor, déjame ir!\" pidió el ratoncito. \"Prometo que algún día yo también te ayudaré.\"",
+          "script_type": "dialogue",
+          "script_version": 1,
+          "audio_url": "assets/the-lion-and-the-mouse/audio/scene_04_es_v1.mp3",
+          "duration_ms": 7065,
+          "voice": "es-MX-DaliaNeural",
+          "words": [
+            {
+              "index": 0,
+              "display": "\"¡Por",
+              "spoken": "Por",
+              "start_ms": 103,
+              "end_ms": 263
+            },
+            {
+              "index": 1,
+              "display": "favor,",
+              "spoken": "favor",
+              "start_ms": 276,
+              "end_ms": 675
+            },
+            {
+              "index": 2,
+              "display": "déjame",
+              "spoken": "déjame",
+              "start_ms": 1007,
+              "end_ms": 1512
+            },
+            {
+              "index": 3,
+              "display": "ir!\"",
+              "spoken": "ir",
+              "start_ms": 1526,
+              "end_ms": 1779
+            },
+            {
+              "index": 4,
+              "display": "pidió",
+              "spoken": "pidió",
+              "start_ms": 2151,
+              "end_ms": 2510
+            },
+            {
+              "index": 5,
+              "display": "el",
+              "spoken": "el",
+              "start_ms": 2523,
+              "end_ms": 2643
+            },
+            {
+              "index": 6,
+              "display": "ratoncito.",
+              "spoken": "ratoncito",
+              "start_ms": 2656,
+              "end_ms": 3361
+            },
+            {
+              "index": 7,
+              "display": "\"Prometo",
+              "spoken": "Prometo",
+              "start_ms": 4282,
+              "end_ms": 4708
+            },
+            {
+              "index": 8,
+              "display": "que",
+              "spoken": "que",
+              "start_ms": 4721,
+              "end_ms": 4814
+            },
+            {
+              "index": 9,
+              "display": "algún",
+              "spoken": "algún",
+              "start_ms": 4827,
+              "end_ms": 5159
+            },
+            {
+              "index": 10,
+              "display": "día",
+              "spoken": "día",
+              "start_ms": 5173,
+              "end_ms": 5466
+            },
+            {
+              "index": 11,
+              "display": "yo",
+              "spoken": "yo",
+              "start_ms": 5479,
+              "end_ms": 5652
+            },
+            {
+              "index": 12,
+              "display": "también",
+              "spoken": "también",
+              "start_ms": 5665,
+              "end_ms": 6144
+            },
+            {
+              "index": 13,
+              "display": "te",
+              "spoken": "te",
+              "start_ms": 6157,
+              "end_ms": 6237
+            },
+            {
+              "index": 14,
+              "display": "ayudaré.\"",
+              "spoken": "ayudaré",
+              "start_ms": 6223,
+              "end_ms": 6715
+            }
+          ]
+        },
+        "hi": {
+          "narration_text": "नन्हे चूहे ने विनती की, \"कृपया मुझे जाने दो! एक दिन मैं भी तुम्हारी मदद करूँगा।\"",
+          "script_type": "dialogue",
+          "script_version": 1,
+          "audio_url": "assets/the-lion-and-the-mouse/audio/scene_04_hi_v1.mp3",
+          "duration_ms": 7807,
+          "voice": "hi-IN-SwaraNeural",
+          "words": [
+            {
+              "index": 0,
+              "display": "नन्हे",
+              "spoken": "नन्हे",
+              "start_ms": 100,
+              "end_ms": 672
+            },
+            {
+              "index": 1,
+              "display": "चूहे",
+              "spoken": "चूहे",
+              "start_ms": 685,
+              "end_ms": 1031
+            },
+            {
+              "index": 2,
+              "display": "ने",
+              "spoken": "ने",
+              "start_ms": 1044,
+              "end_ms": 1217
+            },
+            {
+              "index": 3,
+              "display": "विनती",
+              "spoken": "विनती",
+              "start_ms": 1230,
+              "end_ms": 1682
+            },
+            {
+              "index": 4,
+              "display": "की,",
+              "spoken": "की",
+              "start_ms": 1696,
+              "end_ms": 2068
+            },
+            {
+              "index": 5,
+              "display": "\"कृपया",
+              "spoken": "कृपया",
+              "start_ms": 2307,
+              "end_ms": 2772
+            },
+            {
+              "index": 6,
+              "display": "मुझे",
+              "spoken": "मुझे",
+              "start_ms": 2786,
+              "end_ms": 3132
+            },
+            {
+              "index": 7,
+              "display": "जाने",
+              "spoken": "जाने",
+              "start_ms": 3145,
+              "end_ms": 3504
+            },
+            {
+              "index": 8,
+              "display": "दो!",
+              "spoken": "दो",
+              "start_ms": 3518,
+              "end_ms": 3877
+            },
+            {
+              "index": 9,
+              "display": "एक",
+              "spoken": "एक",
+              "start_ms": 4797,
+              "end_ms": 5183
+            },
+            {
+              "index": 10,
+              "display": "दिन",
+              "spoken": "दिन",
+              "start_ms": 5196,
+              "end_ms": 5449
+            },
+            {
+              "index": 11,
+              "display": "मैं",
+              "spoken": "मैं",
+              "start_ms": 5462,
+              "end_ms": 5661
+            },
+            {
+              "index": 12,
+              "display": "भी",
+              "spoken": "भी",
+              "start_ms": 5675,
+              "end_ms": 5888
+            },
+            {
+              "index": 13,
+              "display": "तुम्हारी",
+              "spoken": "तुम्हारी",
+              "start_ms": 5901,
+              "end_ms": 6393
+            },
+            {
+              "index": 14,
+              "display": "मदद",
+              "spoken": "मदद",
+              "start_ms": 6406,
+              "end_ms": 6765
+            },
+            {
+              "index": 15,
+              "display": "करूँगा।\"",
+              "spoken": "करूँगा",
+              "start_ms": 6779,
+              "end_ms": 7457
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scene_number": 5,
+      "title": "The Gentle Giant Laughs",
+      "mood": "joyful",
+      "setting": "Bright sunlit forest path with wildflowers",
+      "image": {
+        "url": "assets/the-lion-and-the-mouse/images/scene_05_v2.webp",
+        "width": 1152,
+        "height": 864,
+        "version": 2,
+        "alt": "The Gentle Giant Laughs"
+      },
+      "image_prompt": {
+        "prompt_text": "Joyful sunlit comic-art illustration of Leo the Lion sitting back with a hearty warm belly laugh, eyes crinkled happily and one giant paw raised kindly in a wave. On the mossy forest path, tiny Milo the Mouse in his red neckerchief leaps happily mid-hop, looking back over his shoulder with a grateful bright smile as yellow butterflies flutter nearby. Bright cheerful spring greens and golden sunlight.",
+        "aspect_ratio": "4:3",
+        "style_tags": "joyful, warm comedy, sunlit",
+        "version": 1
+      },
+      "content": {
+        "en": {
+          "narration_text": "The lion laughed warmly, lifted his big paw, and kindly let the happy little mouse go.",
+          "script_type": "voiceover",
+          "script_version": 1,
+          "audio_url": "assets/the-lion-and-the-mouse/audio/scene_05_en_v1.mp3",
+          "duration_ms": 6810,
+          "voice": "en-US-AnaNeural",
+          "words": [
+            {
+              "index": 0,
+              "display": "The",
+              "spoken": "The",
+              "start_ms": 103,
+              "end_ms": 289
+            },
+            {
+              "index": 1,
+              "display": "lion",
+              "spoken": "lion",
+              "start_ms": 303,
+              "end_ms": 795
+            },
+            {
+              "index": 2,
+              "display": "laughed",
+              "spoken": "laughed",
+              "start_ms": 808,
+              "end_ms": 1194
+            },
+            {
+              "index": 3,
+              "display": "warmly,",
+              "spoken": "warmly",
+              "start_ms": 1207,
+              "end_ms": 1805
+            },
+            {
+              "index": 4,
+              "display": "lifted",
+              "spoken": "lifted",
+              "start_ms": 2098,
+              "end_ms": 2537
+            },
+            {
+              "index": 5,
+              "display": "his",
+              "spoken": "his",
+              "start_ms": 2550,
+              "end_ms": 2776
+            },
+            {
+              "index": 6,
+              "display": "big",
+              "spoken": "big",
+              "start_ms": 2789,
+              "end_ms": 3082
+            },
+            {
+              "index": 7,
+              "display": "paw,",
+              "spoken": "paw",
+              "start_ms": 3095,
+              "end_ms": 3454
+            },
+            {
+              "index": 8,
+              "display": "and",
+              "spoken": "and",
+              "start_ms": 3787,
+              "end_ms": 3973
+            },
+            {
+              "index": 9,
+              "display": "kindly",
+              "spoken": "kindly",
+              "start_ms": 3986,
+              "end_ms": 4531
+            },
+            {
+              "index": 10,
+              "display": "let",
+              "spoken": "let",
+              "start_ms": 4545,
+              "end_ms": 4798
+            },
+            {
+              "index": 11,
+              "display": "the",
+              "spoken": "the",
+              "start_ms": 4811,
+              "end_ms": 4904
+            },
+            {
+              "index": 12,
+              "display": "happy",
+              "spoken": "happy",
+              "start_ms": 4917,
+              "end_ms": 5343
+            },
+            {
+              "index": 13,
+              "display": "little",
+              "spoken": "little",
+              "start_ms": 5356,
+              "end_ms": 5675
+            },
+            {
+              "index": 14,
+              "display": "mouse",
+              "spoken": "mouse",
+              "start_ms": 5688,
+              "end_ms": 6087
+            },
+            {
+              "index": 15,
+              "display": "go.",
+              "spoken": "go",
+              "start_ms": 6101,
+              "end_ms": 6460
+            }
+          ]
+        },
+        "es": {
+          "narration_text": "El león rió con ternura, levantó su gran pata y dejó libre al feliz ratoncito.",
+          "script_type": "voiceover",
+          "script_version": 1,
+          "audio_url": "assets/the-lion-and-the-mouse/audio/scene_05_es_v1.mp3",
+          "duration_ms": 5387,
+          "voice": "es-MX-DaliaNeural",
+          "words": [
+            {
+              "index": 0,
+              "display": "El",
+              "spoken": "El",
+              "start_ms": 103,
+              "end_ms": 249
+            },
+            {
+              "index": 1,
+              "display": "león",
+              "spoken": "león",
+              "start_ms": 263,
+              "end_ms": 556
+            },
+            {
+              "index": 2,
+              "display": "rió",
+              "spoken": "rió",
+              "start_ms": 569,
+              "end_ms": 782
+            },
+            {
+              "index": 3,
+              "display": "con",
+              "spoken": "con",
+              "start_ms": 795,
+              "end_ms": 981
+            },
+            {
+              "index": 4,
+              "display": "ternura,",
+              "spoken": "ternura",
+              "start_ms": 994,
+              "end_ms": 1420
+            },
+            {
+              "index": 5,
+              "display": "levantó",
+              "spoken": "levantó",
+              "start_ms": 1792,
+              "end_ms": 2191
+            },
+            {
+              "index": 6,
+              "display": "su",
+              "spoken": "su",
+              "start_ms": 2204,
+              "end_ms": 2337
+            },
+            {
+              "index": 7,
+              "display": "gran",
+              "spoken": "gran",
+              "start_ms": 2351,
+              "end_ms": 2644
+            },
+            {
+              "index": 8,
+              "display": "pata",
+              "spoken": "pata",
+              "start_ms": 2656,
+              "end_ms": 3015
+            },
+            {
+              "index": 9,
+              "display": "y",
+              "spoken": "y",
+              "start_ms": 3029,
+              "end_ms": 3109
+            },
+            {
+              "index": 10,
+              "display": "dejó",
+              "spoken": "dejó",
+              "start_ms": 3108,
+              "end_ms": 3427
+            },
+            {
+              "index": 11,
+              "display": "libre",
+              "spoken": "libre",
+              "start_ms": 3441,
+              "end_ms": 3787
+            },
+            {
+              "index": 12,
+              "display": "al",
+              "spoken": "al",
+              "start_ms": 3800,
+              "end_ms": 3933
+            },
+            {
+              "index": 13,
+              "display": "feliz",
+              "spoken": "feliz",
+              "start_ms": 3946,
+              "end_ms": 4358
+            },
+            {
+              "index": 14,
+              "display": "ratoncito.",
+              "spoken": "ratoncito",
+              "start_ms": 4372,
+              "end_ms": 5037
+            }
+          ]
+        },
+        "hi": {
+          "narration_text": "शेर मुस्कुराकर हँस पड़ा, उसने अपना बड़ा पंजा उठाया और नन्हे चूहे को खुशी-खुशी जाने दिया।",
+          "script_type": "voiceover",
+          "script_version": 1,
+          "audio_url": "assets/the-lion-and-the-mouse/audio/scene_05_hi_v1.mp3",
+          "duration_ms": 7817,
+          "voice": "hi-IN-SwaraNeural",
+          "words": [
+            {
+              "index": 0,
+              "display": "शेर",
+              "spoken": "शेर",
+              "start_ms": 100,
+              "end_ms": 605
+            },
+            {
+              "index": 1,
+              "display": "मुस्कुराकर",
+              "spoken": "मुस्कुराकर",
+              "start_ms": 619,
+              "end_ms": 1324
+            },
+            {
+              "index": 2,
+              "display": "हँस",
+              "spoken": "हँस",
+              "start_ms": 1337,
+              "end_ms": 1630
+            },
+            {
+              "index": 3,
+              "display": "पड़ा,",
+              "spoken": "पड़ा",
+              "start_ms": 1643,
+              "end_ms": 2082
+            },
+            {
+              "index": 4,
+              "display": "उसने",
+              "spoken": "उसने",
+              "start_ms": 2321,
+              "end_ms": 2786
+            },
+            {
+              "index": 5,
+              "display": "अपना",
+              "spoken": "अपना",
+              "start_ms": 2799,
+              "end_ms": 3185
+            },
+            {
+              "index": 6,
+              "display": "बड़ा",
+              "spoken": "बड़ा",
+              "start_ms": 3198,
+              "end_ms": 3517
+            },
+            {
+              "index": 7,
+              "display": "पंजा",
+              "spoken": "पंजा",
+              "start_ms": 3531,
+              "end_ms": 3943
+            },
+            {
+              "index": 8,
+              "display": "उठाया",
+              "spoken": "उठाया",
+              "start_ms": 3956,
+              "end_ms": 4581
+            },
+            {
+              "index": 9,
+              "display": "और",
+              "spoken": "और",
+              "start_ms": 4595,
+              "end_ms": 4834
+            },
+            {
+              "index": 10,
+              "display": "नन्हे",
+              "spoken": "नन्हे",
+              "start_ms": 4847,
+              "end_ms": 5312
+            },
+            {
+              "index": 11,
+              "display": "चूहे",
+              "spoken": "चूहे",
+              "start_ms": 5326,
+              "end_ms": 5658
+            },
+            {
+              "index": 12,
+              "display": "को",
+              "spoken": "को",
+              "start_ms": 5672,
+              "end_ms": 5898
+            },
+            {
+              "index": 13,
+              "display": "खुशी-खुशी",
+              "spoken": "खुशी-खुशी",
+              "start_ms": 5911,
+              "end_ms": 6696
+            },
+            {
+              "index": 14,
+              "display": "जाने",
+              "spoken": "जाने",
+              "start_ms": 6709,
+              "end_ms": 7015
+            },
+            {
+              "index": 15,
+              "display": "दिया।",
+              "spoken": "दिया",
+              "start_ms": 7028,
+              "end_ms": 7467
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scene_number": 6,
+      "title": "Trapped in the Hunter's Net",
+      "mood": "urgent",
+      "setting": "Shady emerald forest glade with thick woven rope net hanging from tall trees",
+      "image": {
+        "url": "assets/the-lion-and-the-mouse/images/scene_06_v1.webp",
+        "width": 1152,
+        "height": 864,
+        "version": 1,
+        "alt": "Trapped in the Hunter's Net"
+      },
+      "image_prompt": {
+        "prompt_text": "Dramatic comic-art illustration in a cooler shaded blue-green forest glade. Mighty Leo the Lion is tangled tightly inside a thick woven golden-brown rope net suspended just above the forest floor from sturdy tree branches. Leo stretches his head back with mouth open wide in a mighty echoing roar, worried expressive eyes, paws pushing against the knotted ropes. Scattered fallen leaves swirling in the air from his roar, dramatic shaft of afternoon light cutting through the canopy.",
+        "aspect_ratio": "4:3",
+        "style_tags": "suspense, dramatic lighting, rope net",
+        "version": 1
+      },
+      "content": {
+        "en": {
+          "narration_text": "A few days later, the lion got tangled in a strong rope net and roared loudly for help!",
+          "script_type": "voiceover",
+          "script_version": 1,
+          "audio_url": "assets/the-lion-and-the-mouse/audio/scene_06_en_v1.mp3",
+          "duration_ms": 6877,
+          "voice": "en-US-AnaNeural",
+          "words": [
+            {
+              "index": 0,
+              "display": "A",
+              "spoken": "A",
+              "start_ms": 103,
+              "end_ms": 223
+            },
+            {
+              "index": 1,
+              "display": "few",
+              "spoken": "few",
+              "start_ms": 236,
+              "end_ms": 529
+            },
+            {
+              "index": 2,
+              "display": "days",
+              "spoken": "days",
+              "start_ms": 542,
+              "end_ms": 914
+            },
+            {
+              "index": 3,
+              "display": "later,",
+              "spoken": "later",
+              "start_ms": 928,
+              "end_ms": 1380
+            },
+            {
+              "index": 4,
+              "display": "the",
+              "spoken": "the",
+              "start_ms": 1672,
+              "end_ms": 1818
+            },
+            {
+              "index": 5,
+              "display": "lion",
+              "spoken": "lion",
+              "start_ms": 1832,
+              "end_ms": 2284
+            },
+            {
+              "index": 6,
+              "display": "got",
+              "spoken": "got",
+              "start_ms": 2297,
+              "end_ms": 2603
+            },
+            {
+              "index": 7,
+              "display": "tangled",
+              "spoken": "tangled",
+              "start_ms": 2616,
+              "end_ms": 3201
+            },
+            {
+              "index": 8,
+              "display": "in",
+              "spoken": "in",
+              "start_ms": 3215,
+              "end_ms": 3348
+            },
+            {
+              "index": 9,
+              "display": "a",
+              "spoken": "a",
+              "start_ms": 3361,
+              "end_ms": 3441
+            },
+            {
+              "index": 10,
+              "display": "strong",
+              "spoken": "strong",
+              "start_ms": 3441,
+              "end_ms": 3986
+            },
+            {
+              "index": 11,
+              "display": "rope",
+              "spoken": "rope",
+              "start_ms": 3999,
+              "end_ms": 4318
+            },
+            {
+              "index": 12,
+              "display": "net",
+              "spoken": "net",
+              "start_ms": 4332,
+              "end_ms": 4691
+            },
+            {
+              "index": 13,
+              "display": "and",
+              "spoken": "and",
+              "start_ms": 4704,
+              "end_ms": 4917
+            },
+            {
+              "index": 14,
+              "display": "roared",
+              "spoken": "roared",
+              "start_ms": 4930,
+              "end_ms": 5302
+            },
+            {
+              "index": 15,
+              "display": "loudly",
+              "spoken": "loudly",
+              "start_ms": 5316,
+              "end_ms": 5861
+            },
+            {
+              "index": 16,
+              "display": "for",
+              "spoken": "for",
+              "start_ms": 5874,
+              "end_ms": 6087
+            },
+            {
+              "index": 17,
+              "display": "help!",
+              "spoken": "help",
+              "start_ms": 6101,
+              "end_ms": 6527
+            }
+          ]
+        },
+        "es": {
+          "narration_text": "Días después, el león quedó atrapado en una fuerte red de cuerdas y rugió pidiendo ayuda.",
+          "script_type": "voiceover",
+          "script_version": 1,
+          "audio_url": "assets/the-lion-and-the-mouse/audio/scene_06_es_v1.mp3",
+          "duration_ms": 5785,
+          "voice": "es-MX-DaliaNeural",
+          "words": [
+            {
+              "index": 0,
+              "display": "Días",
+              "spoken": "Días",
+              "start_ms": 103,
+              "end_ms": 449
+            },
+            {
+              "index": 1,
+              "display": "después,",
+              "spoken": "después",
+              "start_ms": 462,
+              "end_ms": 954
+            },
+            {
+              "index": 2,
+              "display": "el",
+              "spoken": "el",
+              "start_ms": 1300,
+              "end_ms": 1420
+            },
+            {
+              "index": 3,
+              "display": "león",
+              "spoken": "león",
+              "start_ms": 1433,
+              "end_ms": 1646
+            },
+            {
+              "index": 4,
+              "display": "quedó",
+              "spoken": "quedó",
+              "start_ms": 1659,
+              "end_ms": 1898
+            },
+            {
+              "index": 5,
+              "display": "atrapado",
+              "spoken": "atrapado",
+              "start_ms": 1912,
+              "end_ms": 2417
+            },
+            {
+              "index": 6,
+              "display": "en",
+              "spoken": "en",
+              "start_ms": 2430,
+              "end_ms": 2523
+            },
+            {
+              "index": 7,
+              "display": "una",
+              "spoken": "una",
+              "start_ms": 2537,
+              "end_ms": 2723
+            },
+            {
+              "index": 8,
+              "display": "fuerte",
+              "spoken": "fuerte",
+              "start_ms": 2736,
+              "end_ms": 3122
+            },
+            {
+              "index": 9,
+              "display": "red",
+              "spoken": "red",
+              "start_ms": 3135,
+              "end_ms": 3348
+            },
+            {
+              "index": 10,
+              "display": "de",
+              "spoken": "de",
+              "start_ms": 3361,
+              "end_ms": 3467
+            },
+            {
+              "index": 11,
+              "display": "cuerdas",
+              "spoken": "cuerdas",
+              "start_ms": 3481,
+              "end_ms": 4039
+            },
+            {
+              "index": 12,
+              "display": "y",
+              "spoken": "y",
+              "start_ms": 4053,
+              "end_ms": 4133
+            },
+            {
+              "index": 13,
+              "display": "rugió",
+              "spoken": "rugió",
+              "start_ms": 4146,
+              "end_ms": 4518
+            },
+            {
+              "index": 14,
+              "display": "pidiendo",
+              "spoken": "pidiendo",
+              "start_ms": 4531,
+              "end_ms": 5010
+            },
+            {
+              "index": 15,
+              "display": "ayuda.",
+              "spoken": "ayuda",
+              "start_ms": 5023,
+              "end_ms": 5435
+            }
+          ]
+        },
+        "hi": {
+          "narration_text": "कुछ दिनों बाद शेर एक मज़बूत रस्सी के जाल में फँस गया और मदद के लिए ज़ोर से दहाड़ा!",
+          "script_type": "voiceover",
+          "script_version": 1,
+          "audio_url": "assets/the-lion-and-the-mouse/audio/scene_06_hi_v1.mp3",
+          "duration_ms": 7152,
+          "voice": "hi-IN-SwaraNeural",
+          "words": [
+            {
+              "index": 0,
+              "display": "कुछ",
+              "spoken": "कुछ",
+              "start_ms": 100,
+              "end_ms": 486
+            },
+            {
+              "index": 1,
+              "display": "दिनों",
+              "spoken": "दिनों",
+              "start_ms": 499,
+              "end_ms": 858
+            },
+            {
+              "index": 2,
+              "display": "बाद",
+              "spoken": "बाद",
+              "start_ms": 871,
+              "end_ms": 1203
+            },
+            {
+              "index": 3,
+              "display": "शेर",
+              "spoken": "शेर",
+              "start_ms": 1217,
+              "end_ms": 1589
+            },
+            {
+              "index": 4,
+              "display": "एक",
+              "spoken": "एक",
+              "start_ms": 1603,
+              "end_ms": 1842
+            },
+            {
+              "index": 5,
+              "display": "मज़बूत",
+              "spoken": "मज़बूत",
+              "start_ms": 1855,
+              "end_ms": 2453
+            },
+            {
+              "index": 6,
+              "display": "रस्सी",
+              "spoken": "रस्सी",
+              "start_ms": 2467,
+              "end_ms": 2893
+            },
+            {
+              "index": 7,
+              "display": "के",
+              "spoken": "के",
+              "start_ms": 2906,
+              "end_ms": 3105
+            },
+            {
+              "index": 8,
+              "display": "जाल",
+              "spoken": "जाल",
+              "start_ms": 3119,
+              "end_ms": 3425
+            },
+            {
+              "index": 9,
+              "display": "में",
+              "spoken": "में",
+              "start_ms": 3438,
+              "end_ms": 3664
+            },
+            {
+              "index": 10,
+              "display": "फँस",
+              "spoken": "फँस",
+              "start_ms": 3677,
+              "end_ms": 4103
+            },
+            {
+              "index": 11,
+              "display": "गया",
+              "spoken": "गया",
+              "start_ms": 4116,
+              "end_ms": 4475
+            },
+            {
+              "index": 12,
+              "display": "और",
+              "spoken": "और",
+              "start_ms": 4488,
+              "end_ms": 4727
+            },
+            {
+              "index": 13,
+              "display": "मदद",
+              "spoken": "मदद",
+              "start_ms": 4741,
+              "end_ms": 5100
+            },
+            {
+              "index": 14,
+              "display": "के",
+              "spoken": "के",
+              "start_ms": 5113,
+              "end_ms": 5246
+            },
+            {
+              "index": 15,
+              "display": "लिए",
+              "spoken": "लिए",
+              "start_ms": 5260,
+              "end_ms": 5566
+            },
+            {
+              "index": 16,
+              "display": "ज़ोर",
+              "spoken": "ज़ोर",
+              "start_ms": 5579,
+              "end_ms": 5925
+            },
+            {
+              "index": 17,
+              "display": "से",
+              "spoken": "से",
+              "start_ms": 5938,
+              "end_ms": 6124
+            },
+            {
+              "index": 18,
+              "display": "दहाड़ा!",
+              "spoken": "दहाड़ा",
+              "start_ms": 6137,
+              "end_ms": 6802
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scene_number": 7,
+      "title": "Tiny Teeth to the Rescue",
+      "mood": "heroic",
+      "setting": "Close on the rope net in the forest glade",
+      "image": {
+        "url": "assets/the-lion-and-the-mouse/images/scene_07_v1.webp",
+        "width": 1152,
+        "height": 864,
+        "version": 1,
+        "alt": "Tiny Teeth to the Rescue"
+      },
+      "image_prompt": {
+        "prompt_text": "Heroic close-up comic-art action scene of determined tiny Milo the Mouse perched boldly on a thick braided rope of the hunter's net, crimson neckerchief streaming slightly, eyes narrowed with brave focus as he chews vigorously right through a big rope knot with frayed fibers snapping apart. Behind the net ropes, Leo the Lion watches in amazed gratitude with wide hopeful golden eyes. Energetic sunlit rim light highlighting tiny hero Milo.",
+        "aspect_ratio": "4:3",
+        "style_tags": "heroic, dynamic close-up, rescue",
+        "version": 1
+      },
+      "content": {
+        "en": {
+          "narration_text": "Hearing his friend, the brave little mouse raced back and chewed through the thick ropes!",
+          "script_type": "voiceover",
+          "script_version": 1,
+          "audio_url": "assets/the-lion-and-the-mouse/audio/scene_07_en_v1.mp3",
+          "duration_ms": 5958,
+          "voice": "en-US-AnaNeural",
+          "words": [
+            {
+              "index": 0,
+              "display": "Hearing",
+              "spoken": "Hearing",
+              "start_ms": 103,
+              "end_ms": 555
+            },
+            {
+              "index": 1,
+              "display": "his",
+              "spoken": "his",
+              "start_ms": 569,
+              "end_ms": 795
+            },
+            {
+              "index": 2,
+              "display": "friend,",
+              "spoken": "friend",
+              "start_ms": 808,
+              "end_ms": 1287
+            },
+            {
+              "index": 3,
+              "display": "the",
+              "spoken": "the",
+              "start_ms": 1619,
+              "end_ms": 1752
+            },
+            {
+              "index": 4,
+              "display": "brave",
+              "spoken": "brave",
+              "start_ms": 1765,
+              "end_ms": 2204
+            },
+            {
+              "index": 5,
+              "display": "little",
+              "spoken": "little",
+              "start_ms": 2218,
+              "end_ms": 2524
+            },
+            {
+              "index": 6,
+              "display": "mouse",
+              "spoken": "mouse",
+              "start_ms": 2537,
+              "end_ms": 2936
+            },
+            {
+              "index": 7,
+              "display": "raced",
+              "spoken": "raced",
+              "start_ms": 2949,
+              "end_ms": 3335
+            },
+            {
+              "index": 8,
+              "display": "back",
+              "spoken": "back",
+              "start_ms": 3348,
+              "end_ms": 3694
+            },
+            {
+              "index": 9,
+              "display": "and",
+              "spoken": "and",
+              "start_ms": 3707,
+              "end_ms": 3880
+            },
+            {
+              "index": 10,
+              "display": "chewed",
+              "spoken": "chewed",
+              "start_ms": 3893,
+              "end_ms": 4279
+            },
+            {
+              "index": 11,
+              "display": "through",
+              "spoken": "through",
+              "start_ms": 4292,
+              "end_ms": 4531
+            },
+            {
+              "index": 12,
+              "display": "the",
+              "spoken": "the",
+              "start_ms": 4545,
+              "end_ms": 4665
+            },
+            {
+              "index": 13,
+              "display": "thick",
+              "spoken": "thick",
+              "start_ms": 4678,
+              "end_ms": 5010
+            },
+            {
+              "index": 14,
+              "display": "ropes!",
+              "spoken": "ropes",
+              "start_ms": 5023,
+              "end_ms": 5608
+            }
+          ]
+        },
+        "es": {
+          "narration_text": "Al oír a su amigo, el valiente ratoncito corrió y mordió sin parar las gruesas cuerdas.",
+          "script_type": "voiceover",
+          "script_version": 1,
+          "audio_url": "assets/the-lion-and-the-mouse/audio/scene_07_es_v1.mp3",
+          "duration_ms": 5785,
+          "voice": "es-MX-DaliaNeural",
+          "words": [
+            {
+              "index": 0,
+              "display": "Al",
+              "spoken": "Al",
+              "start_ms": 103,
+              "end_ms": 302
+            },
+            {
+              "index": 1,
+              "display": "oír",
+              "spoken": "oír",
+              "start_ms": 316,
+              "end_ms": 569
+            },
+            {
+              "index": 2,
+              "display": "a",
+              "spoken": "a",
+              "start_ms": 582,
+              "end_ms": 662
+            },
+            {
+              "index": 3,
+              "display": "su",
+              "spoken": "su",
+              "start_ms": 635,
+              "end_ms": 768
+            },
+            {
+              "index": 4,
+              "display": "amigo,",
+              "spoken": "amigo",
+              "start_ms": 781,
+              "end_ms": 1140
+            },
+            {
+              "index": 5,
+              "display": "el",
+              "spoken": "el",
+              "start_ms": 1486,
+              "end_ms": 1632
+            },
+            {
+              "index": 6,
+              "display": "valiente",
+              "spoken": "valiente",
+              "start_ms": 1646,
+              "end_ms": 2072
+            },
+            {
+              "index": 7,
+              "display": "ratoncito",
+              "spoken": "ratoncito",
+              "start_ms": 2085,
+              "end_ms": 2710
+            },
+            {
+              "index": 8,
+              "display": "corrió",
+              "spoken": "corrió",
+              "start_ms": 2723,
+              "end_ms": 3109
+            },
+            {
+              "index": 9,
+              "display": "y",
+              "spoken": "y",
+              "start_ms": 3122,
+              "end_ms": 3202
+            },
+            {
+              "index": 10,
+              "display": "mordió",
+              "spoken": "mordió",
+              "start_ms": 3215,
+              "end_ms": 3627
+            },
+            {
+              "index": 11,
+              "display": "sin",
+              "spoken": "sin",
+              "start_ms": 3640,
+              "end_ms": 3839
+            },
+            {
+              "index": 12,
+              "display": "parar",
+              "spoken": "parar",
+              "start_ms": 3853,
+              "end_ms": 4159
+            },
+            {
+              "index": 13,
+              "display": "las",
+              "spoken": "las",
+              "start_ms": 4172,
+              "end_ms": 4358
+            },
+            {
+              "index": 14,
+              "display": "gruesas",
+              "spoken": "gruesas",
+              "start_ms": 4372,
+              "end_ms": 4784
+            },
+            {
+              "index": 15,
+              "display": "cuerdas.",
+              "spoken": "cuerdas",
+              "start_ms": 4797,
+              "end_ms": 5435
+            }
+          ]
+        },
+        "hi": {
+          "narration_text": "अपने दोस्त की आवाज़ सुनकर बहादुर चूहा दौड़ा आया और अपने तेज़ दाँतों से मोटी रस्सियाँ काट दीं!",
+          "script_type": "voiceover",
+          "script_version": 1,
+          "audio_url": "assets/the-lion-and-the-mouse/audio/scene_07_hi_v1.mp3",
+          "duration_ms": 7764,
+          "voice": "hi-IN-SwaraNeural",
+          "words": [
+            {
+              "index": 0,
+              "display": "अपने",
+              "spoken": "अपने",
+              "start_ms": 100,
+              "end_ms": 565
+            },
+            {
+              "index": 1,
+              "display": "दोस्त",
+              "spoken": "दोस्त",
+              "start_ms": 579,
+              "end_ms": 991
+            },
+            {
+              "index": 2,
+              "display": "की",
+              "spoken": "की",
+              "start_ms": 1004,
+              "end_ms": 1257
+            },
+            {
+              "index": 3,
+              "display": "आवाज़",
+              "spoken": "आवाज़",
+              "start_ms": 1270,
+              "end_ms": 1722
+            },
+            {
+              "index": 4,
+              "display": "सुनकर",
+              "spoken": "सुनकर",
+              "start_ms": 1736,
+              "end_ms": 2175
+            },
+            {
+              "index": 5,
+              "display": "बहादुर",
+              "spoken": "बहादुर",
+              "start_ms": 2188,
+              "end_ms": 2720
+            },
+            {
+              "index": 6,
+              "display": "चूहा",
+              "spoken": "चूहा",
+              "start_ms": 2733,
+              "end_ms": 3119
+            },
+            {
+              "index": 7,
+              "display": "दौड़ा",
+              "spoken": "दौड़ा",
+              "start_ms": 3132,
+              "end_ms": 3597
+            },
+            {
+              "index": 8,
+              "display": "आया",
+              "spoken": "आया",
+              "start_ms": 3611,
+              "end_ms": 4023
+            },
+            {
+              "index": 9,
+              "display": "और",
+              "spoken": "और",
+              "start_ms": 4036,
+              "end_ms": 4289
+            },
+            {
+              "index": 10,
+              "display": "अपने",
+              "spoken": "अपने",
+              "start_ms": 4302,
+              "end_ms": 4674
+            },
+            {
+              "index": 11,
+              "display": "तेज़",
+              "spoken": "तेज़",
+              "start_ms": 4688,
+              "end_ms": 5047
+            },
+            {
+              "index": 12,
+              "display": "दाँतों",
+              "spoken": "दाँतों",
+              "start_ms": 5060,
+              "end_ms": 5512
+            },
+            {
+              "index": 13,
+              "display": "से",
+              "spoken": "से",
+              "start_ms": 5526,
+              "end_ms": 5699
+            },
+            {
+              "index": 14,
+              "display": "मोटी",
+              "spoken": "मोटी",
+              "start_ms": 5712,
+              "end_ms": 6138
+            },
+            {
+              "index": 15,
+              "display": "रस्सियाँ",
+              "spoken": "रस्सियाँ",
+              "start_ms": 6151,
+              "end_ms": 6670
+            },
+            {
+              "index": 16,
+              "display": "काट",
+              "spoken": "काट",
+              "start_ms": 6682,
+              "end_ms": 7001
+            },
+            {
+              "index": 17,
+              "display": "दीं!",
+              "spoken": "दीं",
+              "start_ms": 7015,
+              "end_ms": 7414
+            }
+          ]
+        }
+      }
+    },
+    {
+      "scene_number": 8,
+      "title": "Best Friends Forever",
+      "mood": "heartwarming",
+      "setting": "Warm golden-hour forest hilltop overlooking the woods",
+      "image": {
+        "url": "assets/the-lion-and-the-mouse/images/scene_08_v1.webp",
+        "width": 1152,
+        "height": 864,
+        "version": 1,
+        "alt": "Best Friends Forever"
+      },
+      "image_prompt": {
+        "prompt_text": "Heartwarming golden-hour finale comic-art illustration in a glowing forest clearing with the severed rope net lying harmlessly on the mossy ground behind them. Leo the Lion stands tall and proud, smiling gently with warm loving eyes as tiny Milo the Mouse in his bright crimson neckerchief sits happily perched right on Leo's golden shoulder, giving Leo's fluffy rust-orange mane a cheerful little hug. Warm sunset amber and peach sky peeking through lush emerald trees, magical fireflies and wildflowers glowing around them.",
+        "aspect_ratio": "4:3",
+        "style_tags": "heartwarming, golden hour, finale, cover-worthy",
+        "version": 1
+      },
+      "content": {
+        "en": {
+          "narration_text": "Snap! The net fell open, and the mighty lion and tiny mouse became best friends forever.",
+          "script_type": "voiceover",
+          "script_version": 1,
+          "audio_url": "assets/the-lion-and-the-mouse/audio/scene_08_en_v1.mp3",
+          "duration_ms": 8023,
+          "voice": "en-US-AnaNeural",
+          "words": [
+            {
+              "index": 0,
+              "display": "Snap!",
+              "spoken": "Snap",
+              "start_ms": 103,
+              "end_ms": 741
+            },
+            {
+              "index": 1,
+              "display": "The",
+              "spoken": "The",
+              "start_ms": 1662,
+              "end_ms": 1808
+            },
+            {
+              "index": 2,
+              "display": "net",
+              "spoken": "net",
+              "start_ms": 1822,
+              "end_ms": 2141
+            },
+            {
+              "index": 3,
+              "display": "fell",
+              "spoken": "fell",
+              "start_ms": 2154,
+              "end_ms": 2526
+            },
+            {
+              "index": 4,
+              "display": "open,",
+              "spoken": "open",
+              "start_ms": 2540,
+              "end_ms": 3005
+            },
+            {
+              "index": 5,
+              "display": "and",
+              "spoken": "and",
+              "start_ms": 3311,
+              "end_ms": 3444
+            },
+            {
+              "index": 6,
+              "display": "the",
+              "spoken": "the",
+              "start_ms": 3457,
+              "end_ms": 3550
+            },
+            {
+              "index": 7,
+              "display": "mighty",
+              "spoken": "mighty",
+              "start_ms": 3564,
+              "end_ms": 3976
+            },
+            {
+              "index": 8,
+              "display": "lion",
+              "spoken": "lion",
+              "start_ms": 3989,
+              "end_ms": 4547
+            },
+            {
+              "index": 9,
+              "display": "and",
+              "spoken": "and",
+              "start_ms": 4561,
+              "end_ms": 4747
+            },
+            {
+              "index": 10,
+              "display": "tiny",
+              "spoken": "tiny",
+              "start_ms": 4761,
+              "end_ms": 5187
+            },
+            {
+              "index": 11,
+              "display": "mouse",
+              "spoken": "mouse",
+              "start_ms": 5199,
+              "end_ms": 5638
+            },
+            {
+              "index": 12,
+              "display": "became",
+              "spoken": "became",
+              "start_ms": 5652,
+              "end_ms": 6131
+            },
+            {
+              "index": 13,
+              "display": "best",
+              "spoken": "best",
+              "start_ms": 6144,
+              "end_ms": 6543
+            },
+            {
+              "index": 14,
+              "display": "friends",
+              "spoken": "friends",
+              "start_ms": 6556,
+              "end_ms": 7008
+            },
+            {
+              "index": 15,
+              "display": "forever.",
+              "spoken": "forever",
+              "start_ms": 7021,
+              "end_ms": 7673
+            }
+          ]
+        },
+        "es": {
+          "narration_text": "¡La red se abrió y el poderoso león y el pequeño ratón fueron mejores amigos para siempre!",
+          "script_type": "voiceover",
+          "script_version": 1,
+          "audio_url": "assets/the-lion-and-the-mouse/audio/scene_08_es_v1.mp3",
+          "duration_ms": 5387,
+          "voice": "es-MX-DaliaNeural",
+          "words": [
+            {
+              "index": 0,
+              "display": "¡La",
+              "spoken": "La",
+              "start_ms": 103,
+              "end_ms": 276
+            },
+            {
+              "index": 1,
+              "display": "red",
+              "spoken": "red",
+              "start_ms": 289,
+              "end_ms": 515
+            },
+            {
+              "index": 2,
+              "display": "se",
+              "spoken": "se",
+              "start_ms": 529,
+              "end_ms": 649
+            },
+            {
+              "index": 3,
+              "display": "abrió",
+              "spoken": "abrió",
+              "start_ms": 662,
+              "end_ms": 941
+            },
+            {
+              "index": 4,
+              "display": "y",
+              "spoken": "y",
+              "start_ms": 954,
+              "end_ms": 1060
+            },
+            {
+              "index": 5,
+              "display": "el",
+              "spoken": "el",
+              "start_ms": 1074,
+              "end_ms": 1167
+            },
+            {
+              "index": 6,
+              "display": "poderoso",
+              "spoken": "poderoso",
+              "start_ms": 1180,
+              "end_ms": 1699
+            },
+            {
+              "index": 7,
+              "display": "león",
+              "spoken": "león",
+              "start_ms": 1712,
+              "end_ms": 2058
+            },
+            {
+              "index": 8,
+              "display": "y",
+              "spoken": "y",
+              "start_ms": 2071,
+              "end_ms": 2151
+            },
+            {
+              "index": 9,
+              "display": "el",
+              "spoken": "el",
+              "start_ms": 2124,
+              "end_ms": 2230
+            },
+            {
+              "index": 10,
+              "display": "pequeño",
+              "spoken": "pequeño",
+              "start_ms": 2244,
+              "end_ms": 2670
+            },
+            {
+              "index": 11,
+              "display": "ratón",
+              "spoken": "ratón",
+              "start_ms": 2683,
+              "end_ms": 3069
+            },
+            {
+              "index": 12,
+              "display": "fueron",
+              "spoken": "fueron",
+              "start_ms": 3082,
+              "end_ms": 3375
+            },
+            {
+              "index": 13,
+              "display": "mejores",
+              "spoken": "mejores",
+              "start_ms": 3388,
+              "end_ms": 3867
+            },
+            {
+              "index": 14,
+              "display": "amigos",
+              "spoken": "amigos",
+              "start_ms": 3880,
+              "end_ms": 4332
+            },
+            {
+              "index": 15,
+              "display": "para",
+              "spoken": "para",
+              "start_ms": 4345,
+              "end_ms": 4544
+            },
+            {
+              "index": 16,
+              "display": "siempre!",
+              "spoken": "siempre",
+              "start_ms": 4558,
+              "end_ms": 5037
+            }
+          ]
+        },
+        "hi": {
+          "narration_text": "जाल खुल गया और शक्तिशाली शेर और नन्हा चूहा हमेशा के लिए सबसे अच्छे दोस्त बन गए।",
+          "script_type": "voiceover",
+          "script_version": 1,
+          "audio_url": "assets/the-lion-and-the-mouse/audio/scene_08_hi_v1.mp3",
+          "duration_ms": 7564,
+          "voice": "hi-IN-SwaraNeural",
+          "words": [
+            {
+              "index": 0,
+              "display": "जाल",
+              "spoken": "जाल",
+              "start_ms": 100,
+              "end_ms": 632
+            },
+            {
+              "index": 1,
+              "display": "खुल",
+              "spoken": "खुल",
+              "start_ms": 645,
+              "end_ms": 924
+            },
+            {
+              "index": 2,
+              "display": "गया",
+              "spoken": "गया",
+              "start_ms": 938,
+              "end_ms": 1284
+            },
+            {
+              "index": 3,
+              "display": "और",
+              "spoken": "और",
+              "start_ms": 1297,
+              "end_ms": 1523
+            },
+            {
+              "index": 4,
+              "display": "शक्तिशाली",
+              "spoken": "शक्तिशाली",
+              "start_ms": 1536,
+              "end_ms": 2387
+            },
+            {
+              "index": 5,
+              "display": "शेर",
+              "spoken": "शेर",
+              "start_ms": 2401,
+              "end_ms": 2800
+            },
+            {
+              "index": 6,
+              "display": "और",
+              "spoken": "और",
+              "start_ms": 2813,
+              "end_ms": 3079
+            },
+            {
+              "index": 7,
+              "display": "नन्हा",
+              "spoken": "नन्हा",
+              "start_ms": 3092,
+              "end_ms": 3584
+            },
+            {
+              "index": 8,
+              "display": "चूहा",
+              "spoken": "चूहा",
+              "start_ms": 3597,
+              "end_ms": 3996
+            },
+            {
+              "index": 9,
+              "display": "हमेशा",
+              "spoken": "हमेशा",
+              "start_ms": 4010,
+              "end_ms": 4648
+            },
+            {
+              "index": 10,
+              "display": "के",
+              "spoken": "के",
+              "start_ms": 4661,
+              "end_ms": 4807
+            },
+            {
+              "index": 11,
+              "display": "लिए",
+              "spoken": "लिए",
+              "start_ms": 4821,
+              "end_ms": 5127
+            },
+            {
+              "index": 12,
+              "display": "सबसे",
+              "spoken": "सबसे",
+              "start_ms": 5140,
+              "end_ms": 5738
+            },
+            {
+              "index": 13,
+              "display": "अच्छे",
+              "spoken": "अच्छे",
+              "start_ms": 5752,
+              "end_ms": 6151
+            },
+            {
+              "index": 14,
+              "display": "दोस्त",
+              "spoken": "दोस्त",
+              "start_ms": 6164,
+              "end_ms": 6590
+            },
+            {
+              "index": 15,
+              "display": "बन",
+              "spoken": "बन",
+              "start_ms": 6603,
+              "end_ms": 6829
+            },
+            {
+              "index": 16,
+              "display": "गए।",
+              "spoken": "गए",
+              "start_ms": 6842,
+              "end_ms": 7214
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "featured_words": {
+    "en": [
+      {
+        "word": "Deep",
+        "scene_number": 1,
+        "audio_url": "assets/the-lion-and-the-mouse/audio/scene_01_en_v1.mp3",
+        "start_ms": 103,
+        "end_ms": 435
+      },
+      {
+        "word": "sunny",
+        "scene_number": 1,
+        "audio_url": "assets/the-lion-and-the-mouse/audio/scene_01_en_v1.mp3",
+        "start_ms": 688,
+        "end_ms": 1140
+      },
+      {
+        "word": "forest",
+        "scene_number": 1,
+        "audio_url": "assets/the-lion-and-the-mouse/audio/scene_01_en_v1.mp3",
+        "start_ms": 1154,
+        "end_ms": 1832
+      },
+      {
+        "word": "mighty",
+        "scene_number": 1,
+        "audio_url": "assets/the-lion-and-the-mouse/audio/scene_01_en_v1.mp3",
+        "start_ms": 2231,
+        "end_ms": 2657
+      },
+      {
+        "word": "lion",
+        "scene_number": 1,
+        "audio_url": "assets/the-lion-and-the-mouse/audio/scene_01_en_v1.mp3",
+        "start_ms": 2670,
+        "end_ms": 3175
+      },
+      {
+        "word": "slept",
+        "scene_number": 1,
+        "audio_url": "assets/the-lion-and-the-mouse/audio/scene_01_en_v1.mp3",
+        "start_ms": 3188,
+        "end_ms": 3667
+      },
+      {
+        "word": "soundly",
+        "scene_number": 1,
+        "audio_url": "assets/the-lion-and-the-mouse/audio/scene_01_en_v1.mp3",
+        "start_ms": 3680,
+        "end_ms": 4332
+      },
+      {
+        "word": "under",
+        "scene_number": 1,
+        "audio_url": "assets/the-lion-and-the-mouse/audio/scene_01_en_v1.mp3",
+        "start_ms": 4345,
+        "end_ms": 4691
+      },
+      {
+        "word": "shady",
+        "scene_number": 1,
+        "audio_url": "assets/the-lion-and-the-mouse/audio/scene_01_en_v1.mp3",
+        "start_ms": 4784,
+        "end_ms": 5249
+      },
+      {
+        "word": "green",
+        "scene_number": 1,
+        "audio_url": "assets/the-lion-and-the-mouse/audio/scene_01_en_v1.mp3",
+        "start_ms": 5263,
+        "end_ms": 5662
+      },
+      {
+        "word": "tree",
+        "scene_number": 1,
+        "audio_url": "assets/the-lion-and-the-mouse/audio/scene_01_en_v1.mp3",
+        "start_ms": 5675,
+        "end_ms": 6127
+      },
+      {
+        "word": "playful",
+        "scene_number": 2,
+        "audio_url": "assets/the-lion-and-the-mouse/audio/scene_02_en_v1.mp3",
+        "start_ms": 223,
+        "end_ms": 795
+      }
+    ],
+    "es": [
+      {
+        "word": "bosque",
+        "scene_number": 1,
+        "audio_url": "assets/the-lion-and-the-mouse/audio/scene_01_es_v1.mp3",
+        "start_ms": 409,
+        "end_ms": 688
+      },
+      {
+        "word": "soleado",
+        "scene_number": 1,
+        "audio_url": "assets/the-lion-and-the-mouse/audio/scene_01_es_v1.mp3",
+        "start_ms": 702,
+        "end_ms": 1207
+      },
+      {
+        "word": "gran",
+        "scene_number": 1,
+        "audio_url": "assets/the-lion-and-the-mouse/audio/scene_01_es_v1.mp3",
+        "start_ms": 1699,
+        "end_ms": 1925
+      },
+      {
+        "word": "león",
+        "scene_number": 1,
+        "audio_url": "assets/the-lion-and-the-mouse/audio/scene_01_es_v1.mp3",
+        "start_ms": 1938,
+        "end_ms": 2244
+      },
+      {
+        "word": "dormía",
+        "scene_number": 1,
+        "audio_url": "assets/the-lion-and-the-mouse/audio/scene_01_es_v1.mp3",
+        "start_ms": 2257,
+        "end_ms": 2643
+      },
+      {
+        "word": "profundamente",
+        "scene_number": 1,
+        "audio_url": "assets/the-lion-and-the-mouse/audio/scene_01_es_v1.mp3",
+        "start_ms": 2656,
+        "end_ms": 3520
+      },
+      {
+        "word": "bajo",
+        "scene_number": 1,
+        "audio_url": "assets/the-lion-and-the-mouse/audio/scene_01_es_v1.mp3",
+        "start_ms": 3534,
+        "end_ms": 3813
+      },
+      {
+        "word": "árbol",
+        "scene_number": 1,
+        "audio_url": "assets/the-lion-and-the-mouse/audio/scene_01_es_v1.mp3",
+        "start_ms": 4053,
+        "end_ms": 4372
+      },
+      {
+        "word": "verde",
+        "scene_number": 1,
+        "audio_url": "assets/the-lion-and-the-mouse/audio/scene_01_es_v1.mp3",
+        "start_ms": 4385,
+        "end_ms": 4784
+      },
+      {
+        "word": "fresco",
+        "scene_number": 1,
+        "audio_url": "assets/the-lion-and-the-mouse/audio/scene_01_es_v1.mp3",
+        "start_ms": 4890,
+        "end_ms": 5409
+      },
+      {
+        "word": "ratoncito",
+        "scene_number": 2,
+        "audio_url": "assets/the-lion-and-the-mouse/audio/scene_02_es_v1.mp3",
+        "start_ms": 249,
+        "end_ms": 834
+      },
+      {
+        "word": "juguetón",
+        "scene_number": 2,
+        "audio_url": "assets/the-lion-and-the-mouse/audio/scene_02_es_v1.mp3",
+        "start_ms": 848,
+        "end_ms": 1287
+      }
+    ],
+    "hi": [
+      {
+        "word": "सुनहरे",
+        "scene_number": 1,
+        "audio_url": "assets/the-lion-and-the-mouse/audio/scene_01_hi_v1.mp3",
+        "start_ms": 579,
+        "end_ms": 1098
+      },
+      {
+        "word": "जंगल",
+        "scene_number": 1,
+        "audio_url": "assets/the-lion-and-the-mouse/audio/scene_01_hi_v1.mp3",
+        "start_ms": 1111,
+        "end_ms": 1510
+      },
+      {
+        "word": "शक्तिशाली",
+        "scene_number": 1,
+        "audio_url": "assets/the-lion-and-the-mouse/audio/scene_01_hi_v1.mp3",
+        "start_ms": 2095,
+        "end_ms": 2933
+      },
+      {
+        "word": "छायादार",
+        "scene_number": 1,
+        "audio_url": "assets/the-lion-and-the-mouse/audio/scene_01_hi_v1.mp3",
+        "start_ms": 3345,
+        "end_ms": 4010
+      },
+      {
+        "word": "पेड़",
+        "scene_number": 1,
+        "audio_url": "assets/the-lion-and-the-mouse/audio/scene_01_hi_v1.mp3",
+        "start_ms": 4448,
+        "end_ms": 4807
+      },
+      {
+        "word": "नीचे",
+        "scene_number": 1,
+        "audio_url": "assets/the-lion-and-the-mouse/audio/scene_01_hi_v1.mp3",
+        "start_ms": 4994,
+        "end_ms": 5459
+      },
+      {
+        "word": "गहरी",
+        "scene_number": 1,
+        "audio_url": "assets/the-lion-and-the-mouse/audio/scene_01_hi_v1.mp3",
+        "start_ms": 5472,
+        "end_ms": 5884
+      },
+      {
+        "word": "नींद",
+        "scene_number": 1,
+        "audio_url": "assets/the-lion-and-the-mouse/audio/scene_01_hi_v1.mp3",
+        "start_ms": 5898,
+        "end_ms": 6244
+      },
+      {
+        "word": "नटखट",
+        "scene_number": 2,
+        "audio_url": "assets/the-lion-and-the-mouse/audio/scene_02_hi_v1.mp3",
+        "start_ms": 446,
+        "end_ms": 978
+      },
+      {
+        "word": "नन्हा",
+        "scene_number": 2,
+        "audio_url": "assets/the-lion-and-the-mouse/audio/scene_02_hi_v1.mp3",
+        "start_ms": 991,
+        "end_ms": 1430
+      },
+      {
+        "word": "चूहा",
+        "scene_number": 2,
+        "audio_url": "assets/the-lion-and-the-mouse/audio/scene_02_hi_v1.mp3",
+        "start_ms": 1443,
+        "end_ms": 1815
+      },
+      {
+        "word": "उसके",
+        "scene_number": 2,
+        "audio_url": "assets/the-lion-and-the-mouse/audio/scene_02_hi_v1.mp3",
+        "start_ms": 1829,
+        "end_ms": 2215
+      }
+    ]
+  }
+}

@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#FFF8EE" />
+  <title>StoryKids — Interactive Picture Books</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&family=Noto+Sans+Devanagari:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Library View -->
+    <section id="libraryView" class="view active" aria-label="Story Library">
+      <header class="lib-header">
+        <div class="brand">
+          <span class="brand-logo" aria-hidden="true">☀️</span>
+          <div>
+            <h1 class="brand-name">StoryKids</h1>
+            <p class="brand-tagline" id="brandTagline">Tap, listen &amp; read together</p>
+          </div>
+        </div>
+        <div class="lang-pills" id="libLangSwitcher" role="group" aria-label="Language"></div>
+      </header>
+
+      <main class="lib-content">
+        <div class="shelf-heading">
+          <h2 id="shelfTitle">Picture Books</h2>
+          <span class="shelf-badge" id="shelfCount"></span>
+        </div>
+        <div id="storyGrid" class="story-grid"></div>
+      </main>
+    </section>
+
+    <!-- Reader View -->
+    <section id="readerView" class="view" aria-label="Story Reader">
+      <header class="reader-header">
+        <button id="backBtn" class="icon-btn" aria-label="Back to library">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+        <div class="reader-title-wrap">
+          <h2 id="readerTitle" class="reader-title"></h2>
+          <span id="sceneCounter" class="scene-counter"></span>
+        </div>
+        <div class="lang-pills compact" id="readerLangSwitcher" role="group" aria-label="Story Language"></div>
+      </header>
+
+      <div id="progressDots" class="progress-dots" role="tablist" aria-label="Scenes"></div>
+
+      <main class="reader-stage" id="readerStage">
+        <div class="art-card" id="artCard">
+          <img id="sceneImage" class="scene-image" alt="" decoding="async" />
+          <div id="scenePromptCard" class="scene-prompt-card" hidden>
+            <div class="prompt-card-meta">
+              <span class="prompt-badge">🎨 Illustration Prompt</span>
+              <span id="promptMood" class="prompt-mood"></span>
+            </div>
+            <h3 id="promptSceneTitle" class="prompt-scene-title"></h3>
+            <p id="promptSceneText" class="prompt-scene-text"></p>
+          </div>
+          <div id="playingIndicator" class="playing-pill" aria-hidden="true">
+            <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+          </div>
+          <button id="edgePrev" class="edge-nav prev" aria-label="Previous scene">‹</button>
+          <button id="edgeNext" class="edge-nav next" aria-label="Next scene">›</button>
+        </div>
+
+        <section class="caption-card" aria-label="Interactive Story Captions">
+          <div class="caption-hint" id="captionHint">
+            <span class="hint-dot"></span>
+            <span id="captionHintText">Tap any word to hear it again</span>
+          </div>
+          <div id="captionWords" class="caption-words" aria-live="polite"></div>
+        </section>
+      </main>
+
+      <footer class="controls-dock">
+        <div class="controls-row">
+          <button id="prevBtn" class="nav-btn" aria-label="Previous scene">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+
+          <button id="replayBtn" class="tool-btn" aria-label="Replay scene">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+          </button>
+
+          <button id="playPauseBtn" class="play-btn" aria-label="Play narration">
+            <span id="playIcon" class="play-icon">
+              <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M8 5.14v13.72a1 1 0 0 0 1.53.85l11.02-6.86a1 1 0 0 0 0-1.7L9.53 4.29A1 1 0 0 0 8 5.14z"/></svg>
+            </span>
+          </button>
+
+          <button id="speedBtn" class="tool-btn text-pill" aria-label="Toggle reading speed" title="Reading speed">1.0x</button>
+
+          <button id="autoBtn" class="tool-btn text-pill active" aria-label="Toggle auto turn page" title="Auto-advance">Auto</button>
+
+          <button id="nextBtn" class="nav-btn primary" aria-label="Next scene">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+          </button>
+        </div>
+      </footer>
+    </section>
+
+    <!-- Celebration / End-of-Story View -->
+    <section id="finishView" class="view" aria-label="Story Complete">
+      <div class="finish-card">
+        <div class="finish-stars" aria-hidden="true">✨ 🌟 ✨</div>
+        <h2 id="finishHeading" class="finish-heading">Great Job Reading!</h2>
+        <p id="finishTitle" class="finish-story-title"></p>
+
+        <div class="moral-box">
+          <span class="moral-label" id="moralLabel">Story Moral</span>
+          <p id="moralText" class="moral-text"></p>
+        </div>
+
+        <div class="word-explorer" id="wordExplorerSection">
+          <h3 id="wordExplorerTitle" class="explorer-title">Tap a Word to Practice!</h3>
+          <div id="wordExplorerGrid" class="explorer-grid"></div>
+        </div>
+
+        <div class="switch-lang-box">
+          <span id="tryAnotherLangLabel" class="switch-label">Try reading in another language:</span>
+          <div id="finishLangSwitcher" class="lang-pills"></div>
+        </div>
+
+        <div class="finish-actions">
+          <button id="readAgainBtn" class="action-btn secondary">Read Again</button>
+          <button id="moreStoriesBtn" class="action-btn primary">More Stories</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

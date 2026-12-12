@@ -1,0 +1,371 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640" role="img" aria-label="The Great Banyan Tree of StoryKids">
+  <defs>
+    <!-- Soft golden sun halo behind canopy (blends cleanly on cream #fff9f0 backgrounds) -->
+    <radialGradient id="sunHalo" cx="50%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#fff0b8" stop-opacity="0.95"/>
+      <stop offset="52%" stop-color="#ffe7a8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#fff9f0" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Warm sunbeams -->
+    <linearGradient id="sunBeam" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fde047" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#fde047" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Trunk & bark gradients -->
+    <linearGradient id="trunkGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9e6234"/>
+      <stop offset="35%" stop-color="#844d27"/>
+      <stop offset="72%" stop-color="#683b1d"/>
+      <stop offset="100%" stop-color="#522c14"/>
+    </linearGradient>
+
+    <linearGradient id="rootGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9a6035"/>
+      <stop offset="60%" stop-color="#764321"/>
+      <stop offset="100%" stop-color="#5a3116"/>
+    </linearGradient>
+
+    <!-- Foliage gradients -->
+    <linearGradient id="canopyBack" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2f7041"/>
+      <stop offset="100%" stop-color="#1e4d2e"/>
+    </linearGradient>
+
+    <linearGradient id="canopyMid" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#6cc04a"/>
+      <stop offset="52%" stop-color="#45943c"/>
+      <stop offset="100%" stop-color="#2b6b35"/>
+    </linearGradient>
+
+    <linearGradient id="canopyLight" x1="15%" y1="0%" x2="65%" y2="100%">
+      <stop offset="0%" stop-color="#c9e85a"/>
+      <stop offset="55%" stop-color="#7bc94b"/>
+      <stop offset="100%" stop-color="#4d9d3c"/>
+    </linearGradient>
+
+    <linearGradient id="canopySunTip" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e5f279"/>
+      <stop offset="100%" stop-color="#8fd14f"/>
+    </linearGradient>
+
+    <!-- Ground mound gradients -->
+    <linearGradient id="hillBack" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a5d664"/>
+      <stop offset="100%" stop-color="#6da93e"/>
+    </linearGradient>
+
+    <linearGradient id="hillFront" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#87c44b"/>
+      <stop offset="55%" stop-color="#5d9b37"/>
+      <stop offset="100%" stop-color="#41762c"/>
+    </linearGradient>
+
+    <!-- Warm shadow under tree -->
+    <radialGradient id="treeShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#28501f" stop-opacity="0.45"/>
+      <stop offset="70%" stop-color="#28501f" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#28501f" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Subtle glowing firefly -->
+    <radialGradient id="fireflyGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff8b0" stop-opacity="1"/>
+      <stop offset="45%" stop-color="#fde047" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#ff9f1c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- 1. WARM SUNLIT GLOW & SOFT RAYS -->
+  <g id="sky-glow">
+    <ellipse cx="400" cy="275" rx="370" ry="265" fill="url(#sunHalo)"/>
+    <!-- Gentle diagonal golden sunbeams -->
+    <polygon points="180,30 270,30 140,460 60,460" fill="url(#sunBeam)" opacity="0.55"/>
+    <polygon points="500,20 595,20 715,470 615,470" fill="url(#sunBeam)" opacity="0.45"/>
+    <!-- Soft cream storybook clouds -->
+    <g fill="#fffdf7" stroke="#e9dbc6" stroke-width="2.5" opacity="0.9">
+      <path d="M88,125 C88,108 103,96 121,98 C129,82 152,79 166,91 C180,87 196,97 196,113 C206,116 210,127 203,135 C199,140 192,141 185,141 L104,141 C93,141 88,134 88,125 Z"/>
+      <path d="M606,105 C606,92 618,83 632,86 C640,73 660,72 670,84 C684,82 697,92 696,106 C704,110 706,120 698,126 C694,129 688,130 682,130 L618,130 C609,130 606,121 606,105 Z"/>
+    </g>
+  </g>
+
+  <!-- 2. STORYBOOK GRASSY MOUND & GROUND -->
+  <g id="ground">
+    <!-- Soft back meadow swell -->
+    <path d="M72,542 C175,492 295,480 410,484 C525,488 640,500 730,545 C742,551 740,566 724,570 C622,592 510,598 400,598 C286,598 175,590 78,568 C63,564 60,548 72,542 Z"
+          fill="url(#hillBack)" stroke="#3e2618" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Foreground cozy mound -->
+    <path d="M110,556 C205,514 315,506 406,508 C508,510 612,520 694,558 C706,564 700,578 684,582 C595,606 498,614 400,614 C302,614 205,606 120,582 C104,577 98,562 110,556 Z"
+          fill="url(#hillFront)" stroke="#3e2618" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Dappled sunny meadow highlight -->
+    <ellipse cx="220" cy="548" rx="76" ry="18" fill="#c7e86b" opacity="0.45"/>
+    <ellipse cx="600" cy="554" rx="64" ry="15" fill="#c7e86b" opacity="0.4"/>
+    <!-- Cozy shaded spot beneath the banyan -->
+    <ellipse cx="400" cy="548" rx="225" ry="34" fill="url(#treeShadow)"/>
+  </g>
+
+  <!-- 3. BACK SHADOW CANOPY (DEPTH LAYER) -->
+  <g id="back-canopy" stroke="#3e2618" stroke-width="4.5" stroke-linejoin="round">
+    <path d="M134,312 C94,300 84,244 120,214 C126,162 182,130 238,144 C266,94 344,74 402,94 C458,68 544,88 572,144 C630,132 686,168 686,222 C720,248 712,304 668,316 C646,350 594,362 552,344 C508,366 446,368 400,350 C354,370 292,366 248,342 C202,360 152,346 134,312 Z"
+          fill="url(#canopyBack)"/>
+  </g>
+
+  <!-- 4. HAND-INKED BANYAN TRUNK, BOUGHS & AERIAL PROP ROOTS -->
+  <g id="trunk-and-roots" stroke="#3e2618" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Back aerial prop roots (darker, tucked behind main trunk, framing wide sunlit arches) -->
+    <g fill="url(#rootGrad)" stroke-width="3.5">
+      <path d="M214,306 C204,376 190,446 172,530 L188,532 C204,452 218,384 228,310 Z"/>
+      <path d="M254,316 C250,388 242,460 234,538 L248,538 C258,462 264,390 268,318 Z"/>
+      <path d="M568,314 C574,386 584,458 596,536 L610,536 C598,458 588,386 582,312 Z"/>
+      <path d="M604,302 C616,374 632,446 650,526 L666,524 C646,444 630,372 618,300 Z"/>
+    </g>
+
+    <!-- Main heroic banyan trunk & sweeping primary boughs -->
+    <path d="M286,554
+             C318,526 336,488 338,442
+             C340,398 332,364 306,336
+             C272,304 220,298 176,274
+             C196,262 224,264 256,274
+             C292,286 322,294 348,308
+             C344,274 334,244 316,216
+             C338,214 358,236 376,266
+             C392,238 408,210 426,192
+             C444,210 442,248 432,282
+             C462,272 500,262 542,258
+             C578,254 612,260 636,278
+             C598,298 552,304 510,326
+             C474,346 462,386 464,438
+             C466,486 484,524 518,554
+             C488,562 464,554 446,540
+             C430,554 416,562 400,562
+             C382,562 368,554 354,540
+             C336,554 312,562 286,554 Z"
+          fill="url(#trunkGrad)" stroke-width="5"/>
+
+    <!-- Warm sunlit rim along left edge of trunk -->
+    <path d="M316,540 C338,512 350,476 352,434 C353,394 344,362 320,334"
+          fill="none" stroke="#c88c56" stroke-width="6" opacity="0.65"/>
+
+    <!-- Expressive hand-inked bark contour lines -->
+    <g fill="none" stroke="#422514" stroke-width="3" opacity="0.72">
+      <path d="M366,354 C370,392 368,438 358,486"/>
+      <path d="M388,336 C390,368 388,402 384,424"/>
+      <path d="M432,350 C428,398 434,454 452,510"/>
+      <path d="M448,376 C448,412 452,448 464,484"/>
+      <path d="M342,494 C332,514 318,530 302,542"/>
+      <path d="M458,498 C468,518 482,534 498,544"/>
+      <path d="M254,284 C284,294 312,306 334,322"/>
+      <path d="M556,282 C522,292 490,304 466,322"/>
+    </g>
+
+    <!-- Cozy storybook tree hollow (home for owl/mouse!) -->
+    <g id="tree-hollow">
+      <ellipse cx="402" cy="442" rx="22" ry="27" fill="#321a0e" stroke="#3e2618" stroke-width="4"/>
+      <path d="M386,448 C390,462 414,462 418,448" fill="none" stroke="#6f4122" stroke-width="3.5"/>
+      <!-- Warm cozy glow peeking inside hollow -->
+      <ellipse cx="402" cy="446" rx="13" ry="15" fill="#593018" opacity="0.65"/>
+      <!-- Little curved bark lip above hollow -->
+      <path d="M379,422 C392,410 412,410 425,422" fill="none" stroke="#9e6234" stroke-width="4.5"/>
+    </g>
+
+    <!-- Front draped aerial roots (classic Banyan signature!) -->
+    <g fill="none" stroke="#6c3e1f" stroke-width="6.5">
+      <path d="M202,304 C194,352 188,392 192,424"/>
+      <path d="M218,314 C214,352 212,380 216,400"/>
+      <path d="M584,316 C590,356 592,390 588,416"/>
+      <path d="M604,306 C612,350 618,390 612,426"/>
+    </g>
+    <g fill="none" stroke="#3e2618" stroke-width="2.5">
+      <path d="M202,304 C194,352 188,392 192,424"/>
+      <path d="M218,314 C214,352 212,380 216,400"/>
+      <path d="M584,316 C590,356 592,390 588,416"/>
+      <path d="M604,306 C612,350 618,390 612,426"/>
+    </g>
+    <!-- Cute tiny sprouting leaves at root tips -->
+    <g fill="#7bc94b" stroke="#3e2618" stroke-width="2.5">
+      <path d="M192,424 C180,418 176,430 188,438 C194,434 196,428 192,424 Z"/>
+      <path d="M192,424 C204,420 206,432 196,440 C190,435 190,429 192,424 Z"/>
+      <path d="M612,426 C600,422 598,434 608,442 C614,437 615,431 612,426 Z"/>
+      <path d="M612,426 C624,422 626,434 616,442 C611,437 610,431 612,426 Z"/>
+    </g>
+  </g>
+
+  <!-- 5. COZY WOODEN ROPE SWING (HANGING CLEANLY IN THE RIGHT ARCH) -->
+  <g id="rope-swing" stroke="#3e2618" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Braided ropes emerging from right bough -->
+    <path d="M494,296 C492,364 490,428 490,480" fill="none" stroke="#d4a359" stroke-width="5.5"/>
+    <path d="M494,296 C492,364 490,428 490,480" fill="none" stroke="#3e2618" stroke-width="2"/>
+    <path d="M542,292 C544,362 546,428 546,480" fill="none" stroke="#d4a359" stroke-width="5.5"/>
+    <path d="M542,292 C544,362 546,428 546,480" fill="none" stroke="#3e2618" stroke-width="2"/>
+    <!-- Wooden swing seat -->
+    <rect x="478" y="476" width="80" height="14" rx="6" fill="#c97b3b" stroke="#3e2618" stroke-width="3.5"/>
+    <line x1="488" y1="481" x2="548" y2="481" stroke="#e9a966" stroke-width="2.5" opacity="0.7"/>
+    <!-- Rope knots under seat -->
+    <circle cx="490" cy="492" r="4" fill="#d4a359" stroke="#3e2618" stroke-width="2.5"/>
+    <circle cx="546" cy="492" r="4" fill="#d4a359" stroke="#3e2618" stroke-width="2.5"/>
+  </g>
+
+  <!-- 6. MID BILLOWING GOUACHE CANOPY CLUSTERS -->
+  <g id="mid-canopy" stroke="#3e2618" stroke-width="4.5" stroke-linejoin="round">
+    <!-- Left lush bough cloud -->
+    <path d="M114,268 C82,254 80,204 114,186 C118,144 166,118 208,136 C236,114 282,126 296,160 C328,170 342,212 318,244 C312,282 268,302 232,290 C206,312 160,308 140,286 C126,284 118,278 114,268 Z"
+          fill="url(#canopyMid)"/>
+
+    <!-- Right lush bough cloud -->
+    <path d="M498,256 C474,224 484,174 520,162 C536,126 584,112 616,136 C658,124 700,156 698,198 C728,218 724,268 688,284 C672,312 624,320 592,298 C558,314 510,296 498,256 Z"
+          fill="url(#canopyMid)"/>
+
+    <!-- Center grand crown cloud -->
+    <path d="M236,226 C206,204 206,154 240,134 C248,88 302,60 350,80 C382,46 446,48 474,84 C524,68 574,104 572,152 C606,174 602,226 564,246 C546,282 496,294 460,276 C428,298 378,298 346,276 C306,294 252,276 236,226 Z"
+          fill="url(#canopyLight)"/>
+
+    <!-- Lower cozy canopy pillows overlapping branches -->
+    <path d="M276,288 C258,270 264,238 290,232 C304,210 338,208 356,226 C376,222 394,242 388,266 C386,292 356,308 330,298 C308,310 284,304 276,288 Z"
+          fill="url(#canopyMid)"/>
+    <path d="M424,274 C414,248 432,222 460,224 C478,204 516,208 530,234 C554,240 562,274 542,294 C526,314 488,314 466,298 C442,306 426,292 424,274 Z"
+          fill="url(#canopyMid)"/>
+  </g>
+
+  <!-- 7. SUNLIT TOP HIGHLIGHTS & DAPPLED LEAF CLUSTERS -->
+  <g id="sunlit-highlights">
+    <!-- Golden-lime sun-kissed crown puffs -->
+    <path d="M266,138 C274,102 316,80 354,96 C380,68 434,70 456,102 C492,92 528,118 524,152 C486,136 446,138 416,154 C382,134 334,132 296,150 C282,148 272,144 266,138 Z"
+          fill="url(#canopySunTip)" opacity="0.88"/>
+    <path d="M132,190 C138,158 174,138 206,152 C226,138 258,146 268,170 C238,164 208,170 184,186 C164,182 146,184 132,190 Z"
+          fill="url(#canopySunTip)" opacity="0.78"/>
+    <path d="M538,168 C552,140 588,130 614,148 C646,140 676,162 676,192 C648,180 618,178 592,190 C572,178 554,172 538,168 Z"
+          fill="url(#canopySunTip)" opacity="0.78"/>
+
+    <!-- Warm dappled golden sun spots -->
+    <g fill="#f6f79c" opacity="0.55">
+      <ellipse cx="330" cy="120" rx="18" ry="9" transform="rotate(-14 330 120)"/>
+      <ellipse cx="436" cy="108" rx="22" ry="10" transform="rotate(10 436 108)"/>
+      <ellipse cx="184" cy="176" rx="15" ry="7" transform="rotate(-18 184 176)"/>
+      <ellipse cx="614" cy="172" rx="16" ry="8" transform="rotate(14 614 172)"/>
+      <ellipse cx="394" cy="212" rx="20" ry="9" transform="rotate(-6 394 212)"/>
+    </g>
+
+    <!-- Hand-inked scalloped leaf accents inside canopy -->
+    <g fill="none" stroke="#285b2c" stroke-width="3" stroke-linecap="round" opacity="0.55">
+      <path d="M294,182 C310,196 334,196 350,182"/>
+      <path d="M440,174 C458,190 484,190 500,174"/>
+      <path d="M164,234 C180,248 204,248 220,234"/>
+      <path d="M582,238 C598,252 622,252 638,238"/>
+      <path d="M362,254 C378,266 400,266 416,254"/>
+    </g>
+  </g>
+
+  <!-- 8. STORYBOOK DETAILS: BANYAN FIGS, WILDFLOWERS, BIRD, BUTTERFLY & FIREFLIES -->
+  <g id="details-and-critters">
+    <!-- Little coral-red banyan figs nestled in the canopy -->
+    <g fill="#ff6b6b" stroke="#3e2618" stroke-width="2.5">
+      <circle cx="240" cy="242" r="6.5"/>
+      <circle cx="254" cy="248" r="5.5"/>
+      <circle cx="496" cy="230" r="6.5"/>
+      <circle cx="510" cy="238" r="5.5"/>
+      <circle cx="368" cy="158" r="6"/>
+      <circle cx="624" cy="244" r="6"/>
+      <circle cx="172" cy="218" r="5.5"/>
+    </g>
+    <!-- Tiny specular highlights on figs -->
+    <g fill="#fff0d1">
+      <circle cx="238" cy="240" r="2"/>
+      <circle cx="494" cy="228" r="2"/>
+      <circle cx="366" cy="156" r="1.8"/>
+      <circle cx="622" cy="242" r="1.8"/>
+    </g>
+
+    <!-- Friendly little teal-blue songbird perched on a twig emerging from the left canopy -->
+    <g id="songbird" transform="translate(268, 256)">
+      <!-- Little wooden perch twig & tiny feet -->
+      <path d="M-16,22 C-2,20 14,20 26,17" fill="none" stroke="#6c3e1f" stroke-width="5" stroke-linecap="round"/>
+      <path d="M-16,22 C-2,20 14,20 26,17" fill="none" stroke="#3e2618" stroke-width="2" stroke-linecap="round"/>
+      <path d="M-3,18 L-4,22 M5,18 L6,21" stroke="#3e2618" stroke-width="2.2" stroke-linecap="round"/>
+      <!-- Tail -->
+      <path d="M-14,10 L-28,16 L-24,6 Z" fill="#0f766e" stroke="#3e2618" stroke-width="2.5" stroke-linejoin="round"/>
+      <!-- Plump body -->
+      <ellipse cx="0" cy="8" rx="15" ry="12" fill="#14b8a6" stroke="#3e2618" stroke-width="2.8"/>
+      <!-- Warm cream belly -->
+      <path d="M-6,12 C-2,18 10,18 13,10 C9,11 1,10 -6,12 Z" fill="#fff5d6"/>
+      <!-- Wing -->
+      <path d="M-9,6 C-4,0 6,2 8,10 C2,13 -6,12 -9,6 Z" fill="#0d9488" stroke="#3e2618" stroke-width="2.2"/>
+      <!-- Beak -->
+      <path d="M13,4 L22,7 L13,10 Z" fill="#ff9f1c" stroke="#3e2618" stroke-width="2.2" stroke-linejoin="round"/>
+      <!-- Happy eye & rosy cheek -->
+      <circle cx="7" cy="4" r="2.3" fill="#222634"/>
+      <circle cx="7.8" cy="3.2" r="0.8" fill="#ffffff"/>
+      <ellipse cx="9" cy="8.5" rx="2.5" ry="1.4" fill="#ff8a8a" opacity="0.8"/>
+    </g>
+
+    <!-- Cheerful golden-orange butterfly fluttering near canopy -->
+    <g id="butterfly" transform="translate(656, 134) rotate(-14)">
+      <ellipse cx="-10" cy="-6" rx="11" ry="8" fill="#ff9f1c" stroke="#3e2618" stroke-width="2.4"/>
+      <ellipse cx="-8" cy="6" rx="8" ry="6" fill="#fde047" stroke="#3e2618" stroke-width="2.4"/>
+      <ellipse cx="10" cy="-6" rx="11" ry="8" fill="#ff9f1c" stroke="#3e2618" stroke-width="2.4"/>
+      <ellipse cx="8" cy="6" rx="8" ry="6" fill="#fde047" stroke="#3e2618" stroke-width="2.4"/>
+      <circle cx="-11" cy="-6" r="2.6" fill="#fff9f0"/>
+      <circle cx="11" cy="-6" r="2.6" fill="#fff9f0"/>
+      <ellipse cx="0" cy="0" rx="3" ry="9" fill="#3e2618"/>
+      <path d="M-1,-8 C-4,-14 -7,-16 -10,-15" fill="none" stroke="#3e2618" stroke-width="2" stroke-linecap="round"/>
+      <path d="M1,-8 C4,-14 7,-16 10,-15" fill="none" stroke="#3e2618" stroke-width="2" stroke-linecap="round"/>
+    </g>
+
+    <!-- Grass tufts & marigold/coral wildflowers around the mound -->
+    <g stroke="#3e2618" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Grass tufts -->
+      <g fill="none" stroke="#336922" stroke-width="3">
+        <path d="M172,566 C168,554 162,548 156,546 M172,566 C174,552 178,546 184,544"/>
+        <path d="M286,574 C282,562 276,556 270,554 M286,574 C290,560 296,554 302,552"/>
+        <path d="M518,574 C514,562 508,556 502,554 M518,574 C522,560 528,554 534,552"/>
+        <path d="M634,562 C630,550 624,544 618,542 M634,562 C638,548 644,544 650,542"/>
+      </g>
+
+      <!-- Marigold wildflowers (Gir Forest touch!) -->
+      <g transform="translate(232, 558)">
+        <circle cx="0" cy="-6" r="4.5" fill="#ff9f1c" stroke-width="2"/>
+        <circle cx="6" cy="-1" r="4.5" fill="#ff9f1c" stroke-width="2"/>
+        <circle cx="4" cy="6" r="4.5" fill="#ff9f1c" stroke-width="2"/>
+        <circle cx="-4" cy="6" r="4.5" fill="#ff9f1c" stroke-width="2"/>
+        <circle cx="-6" cy="-1" r="4.5" fill="#ff9f1c" stroke-width="2"/>
+        <circle cx="0" cy="1" r="4" fill="#fde047" stroke-width="2"/>
+      </g>
+      <g transform="translate(574, 562) scale(0.9)">
+        <circle cx="0" cy="-6" r="4.5" fill="#ff6b6b" stroke-width="2"/>
+        <circle cx="6" cy="-1" r="4.5" fill="#ff6b6b" stroke-width="2"/>
+        <circle cx="4" cy="6" r="4.5" fill="#ff6b6b" stroke-width="2"/>
+        <circle cx="-4" cy="6" r="4.5" fill="#ff6b6b" stroke-width="2"/>
+        <circle cx="-6" cy="-1" r="4.5" fill="#ff6b6b" stroke-width="2"/>
+        <circle cx="0" cy="1" r="4" fill="#fde047" stroke-width="2"/>
+      </g>
+      <g transform="translate(332, 582) scale(0.8)">
+        <circle cx="0" cy="-6" r="4.5" fill="#fff5d6" stroke-width="2"/>
+        <circle cx="6" cy="-1" r="4.5" fill="#fff5d6" stroke-width="2"/>
+        <circle cx="4" cy="6" r="4.5" fill="#fff5d6" stroke-width="2"/>
+        <circle cx="-4" cy="6" r="4.5" fill="#fff5d6" stroke-width="2"/>
+        <circle cx="-6" cy="-1" r="4.5" fill="#fff5d6" stroke-width="2"/>
+        <circle cx="0" cy="1" r="4" fill="#ff9f1c" stroke-width="2"/>
+      </g>
+      <g transform="translate(466, 580) scale(0.85)">
+        <circle cx="0" cy="-6" r="4.5" fill="#ff9f1c" stroke-width="2"/>
+        <circle cx="6" cy="-1" r="4.5" fill="#ff9f1c" stroke-width="2"/>
+        <circle cx="4" cy="6" r="4.5" fill="#ff9f1c" stroke-width="2"/>
+        <circle cx="-4" cy="6" r="4.5" fill="#ff9f1c" stroke-width="2"/>
+        <circle cx="-6" cy="-1" r="4.5" fill="#ff9f1c" stroke-width="2"/>
+        <circle cx="0" cy="1" r="4" fill="#fde047" stroke-width="2"/>
+      </g>
+    </g>
+
+    <!-- Warm floating firefly sparkles -->
+    <g>
+      <circle cx="154" cy="364" r="14" fill="url(#fireflyGlow)"/>
+      <circle cx="154" cy="364" r="3" fill="#fffef0"/>
+      <circle cx="652" cy="378" r="16" fill="url(#fireflyGlow)"/>
+      <circle cx="652" cy="378" r="3.2" fill="#fffef0"/>
+      <circle cx="468" cy="396" r="12" fill="url(#fireflyGlow)"/>
+      <circle cx="468" cy="396" r="2.6" fill="#fffef0"/>
+      <circle cx="304" cy="382" r="11" fill="url(#fireflyGlow)"/>
+      <circle cx="304" cy="382" r="2.4" fill="#fffef0"/>
+    </g>
+  </g>
+</svg>
