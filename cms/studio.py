@@ -9,10 +9,11 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import parse_qs, urlparse
 
-from cms.builder import build_static_site
+from cms.builder import WEB_SRC_DIR, build_static_site
 from cms.db import StoryCMS
 from cms.imagen import compose_nano_banana_prompt, generate_story_images
 from cms.tts import synthesize_story_audio
+from cms.world import load_world_data
 
 STUDIO_HTML = """<!doctype html>
 <html lang="en">
@@ -73,6 +74,7 @@ STUDIO_HTML = """<!doctype html>
       <select id="storySelect"></select>
       <button class="teal" id="synthAllBtn">Synthesize Stale Audio</button>
       <button class="primary" id="buildBtn">Build Static Site</button>
+      <a href="/admin"><button>World &amp; Characters Admin</button></a>
       <a href="/preview/index.html" target="_blank"><button>Open Reader Preview</button></a>
     </div>
   </header>
@@ -291,6 +293,23 @@ def run_studio_server(cms: StoryCMS, *, host: str = "127.0.0.1", port: int = 876
                 self.wfile.write(raw)
                 return
 
+            if path == "/admin" or path == "/admin.html":
+                self._send_file(WEB_SRC_DIR / "admin.html")
+                return
+
+            if path == "/api/world":
+                try:
+                    self._send_json(200, load_world_data())
+                except Exception as exc:
+                    self._send_json(500, {"error": str(exc)})
+                return
+
+            if path.startswith(("/css/", "/js/", "/assets/")):
+                target = (WEB_SRC_DIR / path.lstrip("/")).resolve()
+                if str(target).startswith(str(WEB_SRC_DIR.resolve())) and target.is_file():
+                    self._send_file(target)
+                    return
+
             if path == "/api/stories":
                 self._send_json(200, cms.list_stories())
                 return
@@ -384,6 +403,7 @@ def run_studio_server(cms: StoryCMS, *, host: str = "127.0.0.1", port: int = 876
 
     server = ThreadingHTTPServer((host, port), Handler)
     print(f"StoryKids CMS Studio running at http://{host}:{port}/")
+    print(f"World & Character Admin at   http://{host}:{port}/admin")
     print(f"Reader preview available at  http://{host}:{port}/preview/index.html")
     try:
         server.serve_forever()

@@ -10,6 +10,7 @@ from typing import Any
 from PIL import Image
 
 from cms.db import LANGUAGE_META, ROOT_DIR, StoryCMS
+from cms.world import DEFAULT_WORLD_BIBLE, export_world_json
 
 WEB_SRC_DIR = ROOT_DIR / "web"
 DEFAULT_DIST_DIR = ROOT_DIR / "dist"
@@ -251,6 +252,8 @@ def build_static_site(
     (data_dir / "catalog.json").write_text(
         json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
+    if DEFAULT_WORLD_BIBLE.exists():
+        export_world_json(data_dir / "world.json")
     # Disable Jekyll on GitHub Pages so all static assets serve cleanly
     (out / ".nojekyll").write_text("", encoding="utf-8")
 

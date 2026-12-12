@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640" role="img" aria-label="Serengeti Umbrella Acacia Tree of StoryKids">
+  <defs>
+    <!-- Golden savanna sunset glow -->
+    <radialGradient id="savannaGlow" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#fde047" stop-opacity="0.92"/>
+      <stop offset="48%" stop-color="#fdba74" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#fff9f0" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="sunsetDisc" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff7b8"/>
+      <stop offset="65%" stop-color="#ffbe3b"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </radialGradient>
+
+    <linearGradient id="acaciaBark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9e5e32"/>
+      <stop offset="50%" stop-color="#764222"/>
+      <stop offset="100%" stop-color="#4e2913"/>
+    </linearGradient>
+
+    <linearGradient id="acaciaCrownBack" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5d8c37"/>
+      <stop offset="100%" stop-color="#355b26"/>
+    </linearGradient>
+
+    <linearGradient id="acaciaCrownMid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a5cc43"/>
+      <stop offset="55%" stop-color="#6b9f38"/>
+      <stop offset="100%" stop-color="#40702a"/>
+    </linearGradient>
+
+    <linearGradient id="acaciaSunRim" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f4f17a"/>
+      <stop offset="100%" stop-color="#9ecb46"/>
+    </linearGradient>
+
+    <linearGradient id="savannaHill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#eab342"/>
+      <stop offset="60%" stop-color="#d48c2a"/>
+      <stop offset="100%" stop-color="#a8641e"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 1. WARM SERENGETI SUNSET BACKDROP -->
+  <g id="sky-glow">
+    <ellipse cx="400" cy="296" rx="374" ry="260" fill="url(#savannaGlow)"/>
+    <!-- Big warm glowing savanna sun tucked behind the trunk -->
+    <circle cx="400" cy="368" r="108" fill="url(#sunsetDisc)" opacity="0.9"/>
+    <!-- Soft coral-peach sunset clouds -->
+    <g fill="#fff5df" stroke="#f3c68c" stroke-width="2.2" opacity="0.86">
+      <path d="M96,154 C96,142 110,134 126,136 C138,124 162,124 176,134 C192,132 208,140 208,154 C208,162 198,166 186,166 L112,166 C102,166 96,161 96,154 Z"/>
+      <path d="M582,138 C582,126 596,118 612,120 C624,108 648,108 662,118 C678,116 694,124 694,138 C694,146 684,150 672,150 L598,150 C588,150 582,145 582,138 Z"/>
+    </g>
+  </g>
+
+  <!-- 2. GOLDEN SAVANNA HILL & TALL GRASS -->
+  <g id="ground">
+    <path d="M72,544 C178,496 292,486 400,486 C508,486 622,496 728,544 C740,550 736,566 720,572 C622,598 510,608 400,608 C290,608 178,598 80,572 C64,566 60,550 72,544 Z"
+          fill="url(#savannaHill)" stroke="#3e2618" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Warm terracotta sun highlights -->
+    <ellipse cx="220" cy="544" rx="76" ry="15" fill="#fde047" opacity="0.35"/>
+    <ellipse cx="584" cy="548" rx="68" ry="14" fill="#fde047" opacity="0.32"/>
+    <!-- Shadow under acacia -->
+    <ellipse cx="404" cy="546" rx="180" ry="22" fill="#5c3214" opacity="0.34"/>
+  </g>
+
+  <!-- 3. SCULPTURAL TWISTING ACACIA TRUNK & WIDE SPREADING LIMBS -->
+  <g id="trunk-and-limbs" stroke="#3e2618" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M352,548
+             C376,522 390,484 388,434
+             C386,380 374,334 344,296
+             C302,250 232,238 158,232
+             C184,218 228,220 278,236
+             C314,248 340,262 356,274
+             C346,246 322,220 282,202
+             C310,198 344,214 374,246
+             C394,216 420,196 456,188
+             C440,214 426,238 424,264
+             C468,242 528,224 598,218
+             C624,216 646,220 662,230
+             C606,240 546,252 496,276
+             C454,298 432,336 428,396
+             C424,458 438,510 472,548
+             C446,556 422,548 408,536
+             C392,550 370,554 352,548 Z"
+          fill="url(#acaciaBark)" stroke-width="5"/>
+
+    <!-- Sunlit golden rim on trunk -->
+    <path d="M376,534 C394,504 402,464 400,420 C398,376 386,336 360,302"
+          fill="none" stroke="#d99452" stroke-width="5" opacity="0.65"/>
+
+    <!-- Hand-inked bark lines -->
+    <g fill="none" stroke="#3e2618" stroke-width="2.8" opacity="0.68">
+      <path d="M406,336 C404,386 406,442 418,496"/>
+      <path d="M422,304 C446,282 480,264 522,250"/>
+      <path d="M362,284 C334,266 296,250 248,240"/>
+    </g>
+  </g>
+
+  <!-- 4. ICONIC FLAT-TOPPED UMBRELLA CANOPY TIERS -->
+  <g id="umbrella-canopy" stroke="#3e2618" stroke-width="4.5" stroke-linejoin="round">
+    <!-- Back wide shadow plate -->
+    <path d="M104,234 C82,216 94,180 132,174 C160,148 216,144 260,158 C306,126 392,118 456,136 C514,122 586,134 622,164 C668,162 706,188 696,222 C690,244 646,252 598,246 C532,254 460,254 398,246 C332,254 256,254 192,246 C148,252 114,246 104,234 Z"
+          fill="url(#acaciaCrownBack)"/>
+
+    <!-- Left sculpted flat-top shelf -->
+    <path d="M90,224 C74,204 94,174 134,170 C166,148 226,148 264,166 C298,168 318,194 304,218 C294,236 244,240 194,236 C144,240 100,236 90,224 Z"
+          fill="url(#acaciaCrownMid)"/>
+
+    <!-- Right sculpted flat-top shelf -->
+    <path d="M484,216 C472,190 498,164 538,162 C574,142 634,144 668,166 C704,170 720,198 704,222 C692,238 642,242 592,236 C544,240 494,234 484,216 Z"
+          fill="url(#acaciaCrownMid)"/>
+
+    <!-- Grand upper central umbrella table -->
+    <path d="M214,178 C196,154 220,122 268,120 C310,96 382,92 436,106 C488,94 552,106 580,134 C612,140 622,168 602,188 C584,204 516,208 448,202 C382,208 308,208 256,198 C230,194 220,188 214,178 Z"
+          fill="url(#acaciaCrownMid)"/>
+
+    <!-- Golden-lime flat top sunlit rim -->
+    <path d="M238,150 C252,126 300,110 356,114 C406,102 474,106 520,122 C554,126 578,140 582,158 C530,148 468,148 408,154 C346,148 286,148 238,150 Z"
+          fill="url(#acaciaSunRim)" stroke="none" opacity="0.9"/>
+    <path d="M114,196 C132,176 178,164 226,170 C254,172 276,182 284,196 C244,190 198,190 156,194 Z"
+          fill="url(#acaciaSunRim)" stroke="none" opacity="0.82"/>
+    <path d="M510,188 C530,168 578,160 628,166 C658,170 680,180 686,194 C644,188 596,188 552,190 Z"
+          fill="url(#acaciaSunRim)" stroke="none" opacity="0.82"/>
+  </g>
+
+  <!-- 5. SWAYING GOLDEN SAVANNA GRASS & SOARING SILHOUETTE BIRDS -->
+  <g id="details-and-critters">
+    <!-- Tall swaying savanna grass tufts -->
+    <g fill="none" stroke="#854d0e" stroke-width="3.2" stroke-linecap="round">
+      <path d="M158,560 C150,534 140,518 128,506 M158,560 C162,530 170,512 182,500 M158,560 C156,538 158,522 156,506"/>
+      <path d="M266,574 C258,552 248,538 238,528 M266,574 C272,548 280,534 290,524"/>
+      <path d="M542,570 C534,548 526,534 516,524 M542,570 C548,546 558,532 568,522"/>
+      <path d="M642,556 C634,532 624,516 614,506 M642,556 C648,528 656,512 668,500 M642,556 C642,536 644,520 644,506"/>
+    </g>
+    <!-- Cute warm savanna birds gliding in distance -->
+    <g fill="none" stroke="#6b3d1e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M148,108 C156,100 166,102 172,110 C178,102 188,100 196,108"/>
+      <path d="M210,88 C216,82 224,84 228,90 C232,84 240,82 246,88"/>
+    </g>
+  </g>
+</svg>

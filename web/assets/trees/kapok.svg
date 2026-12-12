@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640" role="img" aria-label="Amazon Rainforest Kapok Tree of StoryKids">
+  <defs>
+    <radialGradient id="amazonGlow" cx="50%" cy="40%" r="48%">
+      <stop offset="0%" stop-color="#dcfce7" stop-opacity="0.94"/>
+      <stop offset="55%" stop-color="#fef3c7" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#fff9f0" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="kapokBark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a88164"/>
+      <stop offset="45%" stop-color="#835d42"/>
+      <stop offset="100%" stop-color="#583c29"/>
+    </linearGradient>
+
+    <linearGradient id="amazonBack" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#196943"/>
+      <stop offset="100%" stop-color="#0f472e"/>
+    </linearGradient>
+
+    <linearGradient id="amazonMid" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#38b85a"/>
+      <stop offset="55%" stop-color="#1d8a45"/>
+      <stop offset="100%" stop-color="#135d31"/>
+    </linearGradient>
+
+    <linearGradient id="amazonSun" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#bbf05b"/>
+      <stop offset="100%" stop-color="#4cc25c"/>
+    </linearGradient>
+
+    <linearGradient id="jungleFloor" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5cb346"/>
+      <stop offset="100%" stop-color="#28662a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 1. EMERALD TROPICAL GLOW -->
+  <g id="sky-glow">
+    <ellipse cx="400" cy="274" rx="372" ry="264" fill="url(#amazonGlow)"/>
+  </g>
+
+  <!-- 2. LUSH RAINFOREST FLOOR & GIANT FERNS -->
+  <g id="ground">
+    <path d="M74,544 C178,496 292,486 400,486 C508,486 622,496 726,544 C738,550 734,566 718,572 C620,598 510,608 400,608 C290,608 180,598 82,572 C66,566 62,550 74,544 Z"
+          fill="url(#jungleFloor)" stroke="#3e2618" stroke-width="4" stroke-linejoin="round"/>
+    <ellipse cx="400" cy="548" rx="220" ry="28" fill="#123d1b" opacity="0.4"/>
+  </g>
+
+  <!-- 3. DEEP RAINFOREST BACK CANOPY -->
+  <g id="back-canopy" stroke="#3e2618" stroke-width="4.5" stroke-linejoin="round">
+    <path d="M126,284 C92,262 96,204 134,182 C152,132 214,104 270,122 C310,74 394,64 446,94 C502,74 576,102 596,154 C652,148 702,190 692,242 C716,272 696,318 650,322 C608,348 544,346 498,324 C450,342 384,342 336,322 C284,346 218,344 176,318 C144,320 130,304 126,284 Z"
+          fill="url(#amazonBack)"/>
+  </g>
+
+  <!-- 4. TOWERING KAPOK TRUNK WITH GIANT BUTTRESS ROOTS -->
+  <g id="trunk-and-buttresses" stroke="#3e2618" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Hero towering trunk & sweeping buttress fins -->
+    <path d="M214,554
+             C272,526 322,476 340,404
+             C354,348 352,294 316,258
+             C276,222 222,216 176,198
+             C200,186 238,194 282,212
+             C318,228 346,242 362,254
+             C364,218 362,184 352,154
+             C376,158 394,186 402,224
+             C422,192 444,166 468,156
+             C474,186 462,222 446,252
+             C484,236 534,224 584,218
+             C612,214 634,220 648,232
+             C602,250 546,260 496,286
+             C458,308 448,354 462,408
+             C480,478 528,526 586,554
+             C542,566 496,552 462,526
+             C446,552 426,568 400,568
+             C374,568 354,552 338,526
+             C304,552 258,566 214,554 Z"
+          fill="url(#kapokBark)" stroke-width="5"/>
+
+    <!-- Center forward buttress fin (signature rainforest Kapok look!) -->
+    <path d="M398,376 C390,446 376,506 346,556 C374,568 426,568 454,556 C424,506 410,446 402,376 Z"
+          fill="#997255" stroke="#3e2618" stroke-width="4"/>
+
+    <!-- Spiraling lush rainforest vine climbing trunk -->
+    <path d="M350,480 C392,462 436,440 448,408 C422,386 368,368 354,334 C382,312 428,296 446,268"
+          fill="none" stroke="#2f8f46" stroke-width="7.5"/>
+    <path d="M350,480 C392,462 436,440 448,408 C422,386 368,368 354,334 C382,312 428,296 446,268"
+          fill="none" stroke="#3e2618" stroke-width="2.5"/>
+
+    <!-- Hanging curtain vines from upper branches -->
+    <g fill="none" stroke="#2f8f46" stroke-width="5">
+      <path d="M226,280 C216,334 228,386 216,438"/>
+      <path d="M258,292 C250,334 258,372 250,404"/>
+      <path d="M558,284 C568,338 556,390 568,442"/>
+      <path d="M594,274 C602,320 594,364 602,398"/>
+    </g>
+    <!-- Cute vine heart-leaves -->
+    <g fill="#73cf54" stroke="#3e2618" stroke-width="2.2">
+      <ellipse cx="216" cy="348" rx="9" ry="5" transform="rotate(-24 216 348)"/>
+      <ellipse cx="226" cy="396" rx="9" ry="5" transform="rotate(20 226 396)"/>
+      <ellipse cx="566" cy="354" rx="9" ry="5" transform="rotate(24 566 354)"/>
+      <ellipse cx="558" cy="402" rx="9" ry="5" transform="rotate(-20 558 402)"/>
+    </g>
+  </g>
+
+  <!-- 5. LUSH MULTI-TIERED TROPICAL CANOPY -->
+  <g id="mid-canopy" stroke="#3e2618" stroke-width="4.5" stroke-linejoin="round">
+    <path d="M114,250 C84,228 94,176 134,164 C150,122 204,104 246,126 C282,108 326,128 334,168 C358,184 358,228 328,252 C310,282 262,292 226,274 C192,292 140,284 114,250 Z"
+          fill="url(#amazonMid)"/>
+    <path d="M472,248 C450,214 468,166 508,158 C532,120 584,110 618,136 C660,128 702,162 694,206 C718,232 706,278 666,288 C640,312 590,312 560,288 C524,302 482,284 472,248 Z"
+          fill="url(#amazonMid)"/>
+    <path d="M230,196 C206,166 218,118 258,104 C280,62 340,44 388,68 C426,42 488,52 512,92 C558,84 598,124 588,168 C612,196 596,242 554,254 C526,282 474,284 440,264 C404,282 356,280 326,258 C286,272 242,248 230,196 Z"
+          fill="url(#amazonMid)"/>
+    <!-- Sunlit crown highlights -->
+    <path d="M268,124 C284,88 332,68 376,84 C412,58 468,66 490,102 C526,96 558,124 550,156 C512,140 466,142 430,158 C392,136 338,134 294,150 Z"
+          fill="url(#amazonSun)" stroke="none" opacity="0.9"/>
+  </g>
+
+  <!-- 6. TROPICAL ORCHIDS, MONSTERA FERNS & BLUE MORPHO BUTTERFLY -->
+  <g id="details-and-critters">
+    <!-- Giant glossy rainforest fern fronds at base -->
+    <g fill="#42a84a" stroke="#3e2618" stroke-width="3" stroke-linejoin="round">
+      <path d="M174,552 C142,520 116,498 92,494 C118,522 142,542 174,552 Z"/>
+      <path d="M188,556 C168,512 158,480 156,456 C178,484 190,518 188,556 Z"/>
+      <path d="M626,552 C658,520 684,498 708,494 C682,522 658,542 626,552 Z"/>
+      <path d="M612,556 C632,512 642,480 644,456 C622,484 610,518 612,556 Z"/>
+    </g>
+
+    <!-- Vibrant magenta-coral Amazon orchids blooming on trunk & vines -->
+    <g stroke="#3e2618" stroke-width="2.2">
+      <g transform="translate(362, 344)">
+        <ellipse cx="0" cy="-9" rx="5.5" ry="9" fill="#ff5ca8"/>
+        <ellipse cx="9" cy="-1" rx="9" ry="5.5" fill="#ff5ca8"/>
+        <ellipse cx="-9" cy="-1" rx="9" ry="5.5" fill="#ff5ca8"/>
+        <ellipse cx="5" cy="8" rx="6" ry="8" fill="#ff85c0"/>
+        <ellipse cx="-5" cy="8" rx="6" ry="8" fill="#ff85c0"/>
+        <circle cx="0" cy="0" r="4.5" fill="#fde047"/>
+      </g>
+      <g transform="translate(442, 408) scale(0.9)">
+        <ellipse cx="0" cy="-9" rx="5.5" ry="9" fill="#ff6b6b"/>
+        <ellipse cx="9" cy="-1" rx="9" ry="5.5" fill="#ff6b6b"/>
+        <ellipse cx="-9" cy="-1" rx="9" ry="5.5" fill="#ff6b6b"/>
+        <ellipse cx="5" cy="8" rx="6" ry="8" fill="#ffa3a3"/>
+        <ellipse cx="-5" cy="8" rx="6" ry="8" fill="#ffa3a3"/>
+        <circle cx="0" cy="0" r="4.5" fill="#fde047"/>
+      </g>
+      <g transform="translate(218, 434) scale(0.8)">
+        <ellipse cx="0" cy="-9" rx="5.5" ry="9" fill="#ff5ca8"/>
+        <ellipse cx="9" cy="-1" rx="9" ry="5.5" fill="#ff5ca8"/>
+        <ellipse cx="-9" cy="-1" rx="9" ry="5.5" fill="#ff5ca8"/>
+        <circle cx="0" cy="0" r="4.5" fill="#fde047"/>
+      </g>
+    </g>
+
+    <!-- Radiant Amazon Blue Morpho Butterfly -->
+    <g id="morpho-butterfly" transform="translate(650, 318) rotate(14)">
+      <ellipse cx="-13" cy="-7" rx="14" ry="10" fill="#0ea5e9" stroke="#222634" stroke-width="3"/>
+      <ellipse cx="-10" cy="7" rx="10" ry="7.5" fill="#38bdf8" stroke="#222634" stroke-width="3"/>
+      <ellipse cx="13" cy="-7" rx="14" ry="10" fill="#0ea5e9" stroke="#222634" stroke-width="3"/>
+      <ellipse cx="10" cy="7" rx="10" ry="7.5" fill="#38bdf8" stroke="#222634" stroke-width="3"/>
+      <circle cx="-14" cy="-7" r="3" fill="#e0f2fe"/>
+      <circle cx="14" cy="-7" r="3" fill="#e0f2fe"/>
+      <ellipse cx="0" cy="0" rx="3.2" ry="10" fill="#222634"/>
+    </g>
+  </g>
+</svg>

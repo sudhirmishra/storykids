@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640" role="img" aria-label="Misty Bamboo Grove of Sichuan and Kaziranga">
+  <defs>
+    <radialGradient id="bambooMist" cx="50%" cy="46%" r="50%">
+      <stop offset="0%" stop-color="#ecfccb" stop-opacity="0.92"/>
+      <stop offset="55%" stop-color="#dcfce7" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#fff9f0" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="stalkMain" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a3e05c"/>
+      <stop offset="45%" stop-color="#62b346"/>
+      <stop offset="100%" stop-color="#357d34"/>
+    </linearGradient>
+
+    <linearGradient id="stalkBack" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7bc468"/>
+      <stop offset="100%" stop-color="#488d4b"/>
+    </linearGradient>
+
+    <linearGradient id="mossGround" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#87c954"/>
+      <stop offset="100%" stop-color="#3c7d36"/>
+    </linearGradient>
+
+    <linearGradient id="leafLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c9ec6a"/>
+      <stop offset="100%" stop-color="#52a840"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 1. SOFT MORNING MIST GLOW -->
+  <g id="sky-glow">
+    <ellipse cx="400" cy="295" rx="368" ry="264" fill="url(#bambooMist)"/>
+    <!-- Gentle horizontal morning mist ribbons -->
+    <ellipse cx="320" cy="398" rx="220" ry="26" fill="#ffffff" opacity="0.52"/>
+    <ellipse cx="495" cy="436" rx="190" ry="22" fill="#ffffff" opacity="0.48"/>
+  </g>
+
+  <!-- 2. BACK MISTY BAMBOO STALKS (DEPTH) -->
+  <g id="back-stalks" opacity="0.65" stroke="#2d5a2e" stroke-width="3" stroke-linecap="round">
+    <path d="M220,530 C216,380 218,220 226,96" fill="none" stroke="url(#stalkBack)" stroke-width="18"/>
+    <path d="M326,530 C330,374 328,214 318,76" fill="none" stroke="url(#stalkBack)" stroke-width="16"/>
+    <path d="M474,530 C470,376 474,214 484,82" fill="none" stroke="url(#stalkBack)" stroke-width="16"/>
+    <path d="M584,530 C590,382 586,226 574,104" fill="none" stroke="url(#stalkBack)" stroke-width="18"/>
+  </g>
+
+  <!-- 3. MOSSY STEPPING-STONE GROUND -->
+  <g id="ground">
+    <path d="M84,548 C184,502 292,492 400,492 C508,492 616,502 716,548 C728,554 724,570 708,574 C612,598 506,608 400,608 C294,608 188,598 92,574 C76,570 72,554 84,548 Z"
+          fill="url(#mossGround)" stroke="#3e2618" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Cozy mossy stones -->
+    <g fill="#cfc9ba" stroke="#3e2618" stroke-width="3">
+      <ellipse cx="328" cy="562" rx="34" ry="13"/>
+      <ellipse cx="408" cy="574" rx="40" ry="15"/>
+      <ellipse cx="490" cy="560" rx="30" ry="12"/>
+    </g>
+    <!-- Soft moss patches on stones -->
+    <ellipse cx="316" cy="556" rx="14" ry="4" fill="#8ad056" opacity="0.8"/>
+    <ellipse cx="420" cy="566" rx="16" ry="4.5" fill="#8ad056" opacity="0.8"/>
+  </g>
+
+  <!-- 4. HERO SEGMENTED BAMBOO STALKS -->
+  <g id="hero-stalks" stroke="#3e2618" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Stalk 1 (Left tall curving gently outward) -->
+    <g id="stalk-left">
+      <path d="M254,538 C246,430 242,312 246,192 C248,148 252,110 258,78 L286,82 C280,114 276,150 274,194 C270,312 274,430 284,538 Z" fill="url(#stalkMain)"/>
+      <!-- Bamboo nodes (warm cream rings) -->
+      <path d="M252,462 C262,468 274,468 282,462" fill="none" stroke="#e9f5a8" stroke-width="6"/>
+      <path d="M252,462 C262,468 274,468 282,462" fill="none" stroke="#3e2618" stroke-width="2.5"/>
+      <path d="M248,376 C258,382 270,382 278,376" fill="none" stroke="#e9f5a8" stroke-width="6"/>
+      <path d="M248,376 C258,382 270,382 278,376" fill="none" stroke="#3e2618" stroke-width="2.5"/>
+      <path d="M246,290 C256,296 268,296 276,290" fill="none" stroke="#e9f5a8" stroke-width="6"/>
+      <path d="M246,290 C256,296 268,296 276,290" fill="none" stroke="#3e2618" stroke-width="2.5"/>
+      <path d="M246,204 C256,210 268,210 276,204" fill="none" stroke="#e9f5a8" stroke-width="6"/>
+      <path d="M246,204 C256,210 268,210 276,204" fill="none" stroke="#3e2618" stroke-width="2.5"/>
+      <path d="M252,126 C262,132 274,132 282,126" fill="none" stroke="#e9f5a8" stroke-width="6"/>
+      <path d="M252,126 C262,132 274,132 282,126" fill="none" stroke="#3e2618" stroke-width="2.5"/>
+    </g>
+
+    <!-- Stalk 2 (Center-left sturdy hero stalk) -->
+    <g id="stalk-center-left">
+      <path d="M350,544 C354,424 358,300 356,178 C356,132 352,92 346,62 L380,60 C386,90 390,132 390,178 C392,300 388,424 384,544 Z" fill="url(#stalkMain)"/>
+      <path d="M352,470 C364,476 376,476 386,470" fill="none" stroke="#e9f5a8" stroke-width="6"/>
+      <path d="M352,470 C364,476 376,476 386,470" fill="none" stroke="#3e2618" stroke-width="2.5"/>
+      <path d="M354,382 C366,388 378,388 388,382" fill="none" stroke="#e9f5a8" stroke-width="6"/>
+      <path d="M354,382 C366,388 378,388 388,382" fill="none" stroke="#3e2618" stroke-width="2.5"/>
+      <path d="M356,294 C368,300 380,300 390,294" fill="none" stroke="#e9f5a8" stroke-width="6"/>
+      <path d="M356,294 C368,300 380,300 390,294" fill="none" stroke="#3e2618" stroke-width="2.5"/>
+      <path d="M356,204 C368,210 380,210 390,204" fill="none" stroke="#e9f5a8" stroke-width="6"/>
+      <path d="M356,204 C368,210 380,210 390,204" fill="none" stroke="#3e2618" stroke-width="2.5"/>
+      <path d="M352,118 C364,124 376,124 386,118" fill="none" stroke="#e9f5a8" stroke-width="6"/>
+      <path d="M352,118 C364,124 376,124 386,118" fill="none" stroke="#3e2618" stroke-width="2.5"/>
+    </g>
+
+    <!-- Stalk 3 (Center-right leaning playfully right) -->
+    <g id="stalk-center-right">
+      <path d="M424,544 C428,430 436,312 450,198 C456,150 464,108 474,76 L504,82 C494,114 486,154 480,202 C466,314 458,430 456,544 Z" fill="url(#stalkMain)"/>
+      <path d="M426,466 C436,472 448,472 458,466" fill="none" stroke="#e9f5a8" stroke-width="6"/>
+      <path d="M426,466 C436,472 448,472 458,466" fill="none" stroke="#3e2618" stroke-width="2.5"/>
+      <path d="M432,378 C442,384 454,384 464,378" fill="none" stroke="#e9f5a8" stroke-width="6"/>
+      <path d="M432,378 C442,384 454,384 464,378" fill="none" stroke="#3e2618" stroke-width="2.5"/>
+      <path d="M440,290 C450,296 462,296 472,290" fill="none" stroke="#e9f5a8" stroke-width="6"/>
+      <path d="M440,290 C450,296 462,296 472,290" fill="none" stroke="#3e2618" stroke-width="2.5"/>
+      <path d="M450,204 C460,210 472,210 482,204" fill="none" stroke="#e9f5a8" stroke-width="6"/>
+      <path d="M450,204 C460,210 472,210 482,204" fill="none" stroke="#3e2618" stroke-width="2.5"/>
+      <path d="M464,126 C474,132 486,132 496,126" fill="none" stroke="#e9f5a8" stroke-width="6"/>
+      <path d="M464,126 C474,132 486,132 496,126" fill="none" stroke="#3e2618" stroke-width="2.5"/>
+    </g>
+
+    <!-- Stalk 4 (Right graceful stalk) -->
+    <g id="stalk-right">
+      <path d="M524,536 C536,436 550,334 568,236 C576,192 586,154 598,124 L624,132 C612,162 602,198 594,242 C576,338 562,438 552,536 Z" fill="url(#stalkMain)"/>
+      <path d="M530,458 C540,464 552,464 560,458" fill="none" stroke="#e9f5a8" stroke-width="5.5"/>
+      <path d="M530,458 C540,464 552,464 560,458" fill="none" stroke="#3e2618" stroke-width="2.5"/>
+      <path d="M542,374 C552,380 564,380 572,374" fill="none" stroke="#e9f5a8" stroke-width="5.5"/>
+      <path d="M542,374 C552,380 564,380 572,374" fill="none" stroke="#3e2618" stroke-width="2.5"/>
+      <path d="M558,288 C568,294 580,294 588,288" fill="none" stroke="#e9f5a8" stroke-width="5.5"/>
+      <path d="M558,288 C568,294 580,294 588,288" fill="none" stroke="#3e2618" stroke-width="2.5"/>
+      <path d="M576,204 C586,210 598,210 606,204" fill="none" stroke="#e9f5a8" stroke-width="5.5"/>
+      <path d="M576,204 C586,210 598,210 606,204" fill="none" stroke="#3e2618" stroke-width="2.5"/>
+    </g>
+
+    <!-- Cute baby bamboo shoots peeking from the ground -->
+    <path d="M214,540 L226,482 L240,540 Z" fill="#b7e268" stroke-width="3.5"/>
+    <path d="M576,538 L590,488 L602,538 Z" fill="#b7e268" stroke-width="3.5"/>
+  </g>
+
+  <!-- 5. FEATHERY BAMBOO LEAF CLUSTERS -->
+  <g id="bamboo-leaves" fill="url(#leafLight)" stroke="#3e2618" stroke-width="3" stroke-linejoin="round">
+    <!-- Upper left cluster -->
+    <g transform="translate(248, 204)">
+      <path d="M0,0 C-42,-36 -84,-34 -110,-10 C-74,-6 -34,-2 0,0 Z"/>
+      <path d="M0,0 C-48,-8 -88,12 -108,42 C-70,32 -32,16 0,0 Z"/>
+      <path d="M0,0 C-24,28 -44,62 -46,94 C-22,72 -6,36 0,0 Z"/>
+      <path d="M24,-78 C-14,-108 -56,-110 -86,-92 C-52,-82 -14,-76 24,-78 Z"/>
+      <path d="M24,-78 C4,-116 -24,-142 -54,-148 C-34,-120 -6,-98 24,-78 Z"/>
+    </g>
+
+    <!-- Upper center crown cluster -->
+    <g transform="translate(366, 118)">
+      <path d="M0,0 C-46,-46 -98,-50 -132,-26 C-90,-18 -44,-8 0,0 Z"/>
+      <path d="M0,0 C-14,-56 -42,-92 -76,-106 C-54,-68 -28,-32 0,0 Z"/>
+      <path d="M20,0 C48,-52 94,-64 134,-44 C94,-30 56,-14 20,0 Z"/>
+      <path d="M20,0 C66,-12 110,8 134,38 C94,30 56,16 20,0 Z"/>
+      <path d="M6,86 C-42,66 -86,78 -114,108 C-74,104 -32,96 6,86 Z"/>
+      <path d="M24,86 C68,68 112,82 138,112 C98,106 60,96 24,86 Z"/>
+    </g>
+
+    <!-- Right lush clusters -->
+    <g transform="translate(490, 126)">
+      <path d="M0,0 C38,-44 86,-52 124,-30 C84,-20 42,-10 0,0 Z"/>
+      <path d="M0,0 C52,-6 96,16 122,48 C82,36 40,18 0,0 Z"/>
+      <path d="M-8,162 C36,142 80,152 108,182 C68,176 30,170 -8,162 Z"/>
+    </g>
+    <g transform="translate(598, 204)">
+      <path d="M0,0 C46,-26 92,-22 124,4 C84,6 42,4 0,0 Z"/>
+      <path d="M0,0 C48,10 86,36 106,68 C70,52 34,26 0,0 Z"/>
+      <path d="M-24,170 C24,158 66,174 90,204 C54,196 16,184 -24,170 Z"/>
+    </g>
+  </g>
+
+  <!-- 6. STORYBOOK DETAILS: RED-WINGED DRAGONFLY -->
+  <g id="details-and-critters">
+    <g id="dragonfly" transform="translate(182, 344) rotate(-18)">
+      <!-- Translucent wings -->
+      <ellipse cx="-14" cy="-8" rx="18" ry="5.5" fill="#e0f2fe" stroke="#3e2618" stroke-width="2" opacity="0.9"/>
+      <ellipse cx="14" cy="-8" rx="18" ry="5.5" fill="#e0f2fe" stroke="#3e2618" stroke-width="2" opacity="0.9"/>
+      <ellipse cx="-12" cy="1" rx="14" ry="4.5" fill="#bae6fd" stroke="#3e2618" stroke-width="2" opacity="0.85"/>
+      <ellipse cx="12" cy="1" rx="14" ry="4.5" fill="#bae6fd" stroke="#3e2618" stroke-width="2" opacity="0.85"/>
+      <!-- Coral body -->
+      <ellipse cx="0" cy="-2" rx="4" ry="18" fill="#ff6b6b" stroke="#3e2618" stroke-width="2.2"/>
+      <circle cx="0" cy="-18" r="5" fill="#ff6b6b" stroke="#3e2618" stroke-width="2.2"/>
+      <circle cx="-2.2" cy="-19" r="1.4" fill="#222634"/>
+      <circle cx="2.2" cy="-19" r="1.4" fill="#222634"/>
+    </g>
+  </g>
+</svg>
